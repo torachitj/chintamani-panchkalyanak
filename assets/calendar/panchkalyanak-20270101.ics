@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chintamani Panchkalyanak//Invitation//HI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:चिंतामणि पंचकल्याणक मह
+ ोत्सव
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:panchkalyanak-20270101@chintamani-invitation
+DTSTAMP:20261112T031414Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:श्री 1008 चिंतामणि पार्श्वन
+ ाथ भगवान पंचकल्याणक प्रतिष
+ ्ठा महामहोत्सव — तृतीय दिवस 
+ — जन्म कल्याणक
+LOCATION:Yash Vihar Palace\, Tilak Nagar\, Bhilwara\, Rajasthan\, India
+DESCRIPTION:प्रातः 06:30 बजे से: जाप्य\, 
+ अभिषेक व शांतिधारा\, नित्य न
+ ियम पूजन\, सौधर्म इन्द्र का आ
+ सन कम्पायमान\, शची इन्द्राणी
+  द्वारा जिन बालक (पार्श्वनाथ
+ ) का प्रथम दर्शन व सौधर्म इन्
+ द्र को सौंपना\, इन्द्र द्वार
+ ा एक हजार नेत्रों से प्रभु द
+ र्शन\nप्रातः 09:00 बजे से: पूज्य 
+ आचार्यश्री के मंगल प्रवचन\nप
+ ्रातः 10:30 बजे से: सुमेरु पर्वत
+  (पांडुकशिला) की तरफ भव्य जुल
+ ूसपूर्वक प्रस्थान व 108 कलशों 
+ से जन्माभिषेक\, बधाइयाँ\nदोप
+ हर 03:30 बजे से: पूज्य मुनिश्री 
+ के मंगल प्रवचन\nसायं 06:00 बजे स
+ े: महाआरती\nसायं 07:30 बजे से: शास
+ ्त्र सभा\nरात्रि 08:00 बजे से: अं
+ गुष्ठ में मधुरत्रय की स्थाप
+ ना\, इन्द्र का आनन्द वर्तन\, भ
+ गवान का पालना झुलाना\, बाल ली
+ ला एवं कुमार क्रीड़ा\n\nपावन स
+ ानिध्य: पट्टाचार्य भगवन्त श
+ ्री विशुद्ध सागर जी यतिराज स
+ संघ\nनिर्देशन: श्रुतसंवेगी श
+ ्रमण श्री आदित्य सागर जी मुन
+ िराज ससंघ\nआयोजक: श्री दिगंब
+ र जैन पार्श्वनाथ मंदिर एवं स
+ ेवा ट्रस्ट\nनिवेदक: सकल दिगं
+ बर जैन समाज\, भीलवाड़ा\nसंपर्
+ क: 9829109625\, 9414461370\, 9950220981\, 9314037273\n\nस्थान:
+  Yash Vihar Palace\, Tilak Nagar\, Bhilwara\, Rajasthan\, India\nGoogle Ma
+ ps: https://maps.app.goo.gl/bR4Ah3rWFfK1ACgp6?g_st=ac
+URL:https://maps.app.goo.gl/bR4Ah3rWFfK1ACgp6?g_st=ac
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कल: तृतीय दिवस — जन्म कल्
+ याणक
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

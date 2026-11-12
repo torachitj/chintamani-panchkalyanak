@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chintamani Panchkalyanak//Invitation//HI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:चिंतामणि पंचकल्याणक मह
+ ोत्सव
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:panchkalyanak-20270103@chintamani-invitation
+DTSTAMP:20261112T031414Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:श्री 1008 चिंतामणि पार्श्वन
+ ाथ भगवान पंचकल्याणक प्रतिष
+ ्ठा महामहोत्सव — पंचम दिवस —
+  ज्ञान कल्याणक
+LOCATION:Yash Vihar Palace\, Tilak Nagar\, Bhilwara\, Rajasthan\, India
+DESCRIPTION:प्रातः 06:30 बजे से: अभिषेक 
+ व शांतिधारा\, नित्य नियम पूज
+ न\, तप कल्याणक पूजा\, हवन\nप्रा
+ तः 09:00 बजे से: पूज्य आचार्यश्र
+ ी के मंगल प्रवचन\nप्रातः 10:00 ब
+ जे से: महामुनिराज जी की प्रथ
+ म आहारचर्या (राजा धन्य द्वार
+ ा)\nदोपहर 12:30 बजे से: 48 मंत्र संस
+ ्कार\, मालारोपण विधि\, अंक न्य
+ ास\, मन्त्र न्यास\, नेत्रों मि
+ लन\, तिलक दान\, गुणानुरोपण संस
+ ्कार\, सूरी मन्त्र\, प्राण प्र
+ तिष्ठा\, मुखोद्घाटन\nदोपहर 03:30
+  बजे से: केवलज्ञान उत्पत्ति\, 
+ समवशरण की रचना\, पूज्य आचार्
+ यश्री के मंगल प्रवचन\, दिव्य 4
+ 8 दीपकों से समवशरण की आरती\nसा
+ यं 07:00 बजे से: महाआरती\nसायं 07:30 
+ बजे से: शास्त्र प्रवचन\nरात्
+ रि 08:00 बजे से: रूपेश जैन संगीत 
+ निशा\n\nपावन सानिध्य: पट्टाचा
+ र्य भगवन्त श्री विशुद्ध साग
+ र जी यतिराज ससंघ\nनिर्देशन: श
+ ्रुतसंवेगी श्रमण श्री आदित
+ ्य सागर जी मुनिराज ससंघ\nआयो
+ जक: श्री दिगंबर जैन पार्श्वन
+ ाथ मंदिर एवं सेवा ट्रस्ट\nनि
+ वेदक: सकल दिगंबर जैन समाज\, भी
+ लवाड़ा\nसंपर्क: 9829109625\, 9414461370\, 99502209
+ 81\, 9314037273\n\nस्थान: Yash Vihar Palace\, Tilak Nagar\, Bhil
+ wara\, Rajasthan\, India\nGoogle Maps: https://maps.app.goo.gl/bR4Ah3rWFfK
+ 1ACgp6?g_st=ac
+URL:https://maps.app.goo.gl/bR4Ah3rWFfK1ACgp6?g_st=ac
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कल: पंचम दिवस — ज्ञान कल्
+ याणक
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

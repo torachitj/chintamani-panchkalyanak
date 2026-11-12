@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chintamani Panchkalyanak//Invitation//HI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:चिंतामणि पंचकल्याणक मह
+ ोत्सव
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:panchkalyanak-20270104@chintamani-invitation
+DTSTAMP:20261112T031414Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:श्री 1008 चिंतामणि पार्श्वन
+ ाथ भगवान पंचकल्याणक प्रतिष
+ ्ठा महामहोत्सव — षष्ठम दिवस 
+ — मोक्ष कल्याणक
+LOCATION:Yash Vihar Palace\, Tilak Nagar\, Bhilwara\, Rajasthan\, India
+DESCRIPTION:प्रातः 06:00 बजे से: जाप\, अभ
+ िषेक व शांतिधारा\, नित्य निय
+ म पूजन\, केवल ज्ञान की पूजा\nप
+ ्रातः 07:00 बजे से: सम्मेद शिखर 
+ जी से भगवान पार्श्वनाथ का मो
+ क्ष गमन\, सिद्ध गुणारोपण संस
+ ्कार\, अग्निकुमार द्वारा अंत
+ िम संस्कार विधि\, मोक्ष कल्य
+ ाणक पूजा\, निर्वाण लाडू समर्
+ पण\nप्रातः 09:00 बजे से: पूज्य आच
+ ार्यश्री के मंगल प्रवचन\nप्र
+ ातः 10:00 बजे से: विश्व शांति मह
+ ायज्ञ\, दशांश पूर्णाहुति\, आभ
+ ार प्रदर्शन\nदोपहर 01:00 बजे से: 
+ श्रीजी की शोभायात्रा\, नूतन 
+ वेदी पर जिनबिम्ब विराजमान\, 
+ कलशारोहण\, मस्तकाभिषेक\n\nपाव
+ न सानिध्य: पट्टाचार्य भगवन्
+ त श्री विशुद्ध सागर जी यतिरा
+ ज ससंघ\nनिर्देशन: श्रुतसंवेग
+ ी श्रमण श्री आदित्य सागर जी 
+ मुनिराज ससंघ\nआयोजक: श्री दि
+ गंबर जैन पार्श्वनाथ मंदिर ए
+ वं सेवा ट्रस्ट\nनिवेदक: सकल द
+ िगंबर जैन समाज\, भीलवाड़ा\nसं
+ पर्क: 9829109625\, 9414461370\, 9950220981\, 9314037273\n\nस्
+ थान: Yash Vihar Palace\, Tilak Nagar\, Bhilwara\, Rajasthan\, India\
+ nGoogle Maps: https://maps.app.goo.gl/bR4Ah3rWFfK1ACgp6?g_st=ac
+URL:https://maps.app.goo.gl/bR4Ah3rWFfK1ACgp6?g_st=ac
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कल: षष्ठम दिवस — मोक्ष कल
+ ्याणक
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chintamani Panchkalyanak//Invitation//HI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:चिंतामणि पंचकल्याणक मह
+ ोत्सव
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:panchkalyanak-20261231@chintamani-invitation
+DTSTAMP:20261112T031414Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:श्री 1008 चिंतामणि पार्श्वन
+ ाथ भगवान पंचकल्याणक प्रतिष
+ ्ठा महामहोत्सव — द्वितीय दि
+ वस — गर्भ कल्याणक (उत्तरार्ध
+ )
+LOCATION:Yash Vihar Palace\, Tilak Nagar\, Bhilwara\, Rajasthan\, India
+DESCRIPTION:प्रातः 06:30 बजे से: जाप्य\, 
+ अभिषेक व शांतिधारा\, नित्य न
+ ियम पूजन\, गर्भ कल्याणक पूजा\,
+  हवन\, याग मंडल आराधना\nप्रातः
+  09:00 बजे से: पूज्य आचार्यश्री 
+ के मंगल प्रवचन\nदोपहर 12:30 बजे 
+ से: मंदिर जी में वेदी शुद्धि\,
+  वेदी संस्कार\nदोपहर 02:00 बजे स
+ े: सीमांतनी क्रिया\nदोपहर 03:30 
+ बजे से: पूज्य आचार्यश्री के 
+ मंगल प्रवचन\nसायं 06:00 बजे से: श
+ ्रीजी की संगीतमय आरती\nरात्र
+ ि 08:00 बजे से: शास्त्र सभा\, स्वप
+ ्न फल कुबेर द्वारा\, अष्टकुम
+ ारियों द्वारा जिनमाता (वामा
+ देवी) की सेवा\, मंगल स्नान\, वस
+ ्त्र भेंट\, माता की आरती\, मात
+ ा का शृंगार\, 56 कुमारियों द्व
+ ारा दिव्य भेंट\, देवियों द्व
+ ारा गूढ़ प्रश्नोत्तर एवं मा
+ ता का शयन\n\nपावन सानिध्य: पट्
+ टाचार्य भगवन्त श्री विशुद्
+ ध सागर जी यतिराज ससंघ\nनिर्द
+ ेशन: श्रुतसंवेगी श्रमण श्री 
+ आदित्य सागर जी मुनिराज ससंघ\
+ nआयोजक: श्री दिगंबर जैन पार्
+ श्वनाथ मंदिर एवं सेवा ट्रस्
+ ट\nनिवेदक: सकल दिगंबर जैन समा
+ ज\, भीलवाड़ा\nसंपर्क: 9829109625\, 941446137
+ 0\, 9950220981\, 9314037273\n\nस्थान: Yash Vihar Palace\, Tilak 
+ Nagar\, Bhilwara\, Rajasthan\, India\nGoogle Maps: https://maps.app.goo.gl
+ /bR4Ah3rWFfK1ACgp6?g_st=ac
+URL:https://maps.app.goo.gl/bR4Ah3rWFfK1ACgp6?g_st=ac
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कल: द्वितीय दिवस — गर्भ क
+ ल्याणक (उत्तरार्ध)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
