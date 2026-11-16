@@ -271,8 +271,9 @@
       if (!zone || !el) return;
       zone.addEventListener('pointermove', e => {
         const r = rect();
-        el.style.setProperty('--tx', (((e.clientX - r.left) / r.width) * 2 - 1).toFixed(3));
-        el.style.setProperty('--ty', (((e.clientY - r.top) / r.height) * 2 - 1).toFixed(3));
+        const clamp = v => Math.max(-1, Math.min(1, v));
+        el.style.setProperty('--tx', clamp(((e.clientX - r.left) / r.width) * 2 - 1).toFixed(3));
+        el.style.setProperty('--ty', clamp(((e.clientY - r.top) / r.height) * 2 - 1).toFixed(3));
       });
       zone.addEventListener('pointerleave', () => { el.style.setProperty('--tx', 0); el.style.setProperty('--ty', 0); });
     };
@@ -342,7 +343,7 @@
   const eventTitle = 'श्री 1008 चिंतामणि पार्श्वनाथ भगवान पंचकल्याणक प्रतिष्ठा महामहोत्सव';
   const eventVenue = 'Yash Vihar Palace, Tilak Nagar, Bhilwara, Rajasthan, India';
   const mapsLink = 'https://maps.app.goo.gl/bR4Ah3rWFfK1ACgp6?g_st=ac';
-  const contacts = '9829109625, 9414461370, 9950220981, 9314037273';
+  const contacts = '9829109625, 9414461370, 9314037273, 9950220981';
   const organizerDetails = 'पावन सानिध्य: पट्टाचार्य भगवन्त श्री विशुद्ध सागर जी यतिराज ससंघ\nनिर्देशन: श्रुतसंवेगी श्रमण श्री आदित्य सागर जी मुनिराज ससंघ\nआयोजक: श्री दिगंबर जैन पार्श्वनाथ मंदिर एवं सेवा ट्रस्ट\nनिवेदक: सकल दिगंबर जैन समाज, भीलवाड़ा\nसंपर्क: ' + contacts;
   const txt = el => (el ? el.textContent.replace(/\s+/g, ' ').trim() : '');
 

@@ -35,6 +35,7 @@
     <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
     <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
@@ -47,8 +48,11 @@
 
   <!-- ===================== OPENING ENVELOPE ===================== -->
   <section class="gate" id="invitationGate" aria-label="मंगल आमंत्रण खोलें">
+    <div class="gate-rays rays" aria-hidden="true"></div>
     <svg class="gate-mandala" aria-hidden="true" viewBox="0 0 400 400"><use href="#mandala"/></svg>
-    <div class="gate-top">श्री पार्श्वनाथाय नमः</div>
+    <div class="toran" aria-hidden="true"></div>
+    <div class="royal-frame" aria-hidden="true"><svg class="corner tl"><use href="#corner"/></svg><svg class="corner tr"><use href="#corner"/></svg><svg class="corner bl"><use href="#corner"/></svg><svg class="corner br"><use href="#corner"/></svg></div>
+    <div class="gate-top">॥ श्री पार्श्वनाथाय नमः ॥</div>
     <p class="gate-kicker">भीलवाड़ा की पावन धरा पर</p>
     <button class="envelope" id="gateEnvelope" type="button" tabindex="-1" aria-hidden="true">
       <span class="env-back"></span>
@@ -62,7 +66,7 @@
       <!-- Official logo: on the FRONT face of the envelope (z-index above flap and pocket) -->
       <picture class="env-logo-wrap" style="display:contents">
         <source type="image/webp" srcset="assets/images/official-emblem-1000.webp">
-        <img class="env-logo" src="assets/images/official-emblem-transparent.png" alt="चिंतामणि पंचकल्याणक आधिकारिक लोगो" width="1408" height="992" decoding="async" fetchpriority="high">
+        <img class="env-logo" src="assets/images/official-emblem-transparent.png" alt="चिंतामणि पंचकल्याणक लोगो" width="1408" height="992" decoding="async" fetchpriority="high">
       </picture>
       <span class="env-glint glint" aria-hidden="true"></span>
       <span class="env-seal" aria-hidden="true">ꣽ</span>
@@ -74,7 +78,6 @@
 
   <header class="topbar">
     <a class="brand" href="#home" aria-label="मुखपृष्ठ"><span class="brand-mark" aria-hidden="true">ꣽ</span><span>चिंतामणि<small>पंचकल्याणक महोत्सव</small></span></a>
-    <button class="music-btn" id="musicToggle" type="button" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-music"/></svg><span>भक्ति संगीत</span></button>
     <button class="menu-toggle" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="siteNav"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
     <nav class="nav-links" id="siteNav" aria-label="मुख्य नेविगेशन">
       <a href="#mahotsav">महोत्सव</a><a href="#schedule">कार्यक्रम</a><a href="#gallery">झलकियाँ</a><a href="#venue">स्थान</a>
@@ -85,13 +88,15 @@
     <!-- ===================== HERO ===================== -->
     <section class="hero section-pad" id="home">
       <div class="bokeh" aria-hidden="true"><i style="--x:8%;--s:10px;--t:14s;--d:0s;--sway:18"></i><i style="--x:22%;--s:6px;--t:11s;--d:3s;--sway:-22"></i><i style="--x:36%;--s:12px;--t:17s;--d:6s;--sway:14"></i><i style="--x:52%;--s:7px;--t:12s;--d:1.5s;--sway:-16"></i><i style="--x:66%;--s:11px;--t:16s;--d:8s;--sway:20"></i><i style="--x:78%;--s:6px;--t:10s;--d:4.5s;--sway:-12"></i><i style="--x:90%;--s:9px;--t:15s;--d:10s;--sway:16"></i><i style="--x:45%;--s:5px;--t:9s;--d:7s;--sway:-10"></i></div>
+      <div class="hero-rays rays" aria-hidden="true"></div>
+      <div class="toran" aria-hidden="true"></div>
       <svg class="hero-mandala" aria-hidden="true" viewBox="0 0 400 400"><use href="#mandala"/></svg>
       <div class="hero-frame" aria-hidden="true">
         <svg class="corner tl"><use href="#corner"/></svg><svg class="corner tr"><use href="#corner"/></svg>
         <svg class="corner bl"><use href="#corner"/></svg><svg class="corner br"><use href="#corner"/></svg>
       </div>
       <div class="hero-inner">
-        <div class="eyebrow"><span></span> श्री पार्श्वनाथाय  नमः <span></span></div>
+        <div class="eyebrow"><span></span> श्री पार्श्वनाथाय नमः <span></span></div>
         <div class="emblem-slot official-emblem"><span class="glint" aria-hidden="true"></span>
           <picture>
             <source type="image/webp" srcset="assets/images/official-emblem-1000.webp">
@@ -113,7 +118,7 @@
         </nav>
       </div>
       <div class="hero-scroll-hint"><svg class="i" aria-hidden="true" style="width:.9em;height:.9em"><use href="#lotus"/></svg> नीचे स्क्रॉल करें <svg class="i" aria-hidden="true" style="width:.9em;height:.9em"><use href="#lotus"/></svg></div>
-      <div class="hero-bottom"><span>॥ णमो अरिहंताणं ॥</span><span>॥ णमो सिद्धाणं ॥</span></div>
+      <div class="hero-bottom"><span>॥ नमोस्तु शाशन ॥</span><span>॥ जयवंत हो ॥</span></div>
     </section>
 
     <!-- ===================== BLESSING + SPIRITUAL LEADERS ===================== -->
@@ -124,12 +129,12 @@
       <p class="intro-copy">परम पूज्य युगप्रधान पट्टाचार्य 108 श्री विशुद्ध सागर जी महाराज के पावन सान्निध्य एवं श्रुत संवेगी मुनि श्री 108 आदित्य सागर जी महाराज ससंघ के कुशल निर्देशन में आयोजित इस पावन महोत्सव में सम्मिलित होकर धर्मलाभ प्राप्त करें।</p>
       <div class="blessing-people">
         <div class="person">
-          <div class="acharya-frame photo-frame"><div class="photo-mat"><div class="photo-clip"><img src="assets/images/acharya-vishuddha-sagar-portrait.png" alt="परम पूज्य पट्टाचार्य श्री विशुद्ध सागर जी महाराज" width="1536" height="1198" loading="lazy" decoding="async"></div></div></div>
+          <div class="acharya-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/acharya-vishuddha-sagar-portrait.png" alt="परम पूज्य पट्टाचार्य श्री विशुद्ध सागर जी महाराज" width="1536" height="1198" loading="lazy" decoding="async"></div></div></div>
           <p class="acharya-caption">पावन सान्निध्य</p>
           <h3 class="acharya-name">पट्टाचार्य भगवन्त श्री विशुद्ध सागर जी यतिराज ससंघ</h3>
         </div>
         <div class="person">
-          <div class="munishree-frame photo-frame"><div class="photo-mat"><div class="photo-clip"><img src="assets/images/muni-aditya-sagar.jpg" alt="श्रुतसंवेगी श्रमण श्री 108 आदित्य सागर जी मुनिराज" width="1436" height="1536" loading="lazy" decoding="async"></div></div></div>
+          <div class="munishree-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/muni-aditya-sagar.jpg" alt="श्रुतसंवेगी श्रमण श्री 108 आदित्य सागर जी मुनिराज" width="1436" height="1536" loading="lazy" decoding="async"></div></div></div>
           <p class="acharya-caption">मंगल निर्देशन</p>
           <h3 class="acharya-name">श्रुतसंवेगी श्रमण श्री 108 आदित्य सागर जी मुनिराज ससंघ</h3>
         </div>
@@ -148,7 +153,7 @@
 
     <!-- ===================== IDOL ===================== -->
     <section class="idol-section section-pad scallop">
-      <div class="idol-image photo-frame"><div class="photo-mat"><div class="photo-clip"><img src="assets/images/bhagwan-parshwanath-closeup.jpg" alt="भगवान पार्श्वनाथ की मूल प्रतिमा" width="1152" height="1536" loading="lazy" decoding="async"></div></div></div>
+      <div class="idol-image photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/bhagwan-parshwanath-closeup.jpg" alt="भगवान पार्श्वनाथ की मूल प्रतिमा" width="1152" height="1536" loading="lazy" decoding="async"></div></div></div>
       <div class="idol-copy"><div class="section-label">श्री 1008 भगवान पार्श्वनाथ</div><h2>वंदन हो<br><em>वीतराग प्रभु के चरणों में</em></h2><p>आत्मकल्याण की भावना, संयम और जिनवाणी के मंगल संदेश के साथ पंचकल्याणक महोत्सव में धर्ममय सहभागिता का पावन अवसर।</p></div>
     </section>
 
@@ -156,18 +161,17 @@
     <section class="schedule-section section-pad scallop" id="schedule">
       <div class="section-label">आधिकारिक प्रतिष्ठा पत्रिका के अनुसार</div><h2>छह दिवसीय <em>कार्यक्रम / इटिनरेरी</em></h2>
       <p class="section-intro">30 दिसंबर 2026 से 4 जनवरी 2027। किसी भी दिन को छूकर उसकी पूरी समय-सारणी देखें।</p>
-      <p class="section-intro special-night-note">विशेष रात्रि कार्यक्रम: 2 जनवरी रात 08:00 बजे — पार्श्वनाथ-कमठ उपसर्ग नाटिका; 3 जनवरी रात 08:00 बजे — रूपेश जैन संगीत निशा।</p>
       <div class="schedule-list itinerary-list">
         <div class="day-tabs" role="tablist" aria-label="दिन चुनें — हर दिन की झलक">
-          <button class="day-tab" type="button" role="tab" id="tab-20261230" aria-controls="panel-20261230" aria-selected="true" tabindex="0" data-day="20261230"><span class="dt-num">30</span><span class="dt-mon">दिसं · बुध</span><span class="dt-hl">गर्भ कल्याणक</span><span class="dt-sub">पूर्वार्ध · सोलह स्वप्न</span></button>
+          <button class="day-tab" type="button" role="tab" id="tab-20261230" aria-controls="panel-20261230" aria-selected="true" tabindex="0" data-day="20261230"><span class="dt-num">30</span><span class="dt-mon">दिसं · बुध</span><span class="dt-hl">गर्भ कल्याणक</span><span class="dt-sub">ध्वजारोहण · सोलह स्वप्न</span></button>
           <button class="day-tab" type="button" role="tab" id="tab-20261231" aria-controls="panel-20261231" aria-selected="false" tabindex="-1" data-day="20261231"><span class="dt-num">31</span><span class="dt-mon">दिसं · गुरु</span><span class="dt-hl">गर्भ कल्याणक</span><span class="dt-sub">उत्तरार्ध · स्वप्न फल</span></button>
           <button class="day-tab" type="button" role="tab" id="tab-20270101" aria-controls="panel-20270101" aria-selected="false" tabindex="-1" data-day="20270101"><span class="dt-num">1</span><span class="dt-mon">जन · शुक्र</span><span class="dt-hl">जन्म कल्याणक</span><span class="dt-sub">108 कलश अभिषेक</span></button>
           <button class="day-tab" type="button" role="tab" id="tab-20270102" aria-controls="panel-20270102" aria-selected="false" tabindex="-1" data-day="20270102"><span class="dt-num">2</span><span class="dt-mon">जन · शनि</span><span class="dt-hl">तप कल्याणक</span><span class="dt-sub">कमठ का उपसर्ग</span></button>
-          <button class="day-tab" type="button" role="tab" id="tab-20270103" aria-controls="panel-20270103" aria-selected="false" tabindex="-1" data-day="20270103"><span class="dt-num">3</span><span class="dt-mon">जन · रवि</span><span class="dt-hl">ज्ञान कल्याणक</span><span class="dt-sub">रूपेश जैन संगीत निशा</span></button>
+          <button class="day-tab" type="button" role="tab" id="tab-20270103" aria-controls="panel-20270103" aria-selected="false" tabindex="-1" data-day="20270103"><span class="dt-num">3</span><span class="dt-mon">जन · रवि</span><span class="dt-hl">ज्ञान कल्याणक</span><span class="dt-sub">प्रथमाहार · रूपेश जैन संगीत </span></button>
           <button class="day-tab" type="button" role="tab" id="tab-20270104" aria-controls="panel-20270104" aria-selected="false" tabindex="-1" data-day="20270104"><span class="dt-num">4</span><span class="dt-mon">जन · सोम</span><span class="dt-hl">मोक्ष कल्याणक</span><span class="dt-sub">निर्वाण लाडू · शोभायात्रा</span></button>
         </div>
         <div class="day-panels">
-        <section class="itinerary-day is-active" role="tabpanel" id="panel-20261230" aria-labelledby="tab-20261230" data-date="20261230" data-end="20261231" data-label="30 दिसंबर 2026" data-short="30 दिसं" data-hl="गर्भ कल्याणक" data-sub="पूर्वार्ध · सोलह स्वप्न">
+        <section class="itinerary-day is-active" role="tabpanel" id="panel-20261230" aria-labelledby="tab-20261230" data-date="20261230" data-end="20261231" data-label="30 दिसंबर 2026" data-short="30 दिसं" data-hl="गर्भ कल्याणक" data-sub="ध्वजारोहण · सोलह स्वप्न">
           <div class="day-head"><span class="day-medal" aria-hidden="true">1</span><span class="itinerary-date">30 दिसंबर 2026<small>बुधवार</small></span><span class="itinerary-title">प्रथम दिवस — गर्भ कल्याणक (पूर्वार्ध)</span></div>
           <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:30 बजे से</time><span class="act">जिन आज्ञा, आचार्य निमंत्रण, गुरु आज्ञा, भव्य घटयात्रा</span></li><li style="--k:1"><time>प्रातः 08:00 बजे से</time><span class="act">ध्वजारोहण, भेरी तारण, मंडप उद्घाटन, प्रतिष्ठा मण्डप, वेदी शुद्धि, मण्डप में प्रभु विराजमान, अभिषेक, शांतिधारा, नित्य पूजन, कलश स्थापना, अखंड दीप प्रज्ज्वलन</span></li><li style="--k:2"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:3"><time>दोपहर 12:30 बजे से</time><span class="act">अंकन्यास, सकलीकरण, इंद्र प्रतिष्ठा, मण्डप प्रतिष्ठा, जाप अनुष्ठान, अंकुरारोपण, याग मंडल विधान, अर्चना प्रारम्भ</span></li><li style="--k:4"><time>दोपहर 03:00 बजे से</time><span class="act">पूज्य मुनिश्री के मंगल प्रवचन</span></li><li style="--k:5"><time>सायं 06:00 बजे से</time><span class="act">संगीतमय श्रीजी की महाआरती</span></li><li style="--k:6"><time>रात्रि 08:00 बजे से</time><span class="act">गर्भ कल्याणक (पूर्व रूप): सौधर्म इन्द्र की सभा, तत्त्व चर्चा, सौधर्म इन्द्र का आसन कम्पायमान, धनपति कुबेर को आज्ञा, कुबेर द्वारा वाराणसी (काशी) नगरी की रचना, रत्न वृष्टि, सोलह स्वप्न दर्शन</span></li></ul>
             <div class="day-nav"><span></span><button type="button" class="day-go" data-go="20261231">अगला दिन →</button></div>
@@ -193,11 +197,11 @@
         </section>
         <section class="itinerary-day" role="tabpanel" id="panel-20270103" aria-labelledby="tab-20270103" data-date="20270103" data-end="20270104" data-label="3 जनवरी 2027" data-short="3 जन" data-hl="ज्ञान कल्याणक" data-sub="रूपेश जैन संगीत संध्या">
           <div class="day-head"><span class="day-medal" aria-hidden="true">5</span><span class="itinerary-date">3 जनवरी 2027<small>रविवार</small></span><span class="itinerary-title">पंचम दिवस — ज्ञान कल्याणक</span></div>
-          <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:30 बजे से</time><span class="act">अभिषेक व शांतिधारा, नित्य नियम पूजन, तप कल्याणक पूजा, हवन</span></li><li style="--k:1"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:2"><time>प्रातः 10:00 बजे से</time><span class="act">महामुनिराज जी की प्रथम आहारचर्या (राजा धन्य द्वारा)</span></li><li style="--k:3"><time>दोपहर 12:30 बजे से</time><span class="act">48 मंत्र संस्कार, मालारोपण विधि, अंक न्यास, मन्त्र न्यास, नेत्रों मिलन, तिलक दान, गुणानुरोपण संस्कार, सूरी मन्त्र, प्राण प्रतिष्ठा, मुखोद्घाटन</span></li><li style="--k:4"><time>दोपहर 03:30 बजे से</time><span class="act">केवलज्ञान उत्पत्ति, समवशरण की रचना, पूज्य आचार्यश्री के मंगल प्रवचन, दिव्य 48 दीपकों से समवशरण की आरती</span></li><li style="--k:5"><time>सायं 07:00 बजे से</time><span class="act">महाआरती</span></li><li style="--k:6"><time>सायं 07:30 बजे से</time><span class="act">शास्त्र प्रवचन</span></li><li class="special" style="--k:7"><span class="special-badge">विशेष रात्रि कार्यक्रम</span><time>रात्रि 08:00 बजे से</time><span class="act">रूपेश जैन संगीत निशा</span></li></ul>
+          <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:30 बजे से</time><span class="act">अभिषेक व शांतिधारा, नित्य नियम पूजन, तप कल्याणक पूजा, हवन</span></li><li style="--k:1"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:2"><time>प्रातः 10:00 बजे से</time><span class="act">महामुनिराज जी की प्रथम आहारचर्या (राजा धन्य द्वारा)</span></li><li style="--k:3"><time>दोपहर 12:30 बजे से</time><span class="act">48 मंत्र संस्कार, मालारोपण विधि, अंक न्यास, मन्त्र न्यास, नेत्रों मिलन, तिलक दान, गुणानुरोपण संस्कार, सूरी मन्त्र, प्राण प्रतिष्ठा, मुखोद्घाटन</span></li><li style="--k:4"><time>दोपहर 03:30 बजे से</time><span class="act">केवलज्ञान उत्पत्ति, समवशरण की रचना, पूज्य आचार्यश्री के मंगल प्रवचन, दिव्य 48 दीपकों से समवशरण की आरती</span></li><li style="--k:5"><time>सायं 07:00 बजे से</time><span class="act">महाआरती</span></li><li style="--k:6"><time>सायं 07:30 बजे से</time><span class="act">शास्त्र प्रवचन</span></li><li class="special" style="--k:7"><span class="special-badge">विशेष रात्रि कार्यक्रम</span><time>रात्रि 08:00 बजे से</time><span class="act">रूपेश जैन संगीत संध्या</span></li></ul>
             <div class="day-nav"><button type="button" class="day-go" data-go="20270102">← पिछला दिन</button><button type="button" class="day-go" data-go="20270104">अगला दिन →</button></div>
           </div>
         </section>
-        <section class="itinerary-day" role="tabpanel" id="panel-20270104" aria-labelledby="tab-20270104" data-date="20270104" data-end="20270105" data-label="4 जनवरी 2027" data-short="4 जन" data-hl="मोक्ष कल्याणक" data-sub="महायज्ञ  · शोभायात्रा">
+        <section class="itinerary-day" role="tabpanel" id="panel-20270104" aria-labelledby="tab-20270104" data-date="20270104" data-end="20270105" data-label="4 जनवरी 2027" data-short="4 जन" data-hl="मोक्ष कल्याणक" data-sub="महायज्ञ · शोभायात्रा">
           <div class="day-head"><span class="day-medal" aria-hidden="true">6</span><span class="itinerary-date">4 जनवरी 2027<small>सोमवार</small></span><span class="itinerary-title">षष्ठम दिवस — मोक्ष कल्याणक</span></div>
           <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:00 बजे से</time><span class="act">जाप, अभिषेक व शांतिधारा, नित्य नियम पूजन, केवल ज्ञान की पूजा</span></li><li style="--k:1"><time>प्रातः 07:00 बजे से</time><span class="act">सम्मेद शिखर जी से भगवान पार्श्वनाथ का मोक्ष गमन, सिद्ध गुणारोपण संस्कार, अग्निकुमार द्वारा अंतिम संस्कार विधि, मोक्ष कल्याणक पूजा, निर्वाण लाडू समर्पण</span></li><li style="--k:2"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:3"><time>प्रातः 10:00 बजे से</time><span class="act">विश्व शांति महायज्ञ, दशांश पूर्णाहुति, आभार प्रदर्शन</span></li><li style="--k:4"><time>दोपहर 01:00 बजे से</time><span class="act">श्रीजी की शोभायात्रा, नूतन वेदी पर जिनबिम्ब विराजमान, कलशारोहण, मस्तकाभिषेक</span></li></ul>
             <div class="day-nav"><button type="button" class="day-go" data-go="20270103">← पिछला दिन</button><span></span></div>
@@ -214,7 +218,6 @@
           <p>Android पर Google Calendar विकल्प चुनें। iPhone पर Apple Calendar के लिए .ics फ़ाइल डाउनलोड करें। फ़ाइल खुलने पर “Add to Calendar / सभी जोड़ें” चुनें। WhatsApp या Instagram के अंदर न खुले तो लिंक को Safari में खोलें।</p>
         </details>
       </div>
-      <p class="draft-note">कार्यक्रम विवरण उपलब्ध कराई गई आधिकारिक प्रतिष्ठा पत्रिका के अनुसार।</p>
     </section>
 
     <!-- ===================== GALLERY (exactly three equal cards) ===================== -->
@@ -259,8 +262,13 @@
     <section class="organizer-section section-pad scallop" id="organizers">
       <div class="section-label">धर्माराधना का मंगल आयोजन</div>
       <h2>महोत्सव <em>परिचय</em></h2>
-      <div class="organizer-panel">
+      <div class="organizer-panel patra">
         <svg class="corner tl" aria-hidden="true"><use href="#corner"/></svg><svg class="corner tr" aria-hidden="true"><use href="#corner"/></svg><svg class="corner bl" aria-hidden="true"><use href="#corner"/></svg><svg class="corner br" aria-hidden="true"><use href="#corner"/></svg>
+        <svg class="patra-seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sealPath" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs>
+          <g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="96" stroke-width="2"/><circle cx="100" cy="100" r="90" stroke-width=".8"/><circle cx="100" cy="100" r="58" stroke-width="1.2"/><circle cx="100" cy="100" r="54" stroke-width=".6"/></g>
+          <text class="seal-ring" fill="currentColor" font-size="13.5"><textPath href="#sealPath" startOffset="0" textLength="480" lengthAdjust="spacing">श्री दिगम्बर जैन पार्श्वनाथ मंदिर एवं सेवा ट्रस्ट • भीलवाड़ा •</textPath></text>
+          <text x="100" y="118" text-anchor="middle" font-size="52" fill="currentColor" class="seal-om">ꣽ</text></svg>
+         <div class="organizer-divider"><svg class="i" aria-hidden="true"><use href="#lotus"/></svg></div>
         <h3>श्री 1008 चिंतामणि पार्श्वनाथ भगवान</h3>
         <p class="organizer-event-title">पंचकल्याणक प्रतिष्ठा महामहोत्सव</p>
         <div class="organizer-divider"><svg class="i" aria-hidden="true"><use href="#lotus"/></svg></div>
@@ -274,20 +282,28 @@
           <div><p class="organizer-label">निवेदक</p><p class="organizer-copy">सकल दिगंबर जैन समाज, भीलवाड़ा</p></div>
         </div>
         <div class="organizer-divider"><svg class="i" aria-hidden="true"><use href="#lotus"/></svg></div>
+        <div class="bearers">
+          <div class="head"><b>दिनेश सेठिया</b><span>अध्यक्ष</span></div>
+          <div><b>सोमेश जैन</b><span>सचिव</span></div>
+          <div><b>अरविन्द जैन</b><span>कोषाध्यक्ष</span></div>
+          <div><b>राजेश पाटनी</b><span>उपाध्यक्ष</span></div>
+        </div>
+        <div class="organizer-divider"><svg class="i" aria-hidden="true"><use href="#lotus"/></svg></div>
         <p class="organizer-label">संपर्क सूत्र</p>
         <div class="contact-numbers">
-          <a href="tel:+919829109625"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>9829109625</a>
-          <a href="tel:+919414461370"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>9414461370</a>
-          <a href="tel:+919950220981"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>9950220981</a>
-          <a href="tel:+919314037273"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>9314037273</a>
+          <a href="tel:+919829109625"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>98291-09625</a>
+          <a href="tel:+919414461370"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>94144-61370</a>
+          <a href="tel:+919314037273"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>93140-37273</a>
+          <a href="tel:+919950220981"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>99502-20981</a>
         </div>
-      </div>
+       </div>
     </section>
 
     <!-- ===================== CLOSING ===================== -->
     <section class="closing section-pad scallop">
+      <div class="toran toran-top" aria-hidden="true"></div>
       <div class="bokeh" aria-hidden="true"><i style="--x:12%;--s:9px;--t:13s;--d:0s;--sway:14"></i><i style="--x:30%;--s:6px;--t:10s;--d:2s;--sway:-18"></i><i style="--x:55%;--s:11px;--t:16s;--d:5s;--sway:12"></i><i style="--x:74%;--s:7px;--t:11s;--d:1s;--sway:-14"></i><i style="--x:88%;--s:10px;--t:15s;--d:7s;--sway:18"></i></div>
-      <svg class="closing-ornament i" aria-hidden="true" style="stroke-width:1.1"><use href="#lotus"/></svg>
+      <div class="diya-row"><svg class="diya" viewBox="0 0 60 74" aria-hidden="true"><defs><radialGradient id="fl1" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#fff6c8"/><stop offset=".45" stop-color="#ffc83d"/><stop offset="1" stop-color="#ee6f1c"/></radialGradient><linearGradient id="bw1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e7b4"/><stop offset=".5" stop-color="#c49a43"/><stop offset="1" stop-color="#8f6a22"/></linearGradient></defs><circle class="glow" cx="30" cy="26" r="22" fill="#ffc83d" opacity=".28"/><path class="flame" d="M30 6C39 19 39 31 30 38 21 31 21 19 30 6Z" fill="url(#fl1)"/><path d="M5 42Q30 70 55 42Q30 51 5 42Z" fill="url(#bw1)" stroke="#74561b" stroke-width=".8"/><ellipse cx="30" cy="42.5" rx="25" ry="3.4" fill="#e2bf66" stroke="#74561b" stroke-width=".6"/><path d="M22 66h16l-2 5H24Z" fill="url(#bw1)"/></svg><svg class="closing-ornament i" aria-hidden="true" style="stroke-width:1.1"><use href="#lotus"/></svg><svg class="diya" viewBox="0 0 60 74" aria-hidden="true"><defs><radialGradient id="fl2" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#fff6c8"/><stop offset=".45" stop-color="#ffc83d"/><stop offset="1" stop-color="#ee6f1c"/></radialGradient><linearGradient id="bw2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e7b4"/><stop offset=".5" stop-color="#c49a43"/><stop offset="1" stop-color="#8f6a22"/></linearGradient></defs><circle class="glow" cx="30" cy="26" r="22" fill="#ffc83d" opacity=".28"/><path class="flame" d="M30 6C39 19 39 31 30 38 21 31 21 19 30 6Z" fill="url(#fl2)"/><path d="M5 42Q30 70 55 42Q30 51 5 42Z" fill="url(#bw2)" stroke="#74561b" stroke-width=".8"/><ellipse cx="30" cy="42.5" rx="25" ry="3.4" fill="#e2bf66" stroke="#74561b" stroke-width=".6"/><path d="M22 66h16l-2 5H24Z" fill="url(#bw2)"/></svg></div>
       <p>आइए, इस मंगलमय अवसर के साक्षी बनें</p><h2>सादर <em>निमंत्रण</em></h2>
       <div class="gold-rule"><i></i><svg class="i" aria-hidden="true"><use href="#lotus"/></svg><i></i></div>
       <p class="closing-date">30 दिसंबर 2026 — 4 जनवरी 2027</p>
@@ -298,6 +314,7 @@
   <footer>
     <div class="footer-mark" aria-hidden="true">ꣽ</div>
     <p>चिंतामणि पंचकल्याणक महोत्सव</p>
+    <small>श्री दिगम्बर जैन पार्श्वनाथ मंदिर एवं सेवा ट्रस्ट</small>
     <small>यश विहार · तिलक नगर, भीलवाड़ा, राजस्थान</small>
     <nav class="social-links" aria-label="महोत्सव के सोशल मीडिया लिंक">
       <a href="https://chat.whatsapp.com/DTbIfR88n9Z9pGYTrVKqOV" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp समूह">WhatsApp समूह <svg class="i" aria-hidden="true" style="width:.9em;height:.9em"><use href="#i-arrow"/></svg></a>

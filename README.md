@@ -1,4 +1,4 @@
-# चिंतामणि पंचकल्याणक महोत्सव — Royal Invitation (v3, compact + lavish)
+# चिंतामणि पंचकल्याणक महोत्सव — Royal Invitation (v4, grand & royal)
 
 ## Files
 - `index.html` + `styles.css` + `script.js` + `assets/` — the full website (host these together: GitHub Pages / Netlify / any web host).
@@ -17,6 +17,11 @@
 - Headings / greeting: **Yatra One** and **Amita** (calligraphic Devanagari), numerals: **Cinzel Decorative**, body: Noto Serif Devanagari. These load from Google Fonts; offline the phone's own Devanagari font is used.
 - Animated headings are split by WORDS only — never letters, so Devanagari conjuncts stay intact.
 - The Jain Om is written ꣽ (U+A8FD) everywhere; a tiny embedded font guarantees it renders on phones whose fonts lack it.
+
+## Royal layer (v4)
+- Marigold **torans** (garlands with hanging pendants) sway across the opening card, the hero and above the closing; a golden **sunburst** turns behind the envelope and the logo; a double gold frame with corner filigree surrounds the opening card; an **embroidered gold border** runs under every scalloped section edge; lotus **finials** crown the arched portraits; two flickering **diyas** flank the lotus in the closing.
+- **Royal patra (trust letterhead)** in the "महोत्सव परिचय" section: ॥ श्री पार्श्वनाथाय नमः ॥, श्री दिगम्बर जैन पार्श्वनाथ मंदिर एवं सेवा ट्रस्ट, PAN, trust office bearers (अध्यक्ष दिनेश सेठिया leading; सचिव / कोषाध्यक्ष / उपाध्यक्ष below), four tap-to-call numbers in letterhead order, office address and a tap-to-mail email, with a faint rotating trust seal. The opening card now carries ॥ श्री पार्श्वनाथाय नमः ॥, and the footer carries the trust name.
+- The blank "दिनांक :" line of the letterhead is a fill-in field, so it is not shown on the website.
 
 ## Schedule (less scrolling)
 - The six days are shown as **highlight tiles in 2 rows x 3** (30 गर्भ · 31 गर्भ उत्तरार्ध · 1 जन्म कल्याणक · 2 कमठ का उपसर्ग · 3 रूपेश जैन संगीत निशा · 4 मोक्ष कल्याणक). Tap a tile to see only that day's full timings; "अगला / पिछला दिन" buttons and arrow keys also work. While the mahotsav is running the page opens on today's day.
