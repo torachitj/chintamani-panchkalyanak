@@ -1,21 +1,36 @@
-# चिंतामणि पंचकल्याणक महोत्सव — Royal Invitation
+# चिंतामणि पंचकल्याणक महोत्सव — Royal Invitation (v3, compact + lavish)
 
 ## Files
-- `index.html` + `styles.css` + `script.js` + `assets/` — the full website (host these together, e.g. GitHub Pages / Netlify).
-- `invitation-standalone.html` — the same invitation as ONE file (CSS, JS and images inlined). Rebuild it any time with `python3 build_standalone.py`.
-- `assets/calendar/*.ics` — one file per day + one for the whole mahotsav (used by the iPhone/Apple Calendar buttons when hosted).
+- `index.html` + `styles.css` + `script.js` + `assets/` — the full website (host these together: GitHub Pages / Netlify / any web host).
+- `invitation-standalone.html` — the same invitation as ONE file. Rebuild any time with `python3 build_standalone.py`.
+- `assets/calendar/*.ics` — one file per day + one for the whole mahotsav (iPhone / Apple Calendar buttons when hosted).
 
-## Calendar
-- **Android / any browser:** "Google Calendar" buttons open a prefilled Google Calendar event (all-day, Asia/Kolkata).
-- **iPhone / Apple Calendar / Outlook:** the `.ics` buttons. Hosted over https they open the real `.ics` files (Safari shows the native "Add to Calendar" sheet). From a standalone/offline copy the file is generated in the browser and downloaded.
-- Each event has a 1-day-before reminder; UIDs are fixed, so re-importing updates rather than duplicates.
-- In-app browsers (WhatsApp/Instagram) often block downloads; the page tells iPhone users to open the link in Safari.
+## What's animated (all of it switches off for people who ask their phone for reduced motion)
+- **Opening:** envelope glides in on a spring curve, the wax seal pulses, sparks of gold light rise; tapping opens the flap, the letter rises and a shower of marigold/rose petals falls (a short haptic buzz on Android).
+- **Hero:** words of the headline bloom in one by one, gold foil text shimmers, a band of light sweeps across the real logo (masked to its exact outline), the date cartouche has a travelling gold light, gold bokeh floats upward, the mandala drifts with scroll.
+- **Scroll:** every section's elements rise in sequence, ornament rules draw outward from the lotus, portraits settle in and drift slowly (with a glowing gold edge), gallery cards sweep with light on hover, a gold progress line runs across the top, a quick-action dock (कार्यक्रम · स्थान · संपर्क · साझा) glides up after the hero.
+- **Schedule:** days open smoothly, the gold timeline draws itself and each programme line slides in; the active day medal glows.
+- **Countdown:** digits roll when they change.
+- Pointer devices (desktop) also get a gentle 3D tilt on the envelope, logo and portrait frames.
+
+## Typography
+- Headings / greeting: **Yatra One** and **Amita** (calligraphic Devanagari), numerals: **Cinzel Decorative**, body: Noto Serif Devanagari. These load from Google Fonts; offline the phone's own Devanagari font is used.
+- Animated headings are split by WORDS only — never letters, so Devanagari conjuncts stay intact.
+- The Jain Om is written ꣽ (U+A8FD) everywhere; a tiny embedded font guarantees it renders on phones whose fonts lack it.
+
+## Schedule (less scrolling)
+- The six days are shown as **highlight tiles in 2 rows x 3** (30 गर्भ · 31 गर्भ उत्तरार्ध · 1 जन्म कल्याणक · 2 कमठ का उपसर्ग · 3 रूपेश जैन संगीत निशा · 4 मोक्ष कल्याणक). Tap a tile to see only that day's full timings; "अगला / पिछला दिन" buttons and arrow keys also work. While the mahotsav is running the page opens on today's day.
+- Both Muniraj sit in one row, the Bhagwan section is image + text side by side, the gallery is a swipeable carousel (3 equal cards), the map is shorter. Page length at 360px: about 6,200px (was about 9,900px).
+- Day tile highlight texts live in `HIGHLIGHTS` inside `build.py` (generated from each day's own programme).
+
+## Calendar — ONE event
+- A single all-day event for the whole mahotsav (30 Dec 2026 - 4 Jan 2027), one Google Calendar button (Android) and one `.ics` button (iPhone / Apple Calendar).
+- Google: prefilled event with the day-wise highlights, venue, Maps link and contacts. `.ics`: the same one event with the complete six-day timings in its description, plus a one-day-before reminder.
+- Hosted over https the `.ics` button opens the real file `assets/calendar/chintamani-panchkalyanak-2026-27.ics` (Safari shows "Add to Calendar"); from a standalone / offline copy the file is generated in the browser.
 
 ## Devotional music
-Put your MP3 at `assets/audio/devotional.mp3`. Until then the "भक्ति संगीत" button shows a short message instead of playing.
+Put your MP3 at `assets/audio/devotional.mp3`. Until then the "भक्ति संगीत" button shows a short message.
 
 ## Notes
-- Official logo: the exact transparent emblem, shown on the FRONT of the envelope (above flap and pocket) and in the hero. `official-emblem-1000.webp` is only a lighter copy of the same artwork for faster loading; the original PNG is still the fallback.
-- Both portraits are the original files, untouched (framed with CSS only). `temple-side.jpg` has a black strip baked into its bottom; it is cropped in CSS, the file itself is unchanged.
-- Jain Om is written ꣽ (U+A8FD) everywhere. A tiny embedded font guarantees the glyph shows on phones whose system fonts lack it.
-- Fonts (Tiro Devanagari Hindi, Noto Serif/Sans Devanagari, Cormorant Garamond) load from Google Fonts; offline, the phone's own Devanagari font is used.
+- All original photos/logo are byte-identical; portraits are framed with CSS only (the slow drift is a gentle zoom within the frame).
+- `temple-side.jpg` has a black strip baked into its bottom; it is cropped in CSS, the file is unchanged.

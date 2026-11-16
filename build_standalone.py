@@ -19,7 +19,7 @@ html = re.sub(r'<picture([^>]*)>\s*<source type="image/webp" srcset="([^"]+)">\s
 html = html.replace('<link rel="stylesheet" href="styles.css" />', '<style>\n' + read('styles.css') + '\n</style>')
 html = html.replace('<script src="script.js"></script>', '<script>\n' + read('script.js') + '\n</script>')
 # calendar: no hosted files in a standalone copy -> always generate in the browser
-html = re.sub(r'(data-ics="[^"]+") data-static="1" href="assets/calendar/[^"]+"', r'\1 href="#"', html)
+html = re.sub(r'(data-ics) data-static="1" href="assets/calendar/[^"]+"', r'\1 href="#"', html)
 # inline every local image / icon
 def inline(m):
     return m.group(1) + data_uri(m.group(2)) + m.group(3)

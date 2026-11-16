@@ -13,7 +13,7 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&family=Tiro+Devanagari+Hindi&family=Yatra+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <script>
     document.documentElement.classList.add('js');
@@ -42,11 +42,13 @@
     <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path d="M9.2 8.4c-.3.6-.3 1.4.4 2.6 1 1.7 2.4 2.9 4.2 3.5.8.2 1.4-.1 1.8-.8l.1-.4-1.7-.9-.7.7c-1.1-.5-1.9-1.3-2.5-2.4l.6-.7-.8-1.7z"/></symbol>
   </defs>
 </svg>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <canvas class="fx" id="fx" aria-hidden="true"></canvas>
 
   <!-- ===================== OPENING ENVELOPE ===================== -->
   <section class="gate" id="invitationGate" aria-label="मंगल आमंत्रण खोलें">
     <svg class="gate-mandala" aria-hidden="true" viewBox="0 0 400 400"><use href="#mandala"/></svg>
-    <div class="gate-top">श्री जिनेन्द्राय नमः</div>
+    <div class="gate-top">श्री पार्श्वनाथाय नमः</div>
     <p class="gate-kicker">भीलवाड़ा की पावन धरा पर</p>
     <button class="envelope" id="gateEnvelope" type="button" tabindex="-1" aria-hidden="true">
       <span class="env-back"></span>
@@ -62,11 +64,12 @@
         <source type="image/webp" srcset="assets/images/official-emblem-1000.webp">
         <img class="env-logo" src="assets/images/official-emblem-transparent.png" alt="चिंतामणि पंचकल्याणक आधिकारिक लोगो" width="1408" height="992" decoding="async" fetchpriority="high">
       </picture>
+      <span class="env-glint glint" aria-hidden="true"></span>
       <span class="env-seal" aria-hidden="true">ꣽ</span>
     </button>
     <p class="gate-instruction">आपके लिए एक मंगल निमंत्रण</p>
     <button class="gate-open-btn" id="openInvitation" type="button">आमंत्रण खोलें <svg class="i" aria-hidden="true"><use href="#i-down"/></svg></button>
-    <div class="gate-bottom">यश विहार पैलेस · तिलक नगर · भीलवाड़ा</div>
+    <div class="gate-bottom">यश विहार · तिलक नगर · भीलवाड़ा</div>
   </section>
 
   <header class="topbar">
@@ -81,14 +84,15 @@
   <main id="main" tabindex="-1">
     <!-- ===================== HERO ===================== -->
     <section class="hero section-pad" id="home">
+      <div class="bokeh" aria-hidden="true"><i style="--x:8%;--s:10px;--t:14s;--d:0s;--sway:18"></i><i style="--x:22%;--s:6px;--t:11s;--d:3s;--sway:-22"></i><i style="--x:36%;--s:12px;--t:17s;--d:6s;--sway:14"></i><i style="--x:52%;--s:7px;--t:12s;--d:1.5s;--sway:-16"></i><i style="--x:66%;--s:11px;--t:16s;--d:8s;--sway:20"></i><i style="--x:78%;--s:6px;--t:10s;--d:4.5s;--sway:-12"></i><i style="--x:90%;--s:9px;--t:15s;--d:10s;--sway:16"></i><i style="--x:45%;--s:5px;--t:9s;--d:7s;--sway:-10"></i></div>
       <svg class="hero-mandala" aria-hidden="true" viewBox="0 0 400 400"><use href="#mandala"/></svg>
       <div class="hero-frame" aria-hidden="true">
         <svg class="corner tl"><use href="#corner"/></svg><svg class="corner tr"><use href="#corner"/></svg>
         <svg class="corner bl"><use href="#corner"/></svg><svg class="corner br"><use href="#corner"/></svg>
       </div>
       <div class="hero-inner">
-        <div class="eyebrow"><span></span> श्री जिनेन्द्राय नमः <span></span></div>
-        <div class="emblem-slot official-emblem">
+        <div class="eyebrow"><span></span> श्री पार्श्वनाथाय  नमः <span></span></div>
+        <div class="emblem-slot official-emblem"><span class="glint" aria-hidden="true"></span>
           <picture>
             <source type="image/webp" srcset="assets/images/official-emblem-1000.webp">
             <img src="assets/images/official-emblem-transparent.png" alt="चिंतामणि पंचकल्याणक महोत्सव का आधिकारिक लोगो" width="1408" height="992" decoding="async">
@@ -100,7 +104,7 @@
         <div class="gold-rule"><i></i><svg class="i" aria-hidden="true"><use href="#lotus"/></svg><i></i></div>
         <p class="hero-invite">भक्ति • धर्माराधना • आत्मकल्याण</p>
         <p class="hero-date">30 दिसंबर 2026 <b>से</b> 4 जनवरी 2027</p>
-        <p class="hero-place">यश विहार पैलेस · तिलक नगर, भीलवाड़ा, राजस्थान</p>
+        <p class="hero-place">यश विहार · तिलक नगर, भीलवाड़ा, राजस्थान</p>
         <a class="btn primary-cta" href="#mahotsav">मंगल आमंत्रण <svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a>
         <nav class="hero-social" aria-label="हमसे सोशल मीडिया पर जुड़ें">
           <a class="social-chip whatsapp" href="https://chat.whatsapp.com/DTbIfR88n9Z9pGYTrVKqOV" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp समूह</span><b><svg class="i" aria-hidden="true" style="width:.9em;height:.9em"><use href="#i-arrow"/></svg></b></a>
@@ -120,12 +124,12 @@
       <p class="intro-copy">परम पूज्य युगप्रधान पट्टाचार्य 108 श्री विशुद्ध सागर जी महाराज के पावन सान्निध्य एवं श्रुत संवेगी मुनि श्री 108 आदित्य सागर जी महाराज ससंघ के कुशल निर्देशन में आयोजित इस पावन महोत्सव में सम्मिलित होकर धर्मलाभ प्राप्त करें।</p>
       <div class="blessing-people">
         <div class="person">
-          <div class="acharya-frame photo-frame"><div class="photo-mat"><img src="assets/images/acharya-vishuddha-sagar-portrait.png" alt="परम पूज्य पट्टाचार्य श्री विशुद्ध सागर जी महाराज" width="1536" height="1198" loading="lazy" decoding="async"></div></div>
+          <div class="acharya-frame photo-frame"><div class="photo-mat"><div class="photo-clip"><img src="assets/images/acharya-vishuddha-sagar-portrait.png" alt="परम पूज्य पट्टाचार्य श्री विशुद्ध सागर जी महाराज" width="1536" height="1198" loading="lazy" decoding="async"></div></div></div>
           <p class="acharya-caption">पावन सान्निध्य</p>
           <h3 class="acharya-name">पट्टाचार्य भगवन्त श्री विशुद्ध सागर जी यतिराज ससंघ</h3>
         </div>
         <div class="person">
-          <div class="munishree-frame photo-frame"><div class="photo-mat"><img src="assets/images/muni-aditya-sagar.jpg" alt="श्रुतसंवेगी श्रमण श्री 108 आदित्य सागर जी मुनिराज" width="1436" height="1536" loading="lazy" decoding="async"></div></div>
+          <div class="munishree-frame photo-frame"><div class="photo-mat"><div class="photo-clip"><img src="assets/images/muni-aditya-sagar.jpg" alt="श्रुतसंवेगी श्रमण श्री 108 आदित्य सागर जी मुनिराज" width="1436" height="1536" loading="lazy" decoding="async"></div></div></div>
           <p class="acharya-caption">मंगल निर्देशन</p>
           <h3 class="acharya-name">श्रुतसंवेगी श्रमण श्री 108 आदित्य सागर जी मुनिराज ससंघ</h3>
         </div>
@@ -144,58 +148,70 @@
 
     <!-- ===================== IDOL ===================== -->
     <section class="idol-section section-pad scallop">
-      <div class="idol-image photo-frame"><div class="photo-mat"><img src="assets/images/bhagwan-parshwanath-closeup.jpg" alt="भगवान पार्श्वनाथ की मूल प्रतिमा" width="1152" height="1536" loading="lazy" decoding="async"></div></div>
+      <div class="idol-image photo-frame"><div class="photo-mat"><div class="photo-clip"><img src="assets/images/bhagwan-parshwanath-closeup.jpg" alt="भगवान पार्श्वनाथ की मूल प्रतिमा" width="1152" height="1536" loading="lazy" decoding="async"></div></div></div>
       <div class="idol-copy"><div class="section-label">श्री 1008 भगवान पार्श्वनाथ</div><h2>वंदन हो<br><em>वीतराग प्रभु के चरणों में</em></h2><p>आत्मकल्याण की भावना, संयम और जिनवाणी के मंगल संदेश के साथ पंचकल्याणक महोत्सव में धर्ममय सहभागिता का पावन अवसर।</p></div>
     </section>
 
     <!-- ===================== SCHEDULE ===================== -->
     <section class="schedule-section section-pad scallop" id="schedule">
       <div class="section-label">आधिकारिक प्रतिष्ठा पत्रिका के अनुसार</div><h2>छह दिवसीय <em>कार्यक्रम / इटिनरेरी</em></h2>
-      <p class="section-intro">30 दिसंबर 2026 से 4 जनवरी 2027 तक का विस्तृत कार्यक्रम। किसी दिन को खोलकर समय-सारणी देखें और उसे अपने कैलेंडर में जोड़ें।</p>
+      <p class="section-intro">30 दिसंबर 2026 से 4 जनवरी 2027। किसी भी दिन को छूकर उसकी पूरी समय-सारणी देखें।</p>
       <p class="section-intro special-night-note">विशेष रात्रि कार्यक्रम: 2 जनवरी रात 08:00 बजे — पार्श्वनाथ-कमठ उपसर्ग नाटिका; 3 जनवरी रात 08:00 बजे — रूपेश जैन संगीत निशा।</p>
-      <div class="calendar-toolbar">
-        <div class="calendar-actions calendar-all-actions">
-          <a class="cal-btn google calendar-all-btn" id="addAllGoogleCalendar" data-gcal="all" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%201008%20%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A4%BE%E0%A4%A5%20%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B5&amp;dates=20261230%2F20270105&amp;location=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;ctz=Asia%2FKolkata" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Google Calendar में पूरा महोत्सव जोड़ें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cal-btn ics calendar-all-btn ics-calendar-btn" id="addAllCalendar" data-ics="all" data-static="1" href="assets/calendar/chintamani-panchkalyanak-2026-27.ics"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Apple / अन्य कैलेंडर के लिए .ics डाउनलोड करें</a>
-        </div>
-        <p>Android पर Google Calendar विकल्प चुनें। iPhone पर Apple Calendar के लिए .ics फ़ाइल डाउनलोड करें।</p>
-        <p>iPhone: फ़ाइल खुलने पर “Add to Calendar / सभी जोड़ें” चुनें। WhatsApp या Instagram के अंदर न खुले तो लिंक को Safari में खोलें।</p>
-      </div>
       <div class="schedule-list itinerary-list">
-        <details class="itinerary-day" data-date="20261230" data-end="20261231" open>
-          <summary><span class="day-medal" aria-hidden="true">1</span><span class="itinerary-date">30 दिसंबर 2026<small>बुधवार</small></span><span class="itinerary-title">प्रथम दिवस — गर्भ कल्याणक (पूर्वार्ध)</span><span class="itinerary-chevron" aria-hidden="true"></span></summary>
-          <div class="itinerary-content"><ul><li><time>प्रातः 06:30 बजे से</time><span class="act">जिन आज्ञा, आचार्य निमंत्रण, गुरु आज्ञा, भव्य घटयात्रा</span></li><li><time>प्रातः 08:00 बजे से</time><span class="act">ध्वजारोहण, भेरी तारण, मंडप उद्घाटन, प्रतिष्ठा मण्डप, वेदी शुद्धि, मण्डप में प्रभु विराजमान, अभिषेक, शांतिधारा, नित्य पूजन, कलश स्थापना, अखंड दीप प्रज्ज्वलन</span></li><li><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li><time>दोपहर 12:30 बजे से</time><span class="act">अंकन्यास, सकलीकरण, इंद्र प्रतिष्ठा, मण्डप प्रतिष्ठा, जाप अनुष्ठान, अंकुरारोपण, याग मंडल विधान, अर्चना प्रारम्भ</span></li><li><time>दोपहर 03:00 बजे से</time><span class="act">पूज्य मुनिश्री के मंगल प्रवचन</span></li><li><time>सायं 06:00 बजे से</time><span class="act">संगीतमय श्रीजी की महाआरती</span></li><li><time>रात्रि 08:00 बजे से</time><span class="act">गर्भ कल्याणक (पूर्व रूप): सौधर्म इन्द्र की सभा, तत्त्व चर्चा, सौधर्म इन्द्र का आसन कम्पायमान, धनपति कुबेर को आज्ञा, कुबेर द्वारा वाराणसी (काशी) नगरी की रचना, रत्न वृष्टि, सोलह स्वप्न दर्शन</span></li></ul>
-            <div class="calendar-actions"><a class="cal-btn google google-calendar-btn" data-gcal="20261230" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%201008%20%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A4%BE%E0%A4%A5%20%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B5%20%E2%80%94%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A5%E0%A4%AE%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A4%B8%20%E2%80%94%20%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%AD%20%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%28%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%29&amp;dates=20261230%2F20261231&amp;location=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;ctz=Asia%2FKolkata" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Google Calendar में जोड़ें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cal-btn ics ics-calendar-btn" data-ics="20261230" data-static="1" href="assets/calendar/panchkalyanak-20261230.ics"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Apple / अन्य कैलेंडर (.ics)</a></div>
+        <div class="day-tabs" role="tablist" aria-label="दिन चुनें — हर दिन की झलक">
+          <button class="day-tab" type="button" role="tab" id="tab-20261230" aria-controls="panel-20261230" aria-selected="true" tabindex="0" data-day="20261230"><span class="dt-num">30</span><span class="dt-mon">दिसं · बुध</span><span class="dt-hl">गर्भ कल्याणक</span><span class="dt-sub">पूर्वार्ध · सोलह स्वप्न</span></button>
+          <button class="day-tab" type="button" role="tab" id="tab-20261231" aria-controls="panel-20261231" aria-selected="false" tabindex="-1" data-day="20261231"><span class="dt-num">31</span><span class="dt-mon">दिसं · गुरु</span><span class="dt-hl">गर्भ कल्याणक</span><span class="dt-sub">उत्तरार्ध · स्वप्न फल</span></button>
+          <button class="day-tab" type="button" role="tab" id="tab-20270101" aria-controls="panel-20270101" aria-selected="false" tabindex="-1" data-day="20270101"><span class="dt-num">1</span><span class="dt-mon">जन · शुक्र</span><span class="dt-hl">जन्म कल्याणक</span><span class="dt-sub">108 कलश अभिषेक</span></button>
+          <button class="day-tab" type="button" role="tab" id="tab-20270102" aria-controls="panel-20270102" aria-selected="false" tabindex="-1" data-day="20270102"><span class="dt-num">2</span><span class="dt-mon">जन · शनि</span><span class="dt-hl">तप कल्याणक</span><span class="dt-sub">कमठ का उपसर्ग</span></button>
+          <button class="day-tab" type="button" role="tab" id="tab-20270103" aria-controls="panel-20270103" aria-selected="false" tabindex="-1" data-day="20270103"><span class="dt-num">3</span><span class="dt-mon">जन · रवि</span><span class="dt-hl">ज्ञान कल्याणक</span><span class="dt-sub">रूपेश जैन संगीत निशा</span></button>
+          <button class="day-tab" type="button" role="tab" id="tab-20270104" aria-controls="panel-20270104" aria-selected="false" tabindex="-1" data-day="20270104"><span class="dt-num">4</span><span class="dt-mon">जन · सोम</span><span class="dt-hl">मोक्ष कल्याणक</span><span class="dt-sub">निर्वाण लाडू · शोभायात्रा</span></button>
+        </div>
+        <div class="day-panels">
+        <section class="itinerary-day is-active" role="tabpanel" id="panel-20261230" aria-labelledby="tab-20261230" data-date="20261230" data-end="20261231" data-label="30 दिसंबर 2026" data-short="30 दिसं" data-hl="गर्भ कल्याणक" data-sub="पूर्वार्ध · सोलह स्वप्न">
+          <div class="day-head"><span class="day-medal" aria-hidden="true">1</span><span class="itinerary-date">30 दिसंबर 2026<small>बुधवार</small></span><span class="itinerary-title">प्रथम दिवस — गर्भ कल्याणक (पूर्वार्ध)</span></div>
+          <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:30 बजे से</time><span class="act">जिन आज्ञा, आचार्य निमंत्रण, गुरु आज्ञा, भव्य घटयात्रा</span></li><li style="--k:1"><time>प्रातः 08:00 बजे से</time><span class="act">ध्वजारोहण, भेरी तारण, मंडप उद्घाटन, प्रतिष्ठा मण्डप, वेदी शुद्धि, मण्डप में प्रभु विराजमान, अभिषेक, शांतिधारा, नित्य पूजन, कलश स्थापना, अखंड दीप प्रज्ज्वलन</span></li><li style="--k:2"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:3"><time>दोपहर 12:30 बजे से</time><span class="act">अंकन्यास, सकलीकरण, इंद्र प्रतिष्ठा, मण्डप प्रतिष्ठा, जाप अनुष्ठान, अंकुरारोपण, याग मंडल विधान, अर्चना प्रारम्भ</span></li><li style="--k:4"><time>दोपहर 03:00 बजे से</time><span class="act">पूज्य मुनिश्री के मंगल प्रवचन</span></li><li style="--k:5"><time>सायं 06:00 बजे से</time><span class="act">संगीतमय श्रीजी की महाआरती</span></li><li style="--k:6"><time>रात्रि 08:00 बजे से</time><span class="act">गर्भ कल्याणक (पूर्व रूप): सौधर्म इन्द्र की सभा, तत्त्व चर्चा, सौधर्म इन्द्र का आसन कम्पायमान, धनपति कुबेर को आज्ञा, कुबेर द्वारा वाराणसी (काशी) नगरी की रचना, रत्न वृष्टि, सोलह स्वप्न दर्शन</span></li></ul>
+            <div class="day-nav"><span></span><button type="button" class="day-go" data-go="20261231">अगला दिन →</button></div>
           </div>
-        </details>
-        <details class="itinerary-day" data-date="20261231" data-end="20270101">
-          <summary><span class="day-medal" aria-hidden="true">2</span><span class="itinerary-date">31 दिसंबर 2026<small>गुरुवार</small></span><span class="itinerary-title">द्वितीय दिवस — गर्भ कल्याणक (उत्तरार्ध)</span><span class="itinerary-chevron" aria-hidden="true"></span></summary>
-          <div class="itinerary-content"><ul><li><time>प्रातः 06:30 बजे से</time><span class="act">जाप्य, अभिषेक व शांतिधारा, नित्य नियम पूजन, गर्भ कल्याणक पूजा, हवन, याग मंडल आराधना</span></li><li><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li><time>दोपहर 12:30 बजे से</time><span class="act">मंदिर जी में वेदी शुद्धि, वेदी संस्कार</span></li><li><time>दोपहर 02:00 बजे से</time><span class="act">सीमांतनी क्रिया</span></li><li><time>दोपहर 03:30 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li><time>सायं 06:00 बजे से</time><span class="act">श्रीजी की संगीतमय आरती</span></li><li><time>रात्रि 08:00 बजे से</time><span class="act">शास्त्र सभा, स्वप्न फल कुबेर द्वारा, अष्टकुमारियों द्वारा जिनमाता (वामादेवी) की सेवा, मंगल स्नान, वस्त्र भेंट, माता की आरती, माता का शृंगार, 56 कुमारियों द्वारा दिव्य भेंट, देवियों द्वारा गूढ़ प्रश्नोत्तर एवं माता का शयन</span></li></ul>
-            <div class="calendar-actions"><a class="cal-btn google google-calendar-btn" data-gcal="20261231" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%201008%20%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A4%BE%E0%A4%A5%20%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B5%20%E2%80%94%20%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%80%E0%A4%AF%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A4%B8%20%E2%80%94%20%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%AD%20%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%28%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%29&amp;dates=20261231%2F20270101&amp;location=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;ctz=Asia%2FKolkata" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Google Calendar में जोड़ें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cal-btn ics ics-calendar-btn" data-ics="20261231" data-static="1" href="assets/calendar/panchkalyanak-20261231.ics"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Apple / अन्य कैलेंडर (.ics)</a></div>
+        </section>
+        <section class="itinerary-day" role="tabpanel" id="panel-20261231" aria-labelledby="tab-20261231" data-date="20261231" data-end="20270101" data-label="31 दिसंबर 2026" data-short="31 दिसं" data-hl="गर्भ कल्याणक" data-sub="उत्तरार्ध · स्वप्न फल">
+          <div class="day-head"><span class="day-medal" aria-hidden="true">2</span><span class="itinerary-date">31 दिसंबर 2026<small>गुरुवार</small></span><span class="itinerary-title">द्वितीय दिवस — गर्भ कल्याणक (उत्तरार्ध)</span></div>
+          <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:30 बजे से</time><span class="act">जाप्य, अभिषेक व शांतिधारा, नित्य नियम पूजन, गर्भ कल्याणक पूजा, हवन, याग मंडल आराधना</span></li><li style="--k:1"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:2"><time>दोपहर 12:30 बजे से</time><span class="act">मंदिर जी में वेदी शुद्धि, वेदी संस्कार</span></li><li style="--k:3"><time>दोपहर 02:00 बजे से</time><span class="act">सीमांतनी क्रिया</span></li><li style="--k:4"><time>दोपहर 03:30 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:5"><time>सायं 06:00 बजे से</time><span class="act">श्रीजी की संगीतमय आरती</span></li><li style="--k:6"><time>रात्रि 08:00 बजे से</time><span class="act">शास्त्र सभा, स्वप्न फल कुबेर द्वारा, अष्टकुमारियों द्वारा जिनमाता (वामादेवी) की सेवा, मंगल स्नान, वस्त्र भेंट, माता की आरती, माता का शृंगार, 56 कुमारियों द्वारा दिव्य भेंट, देवियों द्वारा गूढ़ प्रश्नोत्तर एवं माता का शयन</span></li></ul>
+            <div class="day-nav"><button type="button" class="day-go" data-go="20261230">← पिछला दिन</button><button type="button" class="day-go" data-go="20270101">अगला दिन →</button></div>
           </div>
-        </details>
-        <details class="itinerary-day" data-date="20270101" data-end="20270102">
-          <summary><span class="day-medal" aria-hidden="true">3</span><span class="itinerary-date">1 जनवरी 2027<small>शुक्रवार</small></span><span class="itinerary-title">तृतीय दिवस — जन्म कल्याणक</span><span class="itinerary-chevron" aria-hidden="true"></span></summary>
-          <div class="itinerary-content"><ul><li><time>प्रातः 06:30 बजे से</time><span class="act">जाप्य, अभिषेक व शांतिधारा, नित्य नियम पूजन, सौधर्म इन्द्र का आसन कम्पायमान, शची इन्द्राणी द्वारा जिन बालक (पार्श्वनाथ) का प्रथम दर्शन व सौधर्म इन्द्र को सौंपना, इन्द्र द्वारा एक हजार नेत्रों से प्रभु दर्शन</span></li><li><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li><time>प्रातः 10:30 बजे से</time><span class="act">सुमेरु पर्वत (पांडुकशिला) की तरफ भव्य जुलूसपूर्वक प्रस्थान व 108 कलशों से जन्माभिषेक, बधाइयाँ</span></li><li><time>दोपहर 03:30 बजे से</time><span class="act">पूज्य मुनिश्री के मंगल प्रवचन</span></li><li><time>सायं 06:00 बजे से</time><span class="act">महाआरती</span></li><li><time>सायं 07:30 बजे से</time><span class="act">शास्त्र सभा</span></li><li><time>रात्रि 08:00 बजे से</time><span class="act">अंगुष्ठ में मधुरत्रय की स्थापना, इन्द्र का आनन्द वर्तन, भगवान का पालना झुलाना, बाल लीला एवं कुमार क्रीड़ा</span></li></ul>
-            <div class="calendar-actions"><a class="cal-btn google google-calendar-btn" data-gcal="20270101" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%201008%20%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A4%BE%E0%A4%A5%20%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B5%20%E2%80%94%20%E0%A4%A4%E0%A5%83%E0%A4%A4%E0%A5%80%E0%A4%AF%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A4%B8%20%E2%80%94%20%E0%A4%9C%E0%A4%A8%E0%A5%8D%E0%A4%AE%20%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95&amp;dates=20270101%2F20270102&amp;location=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;ctz=Asia%2FKolkata" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Google Calendar में जोड़ें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cal-btn ics ics-calendar-btn" data-ics="20270101" data-static="1" href="assets/calendar/panchkalyanak-20270101.ics"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Apple / अन्य कैलेंडर (.ics)</a></div>
+        </section>
+        <section class="itinerary-day" role="tabpanel" id="panel-20270101" aria-labelledby="tab-20270101" data-date="20270101" data-end="20270102" data-label="1 जनवरी 2027" data-short="1 जन" data-hl="जन्म कल्याणक" data-sub="108 कलश अभिषेक">
+          <div class="day-head"><span class="day-medal" aria-hidden="true">3</span><span class="itinerary-date">1 जनवरी 2027<small>शुक्रवार</small></span><span class="itinerary-title">तृतीय दिवस — जन्म कल्याणक</span></div>
+          <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:30 बजे से</time><span class="act">जाप्य, अभिषेक व शांतिधारा, नित्य नियम पूजन, सौधर्म इन्द्र का आसन कम्पायमान, शची इन्द्राणी द्वारा जिन बालक (पार्श्वनाथ) का प्रथम दर्शन व सौधर्म इन्द्र को सौंपना, इन्द्र द्वारा एक हजार नेत्रों से प्रभु दर्शन</span></li><li style="--k:1"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:2"><time>प्रातः 10:30 बजे से</time><span class="act">सुमेरु पर्वत (पांडुकशिला) की तरफ भव्य जुलूसपूर्वक प्रस्थान व 108 कलशों से जन्माभिषेक, बधाइयाँ</span></li><li style="--k:3"><time>दोपहर 03:30 बजे से</time><span class="act">पूज्य मुनिश्री के मंगल प्रवचन</span></li><li style="--k:4"><time>सायं 06:00 बजे से</time><span class="act">महाआरती</span></li><li style="--k:5"><time>सायं 07:30 बजे से</time><span class="act">शास्त्र सभा</span></li><li style="--k:6"><time>रात्रि 08:00 बजे से</time><span class="act">अंगुष्ठ में मधुरत्रय की स्थापना, इन्द्र का आनन्द वर्तन, भगवान का पालना झुलाना, बाल लीला एवं कुमार क्रीड़ा</span></li></ul>
+            <div class="day-nav"><button type="button" class="day-go" data-go="20261231">← पिछला दिन</button><button type="button" class="day-go" data-go="20270102">अगला दिन →</button></div>
           </div>
-        </details>
-        <details class="itinerary-day" data-date="20270102" data-end="20270103">
-          <summary><span class="day-medal" aria-hidden="true">4</span><span class="itinerary-date">2 जनवरी 2027<small>शनिवार</small></span><span class="itinerary-title">चतुर्थ दिवस — तप कल्याणक</span><span class="itinerary-chevron" aria-hidden="true"></span></summary>
-          <div class="itinerary-content"><ul><li><time>प्रातः 06:00 बजे से</time><span class="act">जाप्य, अभिषेक व शांतिधारा, नित्य नियम पूजन, शांति हवन, जन्म कल्याणक पूजा</span></li><li><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li><time>दोपहर 12:15 बजे से</time><span class="act">राज दरबार, कमठ के उपसर्ग का प्रसंग / वैराग्य दर्शन, लौकांतिक देवों का आगमन, दीक्षा हेतु वन गमन व दीक्षा विधि</span></li><li><time>दोपहर 03:30 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li><time>सायं 06:00 बजे से</time><span class="act">महाआरती</span></li><li><time>सायं 07:30 बजे से</time><span class="act">शास्त्र प्रवचन</span></li><li class="special"><span class="special-badge">विशेष रात्रि कार्यक्रम</span><time>रात्रि 08:00 बजे से</time><span class="act">पार्श्वनाथ-कमठ उपसर्ग नाटिका</span></li></ul>
-            <div class="calendar-actions"><a class="cal-btn google google-calendar-btn" data-gcal="20270102" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%201008%20%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A4%BE%E0%A4%A5%20%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B5%20%E2%80%94%20%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%A5%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A4%B8%20%E2%80%94%20%E0%A4%A4%E0%A4%AA%20%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95&amp;dates=20270102%2F20270103&amp;location=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;ctz=Asia%2FKolkata" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Google Calendar में जोड़ें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cal-btn ics ics-calendar-btn" data-ics="20270102" data-static="1" href="assets/calendar/panchkalyanak-20270102.ics"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Apple / अन्य कैलेंडर (.ics)</a></div>
+        </section>
+        <section class="itinerary-day" role="tabpanel" id="panel-20270102" aria-labelledby="tab-20270102" data-date="20270102" data-end="20270103" data-label="2 जनवरी 2027" data-short="2 जन" data-hl="तप कल्याणक" data-sub="कमठ का उपसर्ग">
+          <div class="day-head"><span class="day-medal" aria-hidden="true">4</span><span class="itinerary-date">2 जनवरी 2027<small>शनिवार</small></span><span class="itinerary-title">चतुर्थ दिवस — तप कल्याणक</span></div>
+          <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:00 बजे से</time><span class="act">जाप्य, अभिषेक व शांतिधारा, नित्य नियम पूजन, शांति हवन, जन्म कल्याणक पूजा</span></li><li style="--k:1"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:2"><time>दोपहर 12:15 बजे से</time><span class="act">राज दरबार, कमठ का प्रसंग / वैराग्य दर्शन, लौकांतिक देवों का आगमन, दीक्षा हेतु वन गमन व दीक्षा विधि</span></li><li style="--k:3"><time>दोपहर 03:30 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:4"><time>सायं 06:00 बजे से</time><span class="act">महाआरती</span></li><li style="--k:5"><time>सायं 07:30 बजे से</time><span class="act">शास्त्र प्रवचन</span></li><li class="special" style="--k:6"><span class="special-badge">विशेष रात्रि कार्यक्रम</span><time>रात्रि 08:00 बजे से</time><span class="act">पार्श्वनाथ-कमठ उपसर्ग नाटिका</span></li></ul>
+            <div class="day-nav"><button type="button" class="day-go" data-go="20270101">← पिछला दिन</button><button type="button" class="day-go" data-go="20270103">अगला दिन →</button></div>
           </div>
-        </details>
-        <details class="itinerary-day" data-date="20270103" data-end="20270104">
-          <summary><span class="day-medal" aria-hidden="true">5</span><span class="itinerary-date">3 जनवरी 2027<small>रविवार</small></span><span class="itinerary-title">पंचम दिवस — ज्ञान कल्याणक</span><span class="itinerary-chevron" aria-hidden="true"></span></summary>
-          <div class="itinerary-content"><ul><li><time>प्रातः 06:30 बजे से</time><span class="act">अभिषेक व शांतिधारा, नित्य नियम पूजन, तप कल्याणक पूजा, हवन</span></li><li><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li><time>प्रातः 10:00 बजे से</time><span class="act">महामुनिराज जी की प्रथम आहारचर्या (राजा धन्य द्वारा)</span></li><li><time>दोपहर 12:30 बजे से</time><span class="act">48 मंत्र संस्कार, मालारोपण विधि, अंक न्यास, मन्त्र न्यास, नेत्रों मिलन, तिलक दान, गुणानुरोपण संस्कार, सूरी मन्त्र, प्राण प्रतिष्ठा, मुखोद्घाटन</span></li><li><time>दोपहर 03:30 बजे से</time><span class="act">केवलज्ञान उत्पत्ति, समवशरण की रचना, पूज्य आचार्यश्री के मंगल प्रवचन, दिव्य 48 दीपकों से समवशरण की आरती</span></li><li><time>सायं 07:00 बजे से</time><span class="act">महाआरती</span></li><li><time>सायं 07:30 बजे से</time><span class="act">शास्त्र प्रवचन</span></li><li class="special"><span class="special-badge">विशेष रात्रि कार्यक्रम</span><time>रात्रि 08:00 बजे से</time><span class="act">रूपेश जैन संगीत निशा</span></li></ul>
-            <div class="calendar-actions"><a class="cal-btn google google-calendar-btn" data-gcal="20270103" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%201008%20%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A4%BE%E0%A4%A5%20%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B5%20%E2%80%94%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%AE%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A4%B8%20%E2%80%94%20%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95&amp;dates=20270103%2F20270104&amp;location=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;ctz=Asia%2FKolkata" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Google Calendar में जोड़ें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cal-btn ics ics-calendar-btn" data-ics="20270103" data-static="1" href="assets/calendar/panchkalyanak-20270103.ics"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Apple / अन्य कैलेंडर (.ics)</a></div>
+        </section>
+        <section class="itinerary-day" role="tabpanel" id="panel-20270103" aria-labelledby="tab-20270103" data-date="20270103" data-end="20270104" data-label="3 जनवरी 2027" data-short="3 जन" data-hl="ज्ञान कल्याणक" data-sub="रूपेश जैन संगीत संध्या">
+          <div class="day-head"><span class="day-medal" aria-hidden="true">5</span><span class="itinerary-date">3 जनवरी 2027<small>रविवार</small></span><span class="itinerary-title">पंचम दिवस — ज्ञान कल्याणक</span></div>
+          <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:30 बजे से</time><span class="act">अभिषेक व शांतिधारा, नित्य नियम पूजन, तप कल्याणक पूजा, हवन</span></li><li style="--k:1"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:2"><time>प्रातः 10:00 बजे से</time><span class="act">महामुनिराज जी की प्रथम आहारचर्या (राजा धन्य द्वारा)</span></li><li style="--k:3"><time>दोपहर 12:30 बजे से</time><span class="act">48 मंत्र संस्कार, मालारोपण विधि, अंक न्यास, मन्त्र न्यास, नेत्रों मिलन, तिलक दान, गुणानुरोपण संस्कार, सूरी मन्त्र, प्राण प्रतिष्ठा, मुखोद्घाटन</span></li><li style="--k:4"><time>दोपहर 03:30 बजे से</time><span class="act">केवलज्ञान उत्पत्ति, समवशरण की रचना, पूज्य आचार्यश्री के मंगल प्रवचन, दिव्य 48 दीपकों से समवशरण की आरती</span></li><li style="--k:5"><time>सायं 07:00 बजे से</time><span class="act">महाआरती</span></li><li style="--k:6"><time>सायं 07:30 बजे से</time><span class="act">शास्त्र प्रवचन</span></li><li class="special" style="--k:7"><span class="special-badge">विशेष रात्रि कार्यक्रम</span><time>रात्रि 08:00 बजे से</time><span class="act">रूपेश जैन संगीत निशा</span></li></ul>
+            <div class="day-nav"><button type="button" class="day-go" data-go="20270102">← पिछला दिन</button><button type="button" class="day-go" data-go="20270104">अगला दिन →</button></div>
           </div>
-        </details>
-        <details class="itinerary-day" data-date="20270104" data-end="20270105">
-          <summary><span class="day-medal" aria-hidden="true">6</span><span class="itinerary-date">4 जनवरी 2027<small>सोमवार</small></span><span class="itinerary-title">षष्ठम दिवस — मोक्ष कल्याणक</span><span class="itinerary-chevron" aria-hidden="true"></span></summary>
-          <div class="itinerary-content"><ul><li><time>प्रातः 06:00 बजे से</time><span class="act">जाप, अभिषेक व शांतिधारा, नित्य नियम पूजन, केवल ज्ञान की पूजा</span></li><li><time>प्रातः 07:00 बजे से</time><span class="act">सम्मेद शिखर जी से भगवान पार्श्वनाथ का मोक्ष गमन, सिद्ध गुणारोपण संस्कार, अग्निकुमार द्वारा अंतिम संस्कार विधि, मोक्ष कल्याणक पूजा, निर्वाण लाडू समर्पण</span></li><li><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li><time>प्रातः 10:00 बजे से</time><span class="act">विश्व शांति महायज्ञ, दशांश पूर्णाहुति, आभार प्रदर्शन</span></li><li><time>दोपहर 01:00 बजे से</time><span class="act">श्रीजी की शोभायात्रा, नूतन वेदी पर जिनबिम्ब विराजमान, कलशारोहण, मस्तकाभिषेक</span></li></ul>
-            <div class="calendar-actions"><a class="cal-btn google google-calendar-btn" data-gcal="20270104" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%201008%20%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A4%BE%E0%A4%A5%20%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B5%20%E2%80%94%20%E0%A4%B7%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%AE%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%B7%20%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95&amp;dates=20270104%2F20270105&amp;location=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;ctz=Asia%2FKolkata" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Google Calendar में जोड़ें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cal-btn ics ics-calendar-btn" data-ics="20270104" data-static="1" href="assets/calendar/panchkalyanak-20270104.ics"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Apple / अन्य कैलेंडर (.ics)</a></div>
+        </section>
+        <section class="itinerary-day" role="tabpanel" id="panel-20270104" aria-labelledby="tab-20270104" data-date="20270104" data-end="20270105" data-label="4 जनवरी 2027" data-short="4 जन" data-hl="मोक्ष कल्याणक" data-sub="महायज्ञ  · शोभायात्रा">
+          <div class="day-head"><span class="day-medal" aria-hidden="true">6</span><span class="itinerary-date">4 जनवरी 2027<small>सोमवार</small></span><span class="itinerary-title">षष्ठम दिवस — मोक्ष कल्याणक</span></div>
+          <div class="itinerary-content"><ul><li style="--k:0"><time>प्रातः 06:00 बजे से</time><span class="act">जाप, अभिषेक व शांतिधारा, नित्य नियम पूजन, केवल ज्ञान की पूजा</span></li><li style="--k:1"><time>प्रातः 07:00 बजे से</time><span class="act">सम्मेद शिखर जी से भगवान पार्श्वनाथ का मोक्ष गमन, सिद्ध गुणारोपण संस्कार, अग्निकुमार द्वारा अंतिम संस्कार विधि, मोक्ष कल्याणक पूजा, निर्वाण लाडू समर्पण</span></li><li style="--k:2"><time>प्रातः 09:00 बजे से</time><span class="act">पूज्य आचार्यश्री के मंगल प्रवचन</span></li><li style="--k:3"><time>प्रातः 10:00 बजे से</time><span class="act">विश्व शांति महायज्ञ, दशांश पूर्णाहुति, आभार प्रदर्शन</span></li><li style="--k:4"><time>दोपहर 01:00 बजे से</time><span class="act">श्रीजी की शोभायात्रा, नूतन वेदी पर जिनबिम्ब विराजमान, कलशारोहण, मस्तकाभिषेक</span></li></ul>
+            <div class="day-nav"><button type="button" class="day-go" data-go="20270103">← पिछला दिन</button><span></span></div>
           </div>
+        </section>
+        </div>
+      </div>
+      <div class="calendar-toolbar">
+        <p class="cal-title">पूरे महोत्सव को एक बार में कैलेंडर में जोड़ें</p>
+        <div class="calendar-actions calendar-all-actions">
+          <a class="cal-btn google" id="addGoogleCalendar" data-gcal href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%201008%20%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A4%BE%E0%A4%A5%20%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B5&amp;dates=20261230%2F20270105&amp;location=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;ctz=Asia%2FKolkata" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg><span>Google Calendar<small>Android</small></span></a><a class="cal-btn ics" id="addIcsCalendar" data-ics data-static="1" href="assets/calendar/chintamani-panchkalyanak-2026-27.ics"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg><span>Apple Calendar<small>iPhone · .ics</small></span></a>
+        </div>
+        <details class="cal-help"><summary>iPhone / WhatsApp में कैसे जोड़ें?</summary>
+          <p>Android पर Google Calendar विकल्प चुनें। iPhone पर Apple Calendar के लिए .ics फ़ाइल डाउनलोड करें। फ़ाइल खुलने पर “Add to Calendar / सभी जोड़ें” चुनें। WhatsApp या Instagram के अंदर न खुले तो लिंक को Safari में खोलें।</p>
         </details>
       </div>
       <p class="draft-note">कार्यक्रम विवरण उपलब्ध कराई गई आधिकारिक प्रतिष्ठा पत्रिका के अनुसार।</p>
@@ -218,6 +234,7 @@
           <figcaption><span>03</span> श्री 1008 भगवान पार्श्वनाथ — पूर्ण वेदी</figcaption></div>
         </figure>
       </div>
+      <div class="gallery-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
     </section>
 
     <!-- ===================== VENUE ===================== -->
@@ -226,7 +243,7 @@
       <h2>महोत्सव <em>स्थल</em></h2>
       <div class="venue-card">
         <div class="venue-pin" aria-hidden="true"><svg class="i"><use href="#i-pin"/></svg></div>
-        <h3>यश विहार पैलेस</h3>
+        <h3>यश विहार</h3>
         <p>तिलक नगर, भीलवाड़ा</p>
         <div class="venue-address">Yash Vihar Palace,<br>Tilak Nagar, Bhilwara, Rajasthan, India</div>
         <div class="venue-actions">
@@ -234,7 +251,7 @@
           <a class="outline-cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan" target="_blank" rel="noopener noreferrer">रास्ता देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
-      <div class="venue-map"><iframe title="यश विहार पैलेस, तिलक नगर, भीलवाड़ा का Google Maps" src="https://www.google.com/maps?q=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <div class="venue-map"><iframe title="यश विहार, तिलक नगर, भीलवाड़ा का Google Maps" src="https://www.google.com/maps?q=Yash%20Vihar%20Palace%2C%20Tilak%20Nagar%2C%20Bhilwara%2C%20Rajasthan%2C%20India&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       <p class="venue-map-caption">सटीक पिन और नेविगेशन के लिए Google Maps लिंक खोलें।</p>
     </section>
 
@@ -247,15 +264,15 @@
         <h3>श्री 1008 चिंतामणि पार्श्वनाथ भगवान</h3>
         <p class="organizer-event-title">पंचकल्याणक प्रतिष्ठा महामहोत्सव</p>
         <div class="organizer-divider"><svg class="i" aria-hidden="true"><use href="#lotus"/></svg></div>
-        <p class="organizer-label">पावन सानिध्य</p>
-        <p class="organizer-copy">पट्टाचार्य भगवन्त श्री विशुद्ध सागर जी यतिराज ससंघ</p>
-        <p class="organizer-label">निर्देशन</p>
-        <p class="organizer-copy">श्रुतसंवेगी श्रमण श्री आदित्य सागर जी मुनिराज ससंघ</p>
+        <div class="org-grid">
+          <div><p class="organizer-label">पावन सानिध्य</p><p class="organizer-copy">पट्टाचार्य भगवन्त श्री विशुद्ध सागर जी यतिराज ससंघ</p></div>
+          <div><p class="organizer-label">निर्देशन</p><p class="organizer-copy">श्रुतसंवेगी श्रमण श्री आदित्य सागर जी मुनिराज ससंघ</p></div>
+        </div>
         <div class="organizer-divider"><svg class="i" aria-hidden="true"><use href="#lotus"/></svg></div>
-        <p class="organizer-label">आयोजक</p>
-        <p class="organizer-copy">श्री दिगंबर जैन पार्श्वनाथ मंदिर एवं सेवा ट्रस्ट</p>
-        <p class="organizer-label">निवेदक</p>
-        <p class="organizer-copy">सकल दिगंबर जैन समाज, भीलवाड़ा</p>
+        <div class="org-grid">
+          <div><p class="organizer-label">आयोजक</p><p class="organizer-copy">श्री दिगंबर जैन पार्श्वनाथ मंदिर एवं सेवा ट्रस्ट</p></div>
+          <div><p class="organizer-label">निवेदक</p><p class="organizer-copy">सकल दिगंबर जैन समाज, भीलवाड़ा</p></div>
+        </div>
         <div class="organizer-divider"><svg class="i" aria-hidden="true"><use href="#lotus"/></svg></div>
         <p class="organizer-label">संपर्क सूत्र</p>
         <div class="contact-numbers">
@@ -269,18 +286,19 @@
 
     <!-- ===================== CLOSING ===================== -->
     <section class="closing section-pad scallop">
+      <div class="bokeh" aria-hidden="true"><i style="--x:12%;--s:9px;--t:13s;--d:0s;--sway:14"></i><i style="--x:30%;--s:6px;--t:10s;--d:2s;--sway:-18"></i><i style="--x:55%;--s:11px;--t:16s;--d:5s;--sway:12"></i><i style="--x:74%;--s:7px;--t:11s;--d:1s;--sway:-14"></i><i style="--x:88%;--s:10px;--t:15s;--d:7s;--sway:18"></i></div>
       <svg class="closing-ornament i" aria-hidden="true" style="stroke-width:1.1"><use href="#lotus"/></svg>
       <p>आइए, इस मंगलमय अवसर के साक्षी बनें</p><h2>सादर <em>निमंत्रण</em></h2>
       <div class="gold-rule"><i></i><svg class="i" aria-hidden="true"><use href="#lotus"/></svg><i></i></div>
       <p class="closing-date">30 दिसंबर 2026 — 4 जनवरी 2027</p>
-      <button class="btn primary-cta share-btn" id="shareBtn" type="button">आमंत्रण साझा करें <svg class="i" aria-hidden="true"><use href="#i-share"/></svg></button>
+      <button class="btn primary-cta share-btn js-share" id="shareBtn" type="button">आमंत्रण साझा करें <svg class="i" aria-hidden="true"><use href="#i-share"/></svg></button>
     </section>
   </main>
 
   <footer>
     <div class="footer-mark" aria-hidden="true">ꣽ</div>
     <p>चिंतामणि पंचकल्याणक महोत्सव</p>
-    <small>यश विहार पैलेस · तिलक नगर, भीलवाड़ा, राजस्थान</small>
+    <small>यश विहार · तिलक नगर, भीलवाड़ा, राजस्थान</small>
     <nav class="social-links" aria-label="महोत्सव के सोशल मीडिया लिंक">
       <a href="https://chat.whatsapp.com/DTbIfR88n9Z9pGYTrVKqOV" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp समूह">WhatsApp समूह <svg class="i" aria-hidden="true" style="width:.9em;height:.9em"><use href="#i-arrow"/></svg></a>
       <a href="https://www.instagram.com/bhilwara_panchkalyank?cplk=Z2szY3d5YXMydGps" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram <svg class="i" aria-hidden="true" style="width:.9em;height:.9em"><use href="#i-arrow"/></svg></a>
@@ -288,6 +306,12 @@
     </nav>
     <div class="footer-mantra">॥ जय जिनेन्द्र ॥</div>
   </footer>
+  <nav class="dock" aria-label="त्वरित क्रियाएँ">
+    <a href="#schedule"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg><span>कार्यक्रम</span></a>
+    <a href="#venue"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>स्थान</span></a>
+    <a href="#organizers"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>संपर्क</span></a>
+    <button type="button" class="js-share"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg><span>साझा</span></button>
+  </nav>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <audio id="devotionalAudio" src="assets/audio/devotional.mp3" preload="none" loop></audio>
   <script src="script.js"></script>
