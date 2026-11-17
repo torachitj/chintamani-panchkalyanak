@@ -34,8 +34,12 @@
     <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
-    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
@@ -108,7 +112,7 @@
         <p class="hero-subtitle">महामहोत्सव</p>
         <div class="gold-rule"><i></i><svg class="i" aria-hidden="true"><use href="#lotus"/></svg><i></i></div>
         <p class="hero-invite">भक्ति • धर्माराधना • आत्मकल्याण</p>
-        <p class="hero-date">30 दिसंबर 2026 <b>से</b> </br> 4 जनवरी 2027</p>
+        <p class="hero-date">30 दिसंबर 2026 <b>से</b> <br> 4 जनवरी 2027</p>
         <p class="hero-place">यश विहार · तिलक नगर, भीलवाड़ा, राजस्थान</p>
         <a class="btn primary-cta" href="#mahotsav">मंगल आमंत्रण <svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a>
         <nav class="hero-social" aria-label="हमसे सोशल मीडिया पर जुड़ें">
@@ -118,7 +122,7 @@
         </nav>
       </div>
       <div class="hero-scroll-hint"><svg class="i" aria-hidden="true" style="width:.9em;height:.9em"><use href="#lotus"/></svg> नीचे स्क्रॉल करें <svg class="i" aria-hidden="true" style="width:.9em;height:.9em"><use href="#lotus"/></svg></div>
-      <div class="hero-bottom"><span>॥ नमोस्तु शाशन ॥</span><span>॥ जयवंत हो ॥</span></div>
+      <div class="hero-bottom"><span>॥ नमोस्तु शासन ॥</span><span>॥ जयवंत हो ॥</span></div>
     </section>
 
     <!-- ===================== BLESSING + SPIRITUAL LEADERS ===================== -->
@@ -323,8 +327,24 @@
     <a href="#organizers"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>संपर्क</span></a>
     <button type="button" class="js-share"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg><span>साझा</span></button>
   </nav>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="चित्र देखें" hidden>
+    <div class="lb-backdrop"></div>
+    <div class="lb-stage" id="lbStage"><img class="lb-img" id="lbImg" alt="" draggable="false"></div>
+    <button class="lb-btn lb-close" type="button" aria-label="बंद करें"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button class="lb-btn lb-nav lb-prev" type="button" aria-label="पिछला चित्र"><svg class="i" aria-hidden="true"><use href="#i-prev"/></svg></button>
+    <button class="lb-btn lb-nav lb-next" type="button" aria-label="अगला चित्र"><svg class="i" aria-hidden="true"><use href="#i-next"/></svg></button>
+    <div class="lb-bar">
+      <p class="lb-cap"></p>
+      <div class="lb-controls">
+        <span class="lb-count" aria-live="polite">1 / 1</span>
+        <button class="lb-btn lb-out" type="button" aria-label="छोटा करें"><svg class="i" aria-hidden="true"><use href="#i-minus"/></svg></button>
+        <button class="lb-btn lb-reset" type="button" aria-label="मूल आकार">1×</button>
+        <button class="lb-btn lb-in" type="button" aria-label="बड़ा करें"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button>
+      </div>
+    </div>
+    <p class="lb-hint" aria-hidden="true"></p>
+  </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <audio id="devotionalAudio" src="assets/audio/devotional.mp3" preload="none" loop></audio>
   <script src="script.js"></script>
 </body>
 </html>
