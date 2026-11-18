@@ -938,6 +938,182 @@ body.lb-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.lb-btn{opacity:1;transform:none}.lb-backdrop{opacity:1}}
 @media print{.lightbox{display:none!important}}
 
+/* ==========================================================================
+   v7 — HONOUR SECTION (main page) + INNER PAGES (मुख्य पात्र / पुण्यार्जक)
+   ========================================================================== */
+.honour-section{
+  --scallop:var(--wine-900);
+  background:radial-gradient(ellipse 90% 55% at 50% 0,rgba(127,35,64,.72),transparent 72%),var(--lattice),linear-gradient(180deg,var(--wine-900),var(--wine-700) 55%,var(--wine-900));
+}
+.honour-section .section-label{color:var(--gold-300)}
+.honour-grid{display:grid;gap:14px;margin-top:20px;max-width:760px}
+.honour-card{
+  position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;text-align:left;padding:18px 16px;overflow:hidden;
+  border-radius:14px;text-decoration:none;color:var(--ivory-100);border:1px solid var(--gold-500);
+  background:linear-gradient(145deg,rgba(255,248,226,.1),rgba(23,4,10,.92));
+  box-shadow:inset 0 0 0 4px rgba(23,4,10,.6),inset 0 0 0 5px rgba(196,154,67,.3),0 16px 32px rgba(0,0,0,.42);
+  transition:transform .45s var(--spring),box-shadow .3s;-webkit-tap-highlight-color:transparent;
+}
+.honour-card::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,244,200,.16) 50%,transparent 60%) 150% 0/300% 100% no-repeat;transition:background-position 1.1s ease;pointer-events:none}
+.honour-card:hover::before,.honour-card:focus-visible::before{background-position:-50% 0}
+.honour-card:active{transform:scale(.985)}
+.hc-medal{grid-row:1/4;width:62px;height:62px;display:grid;place-items:center;border-radius:50%;background:var(--gold-grad);color:var(--wine-800);box-shadow:0 0 0 3px var(--wine-800),0 0 0 4px var(--gold-500),0 8px 18px rgba(0,0,0,.4)}
+.hc-medal .i{width:30px;height:30px;stroke-width:1.6}
+.hc-title{font-family:var(--f-display);font-size:1.2rem;line-height:1.4;color:var(--gold-200)}
+.hc-text{font-size:.9rem;line-height:1.7;color:var(--ivory-200)}
+.hc-go{display:inline-flex;align-items:center;gap:6px;margin-top:2px;font-family:var(--f-ui);font-weight:600;font-size:.86rem;color:var(--gold-300)}
+.hc-go .i{width:1em;height:1em;transition:translate .35s var(--spring)}
+.honour-card:hover .hc-go .i{translate:4px -2px}
+@media (min-width:760px){.honour-grid{grid-template-columns:1fr 1fr;max-width:900px;gap:20px}.honour-card{grid-template-columns:1fr;text-align:center;justify-items:center;padding:26px 22px}.hc-medal{grid-row:auto;margin-bottom:6px}}
+@media (hover:hover) and (pointer:fine){.honour-card:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 4px rgba(23,4,10,.6),inset 0 0 0 5px rgba(240,213,138,.6),0 22px 40px rgba(0,0,0,.5)}}
+
+/* ---------------------------------------------------------------- inner pages */
+body.sub-page{background:var(--wine-950)}
+.sub-page main{overflow-x:clip}
+.sub-hero{
+  position:relative;overflow:hidden;text-align:center;
+  padding:calc(var(--topbar-h) + 74px + env(safe-area-inset-top)) var(--pad) 34px;
+  background:radial-gradient(ellipse 75% 60% at 50% 22%,rgba(220,183,101,.24),transparent 70%),radial-gradient(ellipse 100% 55% at 50% 100%,rgba(102,24,48,.6),transparent 72%),var(--lattice),linear-gradient(180deg,var(--wine-950),var(--wine-800) 60%,var(--wine-900));
+}
+.sub-hero > .toran{top:calc(var(--topbar-h) + env(safe-area-inset-top) - 4px)}
+.sub-rays{top:34%;width:min(170vw,900px)}
+.sub-mandala{position:absolute;left:50%;top:34%;width:min(150vw,820px);aspect-ratio:1;translate:-50% -50%;color:var(--gold-500);opacity:.14;pointer-events:none;animation:spin 160s linear infinite}
+.sub-hero-inner{position:relative;max-width:640px;margin-inline:auto;display:flex;flex-direction:column;align-items:center}
+.sub-emblem{position:relative;width:min(58vw,230px);filter:drop-shadow(0 12px 22px rgba(0,0,0,.55)) drop-shadow(0 0 26px rgba(220,183,101,.22))}
+.sub-emblem img{width:100%;height:auto}
+.sub-emblem .glint{inset:0;width:100%;height:100%}
+.sub-kicker{margin:10px 0 0;font-family:var(--f-script);font-weight:700;font-size:1.02rem;color:var(--gold-200)}
+.sub-hero h1{margin:6px 0 0;font-family:var(--f-display);font-weight:400;font-size:clamp(1.9rem,8vw,3rem);line-height:1.4;color:var(--ivory-50);text-wrap:balance}
+.sub-hero h1 em{font-style:normal;background:var(--shimmer);background-size:240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 7s linear infinite}
+.sub-hero .gold-rule{margin:14px auto 10px}
+.sub-intro{max-width:34em;margin:0;font-size:.98rem;line-height:1.9;color:var(--ivory-200)}
+
+/* search + section chips */
+.sub-search{position:relative;max-width:560px;margin:0 auto;padding:18px var(--pad) 6px}
+.search-box{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 16px;border-radius:999px;border:1px solid var(--gold-500);background:rgba(23,4,10,.7);color:var(--gold-300);box-shadow:inset 0 0 0 3px rgba(23,4,10,.7),inset 0 0 0 4px rgba(196,154,67,.25),0 10px 24px rgba(0,0,0,.35);transition:box-shadow .3s,border-color .3s}
+.search-box:focus-within{border-color:var(--gold-300);box-shadow:inset 0 0 0 3px rgba(23,4,10,.7),0 0 0 3px rgba(240,213,138,.3),0 10px 24px rgba(0,0,0,.35)}
+.search-box .i{width:1.3em;height:1.3em}
+.search-box input{flex:1;min-width:0;height:48px;border:0;outline:0;background:none;color:var(--ivory-50);font-family:var(--f-ui);font-size:1rem}
+.search-box input::placeholder{color:rgba(246,231,180,.55)}
+.search-box input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;height:20px;width:20px;border-radius:50%;cursor:pointer;
+  background:var(--gold-300) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%23230711' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7 7 17'/%3E%3C/svg%3E") center/12px no-repeat}
+.result-count{min-height:1.5em;margin:8px 0 0;text-align:center;font-family:var(--f-ui);font-size:.84rem;color:var(--gold-300)}
+.chips-bar{position:sticky;z-index:40;top:calc(var(--topbar-h) + env(safe-area-inset-top));background:linear-gradient(180deg,rgba(23,4,10,.96),rgba(23,4,10,.86));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-block:1px solid rgba(196,154,67,.4)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:9px var(--pad);scroll-snap-type:x proximity;max-width:1000px;margin-inline:auto}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;scroll-snap-align:center;display:inline-flex;align-items:center;min-height:38px;padding:0 15px;border-radius:999px;text-decoration:none;white-space:nowrap;font-family:var(--f-ui);font-size:.86rem;font-weight:500;color:var(--ivory-200);border:1px solid rgba(196,154,67,.5);background:rgba(196,154,67,.07);transition:background .3s,color .3s,border-color .3s,transform .35s var(--spring);-webkit-tap-highlight-color:transparent}
+.chip:active{transform:scale(.94)}
+.chip.active{background:var(--gold-grad);color:var(--wine-900);border-color:var(--gold-200);font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.chip.dim{opacity:.35}
+
+/* sections + headings */
+.sub-content{width:min(100% - 2*var(--pad),1040px);margin:0 auto;padding-bottom:36px}
+.sub-section{margin-top:34px;scroll-margin-top:calc(var(--topbar-h) + env(safe-area-inset-top) + 62px)}
+.sub-section[hidden]{display:none}
+.sub-heading{display:flex;align-items:center;gap:12px;margin:0;font-weight:400}
+.sh-line{flex:1;height:2px;background:var(--gold-line);position:relative}
+.sh-line::after{content:"";position:absolute;top:50%;width:7px;height:7px;rotate:45deg;translate:0 -50%;background:var(--gold-300);box-shadow:0 0 8px rgba(240,213,138,.7)}
+.sh-line:first-child::after{right:0}.sh-line:last-child::after{left:0}
+.sh-title{flex:0 1 auto;text-align:center;font-family:var(--f-display);font-size:clamp(1.25rem,5.6vw,1.9rem);line-height:1.4;color:var(--gold-200);text-wrap:balance;filter:drop-shadow(0 2px 8px rgba(240,213,138,.25))}
+.sh-badge{margin:8px auto 0;width:max-content;max-width:100%;padding:3px 16px;border-radius:999px;border:1px solid var(--gold-500);background:rgba(196,154,67,.12);font-family:var(--f-ui);font-size:.82rem;font-weight:600;color:var(--gold-200)}
+.card-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px}
+.sub-card[hidden],.pending-list li[hidden],.pending-block[hidden]{display:none}
+
+/* patra / donor cards: ivory parchment on the dark page */
+.sub-card{
+  position:relative;min-width:0;padding:20px 14px 16px;text-align:center;color:var(--ink);border-radius:12px;border:1px solid var(--gold-500);
+  background:radial-gradient(ellipse 90% 70% at 50% 0,#fffdf6,var(--ivory-50) 55%,var(--ivory-100));
+  box-shadow:0 14px 28px rgba(0,0,0,.38),inset 0 0 0 4px var(--ivory-50),inset 0 0 0 5px rgba(156,116,38,.6);
+  transition:transform .4s var(--spring),box-shadow .3s;
+}
+.sub-card::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;border-radius:12px 12px 0 0;background:var(--patti) repeat-x center/28px 9px;opacity:.9}
+.js .sub-card{opacity:0}
+.js .sub-card.in{animation:rise .9s var(--spring) both;animation-delay:calc(var(--n,0)*70ms)}
+.pc-orn,.dc-sym{display:grid;place-items:center;width:30px;height:30px;margin:0 auto 6px;border-radius:50%;border:1px solid var(--gold-500);background:var(--ivory-50);color:var(--gold-600)}
+.pc-orn .i,.dc-sym .i{width:20px;height:20px;stroke-width:1.2}
+.dc-om{font-family:"JainOm",var(--f-display);font-size:1.25rem;line-height:1;color:var(--wine-600)}
+.sub-card h3{margin:0 0 6px;font-family:var(--f-display);font-weight:400;font-size:1.18rem;line-height:1.45;color:var(--wine-700);text-wrap:balance}
+.sub-card p{margin:0;font-size:.95rem;line-height:1.85;color:var(--ink);text-wrap:pretty}
+.sub-card.featured{grid-column:1/-1;padding:26px 16px 20px;background:radial-gradient(ellipse 90% 80% at 50% 0,#fff8df,#fbecc2 60%,#f4dca0);box-shadow:0 18px 36px rgba(0,0,0,.45),0 0 0 2px var(--gold-300),0 0 0 4px rgba(156,116,38,.8),inset 0 0 0 4px #fff8df,inset 0 0 0 5px rgba(156,116,38,.7)}
+.sub-card.featured .pc-orn,.sub-card.featured .dc-sym{width:40px;height:40px;border-width:1.5px;box-shadow:0 0 0 4px rgba(240,213,138,.45)}
+.sub-card.featured h3{font-size:clamp(1.4rem,6vw,1.8rem)}
+.sub-card.featured p{max-width:34em;margin-inline:auto;font-size:1.02rem}
+.sub-card.featured .dc-om{font-size:1.7rem}
+
+/* donor card: what was donated leads, names follow */
+.donor-card{display:flex;flex-direction:column;align-items:center}
+.dc-what{order:1;margin:2px 0 8px!important;padding:3px 14px;border-radius:999px;background:linear-gradient(135deg,var(--wine-600),var(--wine-800));color:var(--gold-200)!important;font-family:var(--f-ui)!important;font-weight:600!important;font-size:.9rem!important;line-height:1.5!important;box-shadow:0 4px 10px rgba(74,15,34,.3)}
+.dc-sym{order:0}.dc-names{order:2}.dc-loc{order:3}
+.dc-loc{display:inline-flex;align-items:center;gap:5px;margin-top:8px!important;font-family:var(--f-ui);font-size:.82rem!important;font-weight:500;color:var(--gold-700)!important;line-height:1.4!important}
+.dc-loc .i{width:1em;height:1em}
+.donor-card.compact{padding:18px 12px 13px}
+.donor-card.compact .dc-names{font-size:.9rem;line-height:1.75}
+.donor-card.featured .dc-what{font-size:1rem!important;padding:4px 18px}
+.dc-num{position:absolute;z-index:2;left:8px;top:14px;min-width:26px;height:26px;padding:0 6px;display:grid;place-items:center;border-radius:50%;background:var(--gold-grad);color:var(--wine-800);font-family:var(--f-num);font-weight:700;font-size:.78rem;box-shadow:0 0 0 2px var(--ivory-50),0 0 0 3px var(--gold-600)}
+
+/* "details coming soon" slots, gathered so they don't take pages of scrolling */
+.pending-block{margin-top:14px;padding:14px 14px 12px;border-radius:12px;border:1px dashed rgba(220,183,101,.7);background:rgba(255,248,226,.05);text-align:center}
+.pending-msg{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 0 10px;font-family:var(--f-ui);font-size:.84rem;line-height:1.5;color:var(--gold-300)}
+.pending-msg .i{width:1.15em;height:1.15em;flex:none}
+.pending-list{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}
+.pending-list li{padding:5px 14px;border-radius:999px;border:1px solid rgba(220,183,101,.55);background:rgba(23,4,10,.55);color:var(--ivory-100);font-family:var(--f-display);font-size:.98rem;line-height:1.5}
+
+.sub-note{margin:34px auto 0;max-width:36em;text-align:center;font-family:var(--f-script);font-weight:700;font-size:1.02rem;line-height:1.8;color:var(--gold-200)}
+.sub-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
+.sub-links a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-family:var(--f-ui);font-weight:600;font-size:.9rem;color:var(--gold-200);border:1px solid var(--gold-500);background:rgba(196,154,67,.1);transition:transform .35s var(--spring),background .25s}
+.sub-links a:first-child{color:var(--wine-900);background:var(--gold-grad);border-color:transparent}
+.sub-links a:active{transform:scale(.96)}
+.nav-links a[aria-current="page"]{color:var(--gold-300)}
+@media (min-width:620px){.card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card-grid.compact{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:980px){.card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.donor-card.compact .dc-names{font-size:.92rem}}
+@media (hover:hover) and (pointer:fine){.sub-card:hover{transform:translateY(-4px);box-shadow:0 22px 40px rgba(0,0,0,.5),inset 0 0 0 4px var(--ivory-50),inset 0 0 0 5px rgba(156,116,38,.8)}.chip:hover{background:rgba(196,154,67,.2)}.sub-links a:hover{transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.js .sub-card,.js .sub-hero h1 .w{opacity:1!important;transform:none!important;filter:none!important}}
+@media print{.chips-bar,.sub-search,.dock,.progress{display:none!important}.js .sub-card{opacity:1!important}}
+
+/* ==========================================================================
+   v8 — COMPACT LISTS: combined cards, side-by-side tiles, tiny labels
+   ========================================================================== */
+.sub-section{margin-top:26px}
+.sub-heading + .sub-card,.sub-heading + .card-grid,.sub-heading + .pending-block,.sh-badge + .card-grid{margin-top:14px}
+.sub-card[hidden],.stack-row[hidden],.pending-block[hidden],.pending-list li[hidden]{display:none}
+
+/* ONE card for the sections that have only a few names */
+.sub-card.stack{padding:20px 14px 6px;text-align:center}
+.stack-row{position:relative;padding:12px 0 14px}
+.stack-row + .stack-row{border-top:1px solid transparent;background:linear-gradient(90deg,transparent,rgba(156,116,38,.65),transparent) top/100% 1px no-repeat}
+.stack-row + .stack-row::before{content:"";position:absolute;left:50%;top:-4px;width:7px;height:7px;rotate:45deg;translate:-50% 0;background:var(--gold-500);box-shadow:0 0 0 2px var(--ivory-50)}
+.stack-row p{margin:0;font-size:.97rem;line-height:1.8;color:var(--ink)}
+.stack-row.featured .t-label{background:var(--gold-grad);color:var(--wine-900)}
+.stack-row .dc-names{font-size:.97rem}
+
+/* tiny label: the role / what was donated (never competes with the names) */
+.t-label{display:inline-block;margin:0 0 5px;padding:1px 11px;border-radius:999px;font-family:var(--f-ui);font-size:.74rem;font-weight:600;line-height:1.55;
+  color:var(--gold-200);background:linear-gradient(135deg,var(--wine-600),var(--wine-800));box-shadow:0 2px 6px rgba(74,15,34,.28)}
+
+/* long lists: TWO per row on a phone */
+.card-grid.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sub-card.tile{padding:19px 8px 10px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;box-shadow:0 10px 20px rgba(0,0,0,.34),inset 0 0 0 3px var(--ivory-50),inset 0 0 0 4px rgba(156,116,38,.55)}
+.sub-card.tile::before{height:8px;border-radius:10px 10px 0 0;background-size:24px 8px}
+.sub-card.tile p{margin:0;font-size:.84rem;line-height:1.65;color:var(--ink);overflow-wrap:anywhere}
+.sub-card.tile .t-label{font-size:.7rem;padding:1px 9px;margin-bottom:4px}
+.sub-card.tile .dc-loc{margin-top:5px!important;font-size:.72rem!important}
+.sub-card.tile .dc-num{position:static;min-width:22px;height:22px;margin:0 0 4px;font-size:.7rem}
+.sub-card.tile .dc-om{font-size:1.15rem}
+.sub-card.tile.featured{grid-column:1/-1;padding-top:22px;box-shadow:0 12px 24px rgba(0,0,0,.4),0 0 0 2px var(--gold-300),inset 0 0 0 3px var(--ivory-50),inset 0 0 0 4px rgba(156,116,38,.7)}
+.sub-card.tile.featured p{font-size:.95rem}
+@media (min-width:620px){.card-grid.tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.sub-card.tile p{font-size:.9rem}.sub-card.tile .t-label{font-size:.76rem}.sub-card.stack{max-width:760px;margin-inline:auto}}
+@media (min-width:980px){.card-grid.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* "details coming soon": the sentence is shown once (legend); each slot is a tiny chip */
+.legend{display:flex;align-items:center;justify-content:center;gap:7px;margin:8px 0 0;font-family:var(--f-ui);font-size:.8rem;line-height:1.5;color:var(--gold-300)}
+.legend .i{width:1.1em;height:1.1em;flex:none}
+.pending-block{margin-top:14px;padding:10px 10px;border-radius:12px;border:1px dashed rgba(220,183,101,.65);background:rgba(255,248,226,.04)}
+.pending-list{gap:7px}
+.pending-list li{display:inline-flex;align-items:center;gap:6px;padding:3px 11px;font-size:.88rem}
+.pending-list li .i{width:.95em;height:.95em;color:var(--gold-300);flex:none}
+.pending-list li b{font-family:var(--f-ui);font-size:.74rem;font-weight:600;color:var(--gold-300)}
+.stack-row .dc-om,.sub-card.tile .dc-om{display:block;margin:0 auto 2px}
+
 .env-logo{position:absolute}
 
 </style>
@@ -966,6 +1142,12 @@ body.lb-open{overflow:hidden}
     <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
     <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
     <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5.2 4 2 4 5"/></symbol>
+    <symbol id="i-temple" viewBox="0 0 24 24"><path d="M12 3c1.6 2 2.6 3.6 2.6 5.5H9.4C9.4 6.6 10.4 5 12 3zM7 20V10l5-2 5 2v10M4 20h16M10 20v-5h4v5"/></symbol>
+    <symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
@@ -1007,7 +1189,7 @@ body.lb-open{overflow:hidden}
     <a class="brand" href="#home" aria-label="मुखपृष्ठ"><span class="brand-mark" aria-hidden="true">ꣽ</span><span>चिंतामणि<small>पंचकल्याणक महोत्सव</small></span></a>
     <button class="menu-toggle" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="siteNav"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
     <nav class="nav-links" id="siteNav" aria-label="मुख्य नेविगेशन">
-      <a href="#mahotsav">महोत्सव</a><a href="#schedule">कार्यक्रम</a><a href="#gallery">झलकियाँ</a><a href="#venue">स्थान</a>
+      <a href="#mahotsav">महोत्सव</a><a href="#schedule">कार्यक्रम</a><a href="mukhya-patra.html">मुख्य पात्र</a><a href="punyajaks.html">पुण्यार्जक</a><a href="#gallery">झलकियाँ</a><a href="#venue">स्थान</a>
     </nav>
   </header>
 
@@ -1141,6 +1323,27 @@ body.lb-open{overflow:hidden}
         <details class="cal-help"><summary>iPhone / WhatsApp में कैसे जोड़ें?</summary>
           <p>Android पर Google Calendar विकल्प चुनें। iPhone पर Apple Calendar के लिए .ics फ़ाइल डाउनलोड करें। फ़ाइल खुलने पर “Add to Calendar / सभी जोड़ें” चुनें। WhatsApp या Instagram के अंदर न खुले तो लिंक को Safari में खोलें।</p>
         </details>
+      </div>
+    </section>
+
+    <!-- ===================== PATRA + PUNYARJAK (inner pages) ===================== -->
+    <section class="honour-section section-pad scallop" id="punya">
+      <div class="section-label">सादर वंदन · अनुमोदना</div>
+      <h2>पावन पात्र <em>एवं पुण्यार्जक</em></h2>
+      <div class="gold-rule"><i></i><svg class="i" aria-hidden="true"><use href="#lotus"/></svg><i></i></div>
+      <div class="honour-grid">
+        <a class="honour-card" href="mukhya-patra.html">
+          <span class="hc-medal" aria-hidden="true"><svg class="i"><use href="#i-users"/></svg></span>
+          <span class="hc-title">पंचकल्याणक के मुख्य पात्र</span>
+          <span class="hc-text">पंचकल्याणक महोत्सव की पावन धार्मिक विधियों एवं मंगल प्रसंगों के पात्रों का सादर परिचय।</span>
+          <span class="hc-go">पात्र देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="honour-card" href="punyajaks.html">
+          <span class="hc-medal" aria-hidden="true"><svg class="i"><use href="#i-temple"/></svg></span>
+          <span class="hc-title">मंदिर निर्माण पुण्यार्जक</span>
+          <span class="hc-text">जिनमंदिर की पावन सेवा में समर्पित सभी पुण्यात्माओं के श्रीचरणों में सादर वंदन एवं अनुमोदना।</span>
+          <span class="hc-go">पुण्यार्जक देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
       </div>
     </section>
 

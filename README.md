@@ -18,6 +18,15 @@
 - Animated headings are split by WORDS only — never letters, so Devanagari conjuncts stay intact.
 - The Jain Om is written ꣽ (U+A8FD) everywhere; a tiny embedded font guarantees it renders on phones whose fonts lack it.
 
+## Two more pages (v8): मुख्य पात्र and मंदिर निर्माण पुण्यार्जक
+- `mukhya-patra.html` and `punyajaks.html` are generated from the two files you supplied (every card, name, location and note is kept word-for-word). Same royal look as the invitation: toran, sunburst, ivory patra-cards, quick dock.
+- **Every name is always visible — no "view more".** To keep the pages short: sections with only 2–3 names (प्रमुख मंगल पात्र, जिन प्रतिमाएँ, वेदी, शिखर, चक्रवर्ती…) are combined into **one card**; long lists (इन्द्र मंडल, उपेन्द्र, अष्टकुमारिका, लोकांतिक देव, नवग्रह, चौबीसी, अन्य) show **two per row on a phone** (three on tablets, four on desktop). The small label on each tile (role / what was donated) is tiny so the names lead, and a label that only repeats the section heading (e.g. "अष्टकुमारिका" on all 8 tiles) is not repeated.
+- "पात्र का विवरण शीघ्र जोड़ा जाएगा" is written once at the top; each such slot is a small chip with an hourglass (identical slots are merged, e.g. "लोकांतिक देव ×2").
+- **Search** ("नाम या परिवार खोजें…") filters live; **section chips** are sticky and highlight as you scroll.
+- The first donor card's Devanagari Om (U+0950) was changed to the Jain Om ꣽ.
+- The main page has a new section "पावन पात्र एवं पुण्यार्जक" (after the schedule) and menu links to both pages.
+- Keep `index.html`, `mukhya-patra.html`, `punyajaks.html`, `styles.css`, `script.js`, `subpage.js` and `assets/` in the same folder. `invitation-standalone.html` is the main page only; its two links need the two page files beside it.
+
 ## Photo viewer (v6)
 Tap any photo (both Muniraj, Bhagwan, the 3 gallery photos) to open it full screen, uncropped. Pinch with two fingers or double-tap to zoom (up to 6x), drag to pan while zoomed, swipe left/right for the next/previous photo, swipe down or tap the dark area to close. The phone's Back button closes the viewer first. On a computer: mouse wheel to zoom, arrow keys for next/previous, Esc to close. The viewer shows the original image files; they are never modified.
 

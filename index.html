@@ -40,6 +40,12 @@
     <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
     <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
     <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5.2 4 2 4 5"/></symbol>
+    <symbol id="i-temple" viewBox="0 0 24 24"><path d="M12 3c1.6 2 2.6 3.6 2.6 5.5H9.4C9.4 6.6 10.4 5 12 3zM7 20V10l5-2 5 2v10M4 20h16M10 20v-5h4v5"/></symbol>
+    <symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
@@ -84,7 +90,7 @@
     <a class="brand" href="#home" aria-label="मुखपृष्ठ"><span class="brand-mark" aria-hidden="true">ꣽ</span><span>चिंतामणि<small>पंचकल्याणक महोत्सव</small></span></a>
     <button class="menu-toggle" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="siteNav"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
     <nav class="nav-links" id="siteNav" aria-label="मुख्य नेविगेशन">
-      <a href="#mahotsav">महोत्सव</a><a href="#schedule">कार्यक्रम</a><a href="#gallery">झलकियाँ</a><a href="#venue">स्थान</a>
+      <a href="#mahotsav">महोत्सव</a><a href="#schedule">कार्यक्रम</a><a href="mukhya-patra.html">मुख्य पात्र</a><a href="punyajaks.html">पुण्यार्जक</a><a href="#gallery">झलकियाँ</a><a href="#venue">स्थान</a>
     </nav>
   </header>
 
@@ -221,6 +227,27 @@
         <details class="cal-help"><summary>iPhone / WhatsApp में कैसे जोड़ें?</summary>
           <p>Android पर Google Calendar विकल्प चुनें। iPhone पर Apple Calendar के लिए .ics फ़ाइल डाउनलोड करें। फ़ाइल खुलने पर “Add to Calendar / सभी जोड़ें” चुनें। WhatsApp या Instagram के अंदर न खुले तो लिंक को Safari में खोलें।</p>
         </details>
+      </div>
+    </section>
+
+    <!-- ===================== PATRA + PUNYARJAK (inner pages) ===================== -->
+    <section class="honour-section section-pad scallop" id="punya">
+      <div class="section-label">सादर वंदन · अनुमोदना</div>
+      <h2>पावन पात्र <em>एवं पुण्यार्जक</em></h2>
+      <div class="gold-rule"><i></i><svg class="i" aria-hidden="true"><use href="#lotus"/></svg><i></i></div>
+      <div class="honour-grid">
+        <a class="honour-card" href="mukhya-patra.html">
+          <span class="hc-medal" aria-hidden="true"><svg class="i"><use href="#i-users"/></svg></span>
+          <span class="hc-title">पंचकल्याणक के मुख्य पात्र</span>
+          <span class="hc-text">पंचकल्याणक महोत्सव की पावन धार्मिक विधियों एवं मंगल प्रसंगों के पात्रों का सादर परिचय।</span>
+          <span class="hc-go">पात्र देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="honour-card" href="punyajaks.html">
+          <span class="hc-medal" aria-hidden="true"><svg class="i"><use href="#i-temple"/></svg></span>
+          <span class="hc-title">मंदिर निर्माण पुण्यार्जक</span>
+          <span class="hc-text">जिनमंदिर की पावन सेवा में समर्पित सभी पुण्यात्माओं के श्रीचरणों में सादर वंदन एवं अनुमोदना।</span>
+          <span class="hc-go">पुण्यार्जक देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
       </div>
     </section>
 
