@@ -18,6 +18,14 @@
 - Animated headings are split by WORDS only — never letters, so Devanagari conjuncts stay intact.
 - The Jain Om is written ꣽ (U+A8FD) everywhere; a tiny embedded font guarantees it renders on phones whose fonts lack it.
 
+## प्रतिष्ठाचार्य (v11)
+A small card under the two Maharaj portraits on the main page: प्रतिष्ठाचार्य — बा. ब्र. पीयूष भैया, सतना, with his photo (face-centred crop on the card; tapping opens the whole photo in the viewer).
+
+## Role photos on मुख्य पात्र (v10)
+- Couple photos appear **only on the मुख्य पात्र page** (never in the main page's photo viewer). In the combined card the photo sits to the left of the names (no extra height); in 2-per-row tiles it is a short band above the names; roles whose photo has not arrived yet show a soft dashed placeholder. Tap/click a photo to open it large: pinch or double-tap to zoom, swipe to the next role's photo (caption = role + names), Back button closes.
+- Photos are listed in `people.json` (source images in `people/`): each entry says which card it belongs to (a piece of the role name or of the names). The build makes a ~35 KB thumbnail for the page and a large version that loads only when opened.
+- Photos that arrive with a fake "transparent" checkerboard baked in are cut out automatically; ordinary photos are used as they are.
+
 ## Two more pages (v8): मुख्य पात्र and मंदिर निर्माण पुण्यार्जक
 - `mukhya-patra.html` and `punyajaks.html` are generated from the two files you supplied (every card, name, location and note is kept word-for-word). Same royal look as the invitation: toran, sunburst, ivory patra-cards, quick dock.
 - **Every name is always visible — no "view more".** To keep the pages short: sections with only 2–3 names (प्रमुख मंगल पात्र, जिन प्रतिमाएँ, वेदी, शिखर, चक्रवर्ती…) are combined into **one card**; long lists (इन्द्र मंडल, उपेन्द्र, अष्टकुमारिका, लोकांतिक देव, नवग्रह, चौबीसी, अन्य) show **two per row on a phone** (three on tablets, four on desktop). The small label on each tile (role / what was donated) is tiny so the names lead, and a label that only repeats the section heading (e.g. "अष्टकुमारिका" on all 8 tiles) is not repeated.

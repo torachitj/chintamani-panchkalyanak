@@ -258,14 +258,15 @@
     $$('.photo-frame').forEach(f => tilt(f, f));
   }
 
-  /* ---------------------------------------------------------- photo viewer */
+  const lbSelector = '.photo-clip img, .tile-img img';
+    /* ---------------------------------------------------------- photo viewer */
   (() => {
     const box = $('#lightbox');
     if (!box) return;
     const stage = $('#lbStage'), img = $('#lbImg'), cap = $('.lb-cap', box), count = $('.lb-count', box), hint = $('.lb-hint', box);
     const btnClose = $('.lb-close', box), btnPrev = $('.lb-prev', box), btnNext = $('.lb-next', box);
     const btnIn = $('.lb-in', box), btnOut = $('.lb-out', box), btnReset = $('.lb-reset', box);
-    const thumbs = $$('.photo-clip img, .tile-img img');
+    const thumbs = $$(lbSelector);
     if (!thumbs.length) return;
     const items = thumbs.map(t => ({ el: t, alt: t.alt || '' }));
     const MAX = 6;
@@ -273,7 +274,7 @@
     let idx = 0, s = 1, tx = 0, ty = 0, isOpen = false, lastFocus = null, pushed = false, hintShown = false, hintTimer = 0;
     const ptrs = new Map();
     let pinch = null, drag = null, moved = false, lastTap = { t: 0, x: 0, y: 0 };
-    const srcOf = i => items[i].el.currentSrc || items[i].el.src;
+    const srcOf = i => items[i].el.dataset.full || items[i].el.currentSrc || items[i].el.src;
 
     if (items.length < 2) box.classList.add('single');
 
@@ -310,7 +311,11 @@
       idx = (i + items.length) % items.length;
       img.src = srcOf(idx);
       img.alt = items[idx].alt;
-      cap.textContent = items[idx].alt;
+      // caption: "title — details" -> bold title + smaller details
+      cap.textContent = '';
+      const parts = items[idx].alt.split(' — ');
+      const t = document.createElement('b'); t.textContent = parts[0]; cap.appendChild(t);
+      if (parts.length > 1) { const d = document.createElement('span'); d.textContent = parts.slice(1).join(' — '); cap.appendChild(d); }
       count.textContent = `${idx + 1} / ${items.length}`;
       s = 1; tx = 0; ty = 0; box.style.setProperty('--lbo', '1'); render(false);
       if (dir && !reduceMotion && img.animate) img.animate([{ opacity: 0, translate: `${dir * 48}px 0` }, { opacity: 1, translate: '0 0' }], { duration: 340, easing: 'cubic-bezier(.2,.8,.2,1)' });
@@ -476,6 +481,8 @@
     stage.addEventListener('pointercancel', endPtr);
     window.__lightbox = { open, close, get state() { return { idx, s, tx, ty, isOpen, n: items.length }; } };
   })();
+
+
 
   /* ------------------------------------------------ day tabs (highlights) */
   const dayTabs = $$('.day-tab');

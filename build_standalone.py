@@ -23,7 +23,7 @@ html = re.sub(r'(data-ics) data-static="1" href="assets/calendar/[^"]+"', r'\1 h
 # inline every local image / icon
 def inline(m):
     return m.group(1) + data_uri(m.group(2)) + m.group(3)
-html = re.sub(r'((?:src|href|srcset)=")(assets/images/[^"]+)(")', inline, html)
+html = re.sub(r'((?:src|href|srcset|data-full)=")(assets/images/[^"]+)(")', inline, html)
 out = os.path.join(HERE, 'invitation-standalone.html')
 open(out, 'w', encoding='utf8').write(html)
 print('wrote', out, round(len(html) / 1e6, 2), 'MB')
