@@ -1143,3 +1143,14 @@ body.sub-page{background:var(--wine-950)}
 .pratishtha-text .acharya-name{margin:2px 0 0;font-size:1.12rem;line-height:1.4;max-width:none}
 .pratishtha-place{display:inline-flex;align-items:center;gap:5px;margin:4px 0 0;font-family:var(--f-ui);font-size:.84rem;font-weight:500;color:var(--gold-700)}
 .pratishtha-place .i{width:1em;height:1em}
+
+/* the two Maharaj portraits: one under the other (Acharya Shri first, Munishree below) */
+.blessing-people{grid-template-columns:1fr!important;gap:36px;margin-top:26px;max-width:none!important;justify-items:center}
+.blessing-people .person{max-width:300px;width:100%}
+.blessing-people .photo-frame{width:100%}
+.blessing-people .photo-mat{padding:7px}
+.blessing-people .finial{width:30px;height:30px;top:-15px}
+.blessing-people .photo-clip::before{width:28px;height:28px;right:7px;bottom:7px;background-size:18px}
+.blessing-people .acharya-caption{margin-top:26px;font-size:.9rem}
+.blessing-people .acharya-name{font-size:1.25rem;line-height:1.55}
+@media (min-width:760px){.blessing-people .person{max-width:340px}.blessing-people .acharya-name{font-size:1.35rem}}

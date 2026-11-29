@@ -18,6 +18,9 @@
 - Animated headings are split by WORDS only — never letters, so Devanagari conjuncts stay intact.
 - The Jain Om is written ꣽ (U+A8FD) everywhere; a tiny embedded font guarantees it renders on phones whose fonts lack it.
 
+## अष्टकुमारिका photos (v13)
+7 photos are placed on the first 7 अष्टकुमारिका cards on the मुख्य पात्र page in the order they were sent (a placeholder order - the photo-to-name pairing still has to be arranged). Each card shows a face-centred thumbnail (assets/people/ashtakumari-N-s.webp); tapping opens the whole photo (…-l.webp) in the viewer with the card's names as the caption. Borders (black/white bars) were trimmed; no retouching of faces.
+
 ## प्रतिष्ठाचार्य (v11)
 A small card under the two Maharaj portraits on the main page: प्रतिष्ठाचार्य — बा. ब्र. पीयूष भैया, सतना, with his photo (face-centred crop on the card; tapping opens the whole photo in the viewer).
 

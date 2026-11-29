@@ -55,6 +55,37 @@
   const top = $('#toTop');
   top && top.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }));
 
+  /* ------------------------------------------------------------------------------------------------
+     Everything below is built from the visible text of the page, so every name is written only ONCE in the HTML:
+     section ids, menu chips, hourglass icons, search index, photo captions (alt) and the large photo file.
+     ------------------------------------------------------------------------------------------------ */
+  const txt1 = el => (el ? el.textContent : '').replace(/\s+/g, ' ').trim();
+  const allSections = $$('.sub-section');
+  allSections.forEach((sec, i) => {
+    if (!sec.id) sec.id = 'sec-' + (i + 1);
+    const h2 = $('h2', sec);
+    if (h2) { if (!h2.id) h2.id = 'h-' + sec.id; sec.setAttribute('aria-labelledby', h2.id); }
+  });
+  $$('.pending-list li').forEach(li => { if (!$('svg', li)) li.insertAdjacentHTML('afterbegin', '<svg class="i" aria-hidden="true"><use href="#i-hourglass"/></svg>'); });
+  const chipsHost = $('.chips');
+  if (chipsHost && !$('.chip', chipsHost)) {
+    allSections.forEach(sec => {
+      const t = txt1($('.sh-title', sec));
+      const a = document.createElement('a');
+      a.className = 'chip'; a.href = '#' + sec.id; a.dataset.target = sec.id;
+      a.textContent = sec.dataset.chip || (t.length > 16 ? t.split(' एवं ')[0] : t);
+      chipsHost.appendChild(a);
+    });
+  }
+  const largeOf = src => { for (const [a, b] of [['-s.', '-l.'], ['_small.', '_large.'], ['-small.', '-large.']]) if (src.includes(a)) return src.replace(a, b); return ''; };
+  $$('.rp img').forEach(img => {
+    const unit = img.closest('.tile, .stack-row, .donor-card');
+    const label = txt1($('.t-label', unit)) || txt1($('.sh-title', img.closest('.sub-section')));
+    const names = txt1($('p', unit));
+    if (!img.alt) img.alt = names ? label + ' — ' + names : label;
+    if (!img.dataset.full) { const big = largeOf(img.getAttribute('src') || ''); if (big) img.dataset.full = big; }
+  });
+
   const lbSelector = '.rp img';
     /* ---------------------------------------------------------- photo viewer */
   (() => {
@@ -107,6 +138,8 @@
     function show(i, dir) {
       idx = (i + items.length) % items.length;
       img.src = srcOf(idx);
+      const smallSrc = items[idx].el.currentSrc || items[idx].el.src;
+      img.onerror = () => { if (img.src !== new URL(smallSrc, location.href).href) img.src = smallSrc; };
       img.alt = items[idx].alt;
       // caption: "title — details" -> bold title + smaller details
       cap.textContent = '';
@@ -309,8 +342,9 @@
     let shown = 0;
     sections.forEach(sec => {
       let any = 0;
-      $$('[data-s]', sec).forEach(u => {
-        const hit = !q || norm(u.dataset.s).includes(q);
+      $$('.tile, .stack-row, .donor-card, .pending-list li', sec).forEach(u => {
+        if (u._t === undefined) u._t = norm(u.textContent);
+        const hit = !q || u._t.includes(q);
         u.hidden = !hit;
         if (hit) { any++; if (u.classList.contains('sub-card')) u.classList.add('in'); }
       });
