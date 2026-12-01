@@ -77,8 +77,20 @@
       chipsHost.appendChild(a);
     });
   }
-  const largeOf = src => { for (const [a, b] of [['-s.', '-l.'], ['_small.', '_large.'], ['-small.', '-large.']]) if (src.includes(a)) return src.replace(a, b); return ''; };
+  // one attribute on a list (data-label="उपेन्द्र") puts that label on every card of the list
+  $$('.card-grid[data-label]').forEach(g => $$('.tile', g).forEach(t => {
+    if ($('.t-label', t)) return;
+    const l = document.createElement('span'); l.className = 't-label'; l.textContent = g.dataset.label;
+    t.insertBefore(l, $('p', t));
+  }));
+  // a card that contains a photo is laid out as a photo card without having to remember the class
+  $$('.tile, .stack-row').forEach(u => { if ($('.rp img', u)) u.classList.add('has-photo'); });
+  // a photo whose file name contains "placeholder" is only a stand-in: not clickable, not in the viewer, no caption
   $$('.rp img').forEach(img => {
+    if (/placeholder/i.test(img.getAttribute('src') || '')) { img.closest('.rp').classList.add('ph'); img.alt = ''; img.setAttribute('aria-hidden', 'true'); }
+  });
+  const largeOf = src => { for (const [a, b] of [['-s.', '-l.'], ['_small.', '_large.'], ['-small.', '-large.']]) if (src.includes(a)) return src.replace(a, b); return ''; };
+  $$('.rp:not(.ph) img').forEach(img => {
     const unit = img.closest('.tile, .stack-row, .donor-card');
     const label = txt1($('.t-label', unit)) || txt1($('.sh-title', img.closest('.sub-section')));
     const names = txt1($('p', unit));
@@ -86,7 +98,12 @@
     if (!img.dataset.full) { const big = largeOf(img.getAttribute('src') || ''); if (big) img.dataset.full = big; }
   });
 
-  const lbSelector = '.rp img';
+  // featured role cards (photo shown full width) use the large file as their picture so it stays sharp
+  $$('.stack-row .rp:not(.ph) img').forEach(img => {
+    const big = img.dataset.full, small = img.getAttribute('src');
+    if (big && big !== small) { img.onerror = () => { img.onerror = null; img.src = small; }; img.src = big; }
+  });
+  const lbSelector = '.rp:not(.ph) img';
     /* ---------------------------------------------------------- photo viewer */
   (() => {
     const box = $('#lightbox');

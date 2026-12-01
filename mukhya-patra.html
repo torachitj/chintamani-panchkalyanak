@@ -21,6 +21,7 @@
          rel="stylesheet"
       />
       <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="tiles-pretty.css" />
       <script>
          document.documentElement.classList.add("js");
       </script>
@@ -447,6 +448,8 @@
   * Add a photo              : put   <span class="rp"><img src="assets/people/NAME-s.webp"></span>   as the first thing in the card
                                and add class "has-photo" to the card. The big version is found by name:
                                NAME-s.webp -> NAME-l.webp   or   NAME_small.webp -> NAME_large.webp  (falls back to the small one if missing).
+  * Replace a placeholder photo : in that card change  src="assets/people/placeholder.svg"  to  src="assets/people/NAME-s.webp"  (and add NAME-l.webp for the big version).
+  * Label on every card of a list : add  data-label="उपेन्द्र"  on that list's <div class="card-grid tiles"> (written once, shown on each card).
   * Add a section            : copy a whole <section class="sub-section"> ... </section>. Menu chip = the heading
                                (add data-chip="short word" on the <section> if the heading is long).
 -->
@@ -604,12 +607,13 @@
                         <span class="t-label">यज्ञनायक</span>
                         <p>
                         श्रीमान अशोक जी, सुनंदा जी, अभिषेक जी, ज्योति जी, सजल
-                        जी, दियांश जी, प्रणय जी, दुर्गेरिया परिवार, मोड़क वाले,
+                        जी, दियांश जी, प्रणय जी, दुगेरिया परिवार, मोड़क वाले,
                         कोटा
                      </p>
                   </div>
                </div>
-               <div class="pending-block">
+               </div>
+          <div class="pending-block">
                   <ul class="pending-list">
                      <li>महायज्ञ नायक</li>
                   </ul>
@@ -623,16 +627,46 @@
                   ><span class="sh-line"></span>
                </h2>
 
-               <div class="sub-card stack">
-                  <div class="stack-row">
+               <div class="sub-card stack ">
+       
+                  <div class="stack-row has-photo">
+              
+  <span class="rp"
+                        ><img
+                           src="assets/people/chakravarti_small.webp"
+                           alt=""
+                           width="400"
+                           height="335"
+                           loading="lazy"
+                           decoding="async"
+                           style="object-position: 50% 6%"
+                     /></span>
+  <div class="sr-body">
                      <span class="t-label">चक्रवर्ती</span>
                      <p>
                         श्रीमान शांतिलाल जी, मंजू देवी जी, अंकित जी, मोनिका जी,
-                        अमित जी, अर्पित जी, प्रीति जी, आजव जी, नवधा जी, त्रिशा
+                                               अमित जी, अर्पित जी, प्रीति जी, आजव जी, नवधा जी, त्रिशा
+                     
+                       
                         जी, सार्थक जी शाह परिवार
                      </p>
+                    
+             
                   </div>
-                  <div class="stack-row">
+</div>
+                  <div class="stack-row has-photo">
+        
+                     <span class="rp"
+                        ><img
+                           src="assets/people/pratham_aahar_small.webp"
+                           alt=""
+                           width="400"
+                           height="335"
+                           loading="lazy"
+                           decoding="async"
+                           style="object-position: 50% 6%"
+                     /></span>
+                     <div class="sr-body">
                      <span class="t-label">प्रथम आहार पुण्यार्जक</span>
                      <p>
                         श्रीमान कैलाश चंद जी, सुशीला देवी जी, नवीन जी, सपना जी,
@@ -641,7 +675,8 @@
                      </p>
                   </div>
                </div>
-            </section>
+            </div>
+</section>
             <section class="sub-section">
                <h2 class="sub-heading">
                   <span class="sh-line"></span
@@ -746,7 +781,7 @@
                         परिवार
                      </p>
                   </article>
-                  <article class="sub-card tile">
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <span class="t-label">कापिष्ठ इन्द्र</span>
                      <p>
                         श्रीमती कुंती देवी, राजेंद्र जी, ललिता जी, शैलेन्द्र जी,
@@ -755,14 +790,14 @@
                   </article>
                </div>
                <div class="card-grid tiles">
-                  <article class="sub-card tile">
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <span class="t-label">शुक्र इन्द्र</span>
                      <p>
-                        श्रीमान सप्तकुमार जी, मुकेश जी, मनोज जी, सेठिया, महुआ
+                        श्रीमान सम्पत कुमार जी, मुकेश जी, मनोज जी, सेठिया, महुआ
                         वाले
                      </p>
                   </article>
-                  <article class="sub-card tile">
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <span class="t-label">महाशुक्र इन्द्र</span>
                      <p>
                         श्रीमान सुरेश जी, सरोज जी, पवन - अल्का जी, अपूर्व - नेहा
@@ -770,7 +805,7 @@
                         कोठारी परिवार
                      </p>
                   </article>
-                  <article class="sub-card tile">
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/shatar_indra_small.webp" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <span class="t-label">शतार इन्द्र</span>
                      <p>
                         श्रीमान ज्ञानचंद जी–कमला बाई, सोमेश जी–संगीता जी, रोहित
@@ -793,26 +828,35 @@
                         लक्ष्य जी, तान्वी जी जैन
                      </p>
                   </article>
-                  <article class="sub-card tile">
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/aanat_indra_small.webp" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <span class="t-label">आनत इन्द्र</span>
                      <p>
                         श्रीमान अमोलक जी–विमला जी, दीपक जी–अर्पिता जी, आशिका जी,
                         जेनिसा जी छाबड़ा
                      </p>
                   </article>
-                  <article class="sub-card tile">
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/pranat_indra_small.webp" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <span class="t-label">प्राणत इन्द्र</span>
-                     <p>उमराव जी, पवन जी, हितांश जी गदिया परिवार</p>
+                     <p>उमराव जी - गुणमाला जी, पवन जी - अल्का जी, शिल्पी, मिश्र, पलक, हितांश, प्राची जी गदिया परिवार</p>
                   </article>
-                  <article class="sub-card tile">
+                    <article class="sub-card tile has-photo">
+     
+ <span class="rp"
+                        ><img
+                           src="assets/people/aaran_small.webp"
+                           alt=""
+                           width="400"
+                           height="335"
+                           loading="lazy"
+                           decoding="async" /></span>	
                      <span class="t-label">आरण इन्द्र</span>
                      <p>
                         श्रीमान प्रकाश चंद जी–विमला देवी जी, चितरंजन जी–स्वाति
                         जी, विकास–नेहा जी, इशिता जी, अनन्त जी, रेयांश जी, रिजुल
-                        जी बगड़ा
+                        जी बगड़ा, मानपुरा
                      </p>
                   </article>
-                  <article class="sub-card tile">
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <span class="t-label">अच्युत इन्द्र</span>
                      <p>
                         श्रीमान महावीर प्रसाद जी–मंजू देवी, राजेश जी–सरोज जी,
@@ -828,65 +872,77 @@
                   ><span class="sh-line"></span>
                </h2>
 
-               <div class="card-grid tiles">
-                  <article class="sub-card tile">
-                     <p>श्रीमान कैलाशचन्द जी–संतोष देवी, मुकेश जी–बीना जी, कमलेश जी–प्रियंका जी, राजेन्द्र जी–अन्तिमा जी, तनिषा, वंश, दिव्यांश, देवेश, दक्ष, आंशिक जी बड़जात्या (जस्सु जी का खेड़ा)</p>
+               <div class="card-grid tiles" data-label="उपेन्द्र">
+ <article class="sub-card tile"><span class="rp"><img src="assets/people/upendra_1_small.webp" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान नितिन जी, नेहा जी, सचिन जी, प्राची जी  दर्शील
+                        जी, सिद्धिका जी कासलीवाल </p>
                   </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान सुरेन्द्र कुमार जी, शीला जी, दीपक जी, सारिका जी, हितेश जी, प्रियंका जी हुमड़</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान जयन्द्र कुमार जी, रेखा जी, आयुष जी, भाग्यश्री जी, आरोही जी बीलाला</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान ओमप्रकाश जी–मैना जी, पवन जी–उषा जी, जम्बु जी–अन्तिमा जी, देवेन्द्र जी–आंचल जी, उत्कर्ष, अंजली, सुधांश जी जैन</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमती नन्दुबाई जी, सुरेश जी–सुशीला जी, मनीष जी–रिशा जी, विकास जी–टिना जी, तरुण, प्रतिक्षा, अर्घ, जयम जी सेठिया (महुआ वाले)</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान भैरु लाल जी, अतुल जी, आगम जी कासलीवाल</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमती अनिता जी (धर्मपत्नी स्व. श्री सुशील जी), सुश्री आंचल जी, श्रीमती प्रतीक्षा जी, श्री निशांत जी, अद्विक जी जैन, अजमेर वाले</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमती मांगबाई जी, चन्दा देवी जी, सुशील जी–निर्मला जी, निकलेश जी–गरिमा जी, काशवी, दिवित, देशना जी शाह परिवार (माण्डलगढ़ वाले)</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान नितिन जी, नेहा जी, सचिन जी, प्राची जी कासलीवाल</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान महावीर प्रसाद जी–सुबुद्धि देवी, विजय जी, दिनेश जी–मीनाक्षी जी, अभिषेक जी, दीपल जी, जीविषा जी गोधा (टीठोड़ी वाले)</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान चन्द्रकला जी (धर्मपत्नी स्व. श्री पदम चन्द जी), प्रदीप जी–प्रियंका जी, मनीष जी–पिंकी जी, प्रत्यक्ष, मानसी, प्रियांश, प्रियल सेठी</p>
-                  </article>
-                  <article class="sub-card tile">
+                 
+      		<article class="sub-card tile"><span class="rp"><img src="assets/people/upendra_2_small.webp" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <p>श्रीमान टीकम चन्द जी–फूलादेवी जी, ज्ञानचन्द जी–जम्बु देवी, विकास–अर्पणा जी, गरिमा जी, अविश जी, विध्यांश जी पाटनी</p>
                   </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमती मुन्ना देवी (धर्मपत्नी धर्मचन्द जी), धीरज जी–ऋतुबला जी, कपिल जी–कोशिकी जी, अक्षत जी, श्लोक जी पाटनी, टोडारायसिंह वाले, भीलवाड़ा</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान महावीर जी–मनोरमा देवी जी, सन्दीप जी–खुशबू जी बाकलीवाल</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान चेतन प्रकाश जी–पुष्पा जी, लोकेश जी–कीर्ति जी, अक्ष जी पाटनी (जोधपुर वाले)</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान उच्छबचन्द जी–मुन्नी देवी जी, जितेन्द्र जी–नेहा जी, जिनार्श जी गोयल</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान मनोज जी–दिप्ति जी, विशाल जी–निकिता जी, सम्यक जी–अवनी जी, नीव जी अजमेरा</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>श्रीमान योगेश जी, अभिषेक जी, आशा जी, मंजु जी, दिव्या जी पाटनी; संतोष जी, सिद्धांत जी, शारदा जी, याशिका जी कासलीवाल</p>
-                  </article>
-                  <article class="sub-card tile">
+   <article class="sub-card tile"><span class="rp"><img src="assets/people/upendra_3_small.webp" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
                      <p>श्रीमान नेमीचन्द जी–सरोज जी, विकास जी–सपना जी, दर्शील जी–इक्षा जी गोधा</p>
                   </article>
-               </div>
+   <article class="sub-card tile"><span class="rp"><img src="assets/people/upendra_4_small.webp" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमती अनिता जी (धर्मपत्नी स्व. श्री सुशील जी), सुश्री आंचल जी, श्रीमती प्रतीक्षा जी, श्री निशांत जी, अद्विक जी जैन, अजमेर वाले</p>
+                  </article>
+  <article class="sub-card tile"><span class="rp"><img src="assets/people/upendra_5_small.webp" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान चन्द्रकला जी (धर्मपत्नी स्व. श्री पदम चन्द जी), प्रदीप जी–प्रियंका जी, मनीष जी–पिंकी जी, प्रत्यक्ष, मानसी, प्रियांश, प्रियल सेठी</p>
+                  </article>
+ <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान कैलाशचन्द जी–संतोष देवी, मुकेश जी–बीना जी, कमलेश जी–प्रियंका जी, राजेन्द्र जी–अन्तिमा जी, तनिषा, वंश, दिव्यांश, देवेश, दक्ष, आंशिक जी बड़जात्या (जस्सु जी का खेड़ा)</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान सुरेन्द्र कुमार जी, शीला जी, दीपक जी, सारिका जी, हितेश जी, प्रियंका जी हुमड़</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान जयन्द्र कुमार जी, रेखा जी, आयुष जी, भाग्यश्री जी, आरोही जी बीलाला</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान ओमप्रकाश जी–मैना जी, पवन जी–उषा जी, जम्बु जी–अन्तिमा जी, देवेन्द्र जी–आंचल जी, उत्कर्ष, अंजली, सुधांश जी जैन</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमती नन्दुबाई जी, सुरेश जी–सुशीला जी, मनीष जी–रिशा जी, विकास जी–टिना जी, तरुण, प्रतिक्षा, अर्घ, जयम जी सेठिया (महुआ वाले)</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान भैरु लाल जी, अतुल जी, आगम जी कासलीवाल</p>
+                  </article>
+               
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमती मांगबाई जी, चन्दा देवी जी, सुशील जी–निर्मला जी, निकलेश जी–गरिमा जी, काशवी, दिवित, देशना जी शाह परिवार (माण्डलगढ़ वाले)</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान महावीर प्रसाद जी–सुबुद्धि देवी, विजय जी, दिनेश जी–मीनाक्षी जी, अभिषेक जी, दीपल जी, जीविषा जी गोधा (टीठोड़ी वाले)</p>
+                  </article>
+                
+            
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमती मुन्ना देवी (धर्मपत्नी धर्मचन्द जी), धीरज जी–ऋतुबला जी, कपिल जी–कोशिकी जी, अक्षत जी, श्लोक जी पाटनी, टोडारायसिंह वाले, भीलवाड़ा</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान महावीर जी–मनोरमा देवी जी, सन्दीप जी–खुशबू जी बाकलीवाल</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान चेतन प्रकाश जी–पुष्पा जी, लोकेश जी–कीर्ति जी, अक्ष जी पाटनी (जोधपुर वाले)</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान उच्छबचन्द जी–मुन्नी देवी जी, जितेन्द्र जी–नेहा जी, जिनार्श जी गोयल</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान मनोज जी–दिप्ति जी, विशाल जी–निकिता जी, सम्यक जी–अवनी जी, नीव जी अजमेरा</p>
+                  </article>
+                  <article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>श्रीमान योगेश जी, अभिषेक जी, आशा जी, मंजु जी, दिव्या जी पाटनी; संतोष जी, सिद्धांत जी, शारदा जी, याशिका जी कासलीवाल</p>
+                  </article>
+               
+<article class="sub-card tile"><span class="rp"><img src="assets/people/placeholder.svg" alt="" width="400" height="275" loading="lazy" decoding="async"></span>
+                     <p>
+                        श्रीमान सज्जन जी, जम्बू जी–चंचल जी, निशा जी, नेहा जी,
+                        अरिहंत जी काला, धामनिया वाले
+                     </p>
+               </article>
+</div>
             </section>
   <section class="sub-section">
                <h2 class="sub-heading">
@@ -970,7 +1026,7 @@
                            style="object-position: 50% 30%"
                      /></span>
                      <p>
-                        सुश्री जैनिष्का, सुपुत्री श्री दिपक कुमार जी छाबड़ा,
+                        सुश्री जिनिषा, सुपुत्री श्री दिपक कुमार जी छाबड़ा,
                         आरसी व्यास कॉलोनी, भीलवाड़ा
                      </p>
                   </article>
@@ -986,7 +1042,7 @@
                            style="object-position: 50% 30%"
                      /></span>
                      <p>
-                        सुश्री दविष्का, सुपुत्री वैभव कुमार जी जैन, कंचन विहार
+                        सुश्री दिविषा, सुपुत्री वैभव कुमार जी जैन, कंचन विहार
                         विस्तार, भीलवाड़ा
                      </p>
                   </article>
@@ -1022,7 +1078,7 @@
                         भीलवाड़ा
                      </p>
                   </article>
-                  <article class="sub-card tile">
+                  <article class="sub-card tile has-photo">
                      <span class="rp"
                         ><img
                            src="assets/people/ashtakumari-8-s.webp"

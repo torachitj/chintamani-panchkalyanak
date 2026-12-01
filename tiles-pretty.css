@@ -1,0 +1,76 @@
+/* ==========================================================================
+   tiles-pretty.css - a richer look for the 2-per-row name cards (मुख्य पात्र page)
+   Link it AFTER styles.css:  <link rel="stylesheet" href="tiles-pretty.css">
+   ========================================================================== */
+.sub-card.tile{
+  /* soft damask texture + warm parchment glow */
+  background:var(--lattice-light),radial-gradient(ellipse 90% 70% at 50% 0,#fffdf6,var(--ivory-50) 55%,var(--ivory-100));
+  padding-top:22px;
+}
+/* gold corner brackets (top-left & bottom-right bigger, the other two small) */
+.sub-card.tile::after{
+  content:"";position:absolute;inset:7px;pointer-events:none;border-radius:6px;
+  background:
+    linear-gradient(var(--gold-500),var(--gold-500)) 0 0/16px 1.5px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 0 0/1.5px 16px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 100% 0/9px 1.5px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 100% 0/1.5px 9px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 0 100%/9px 1.5px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 0 100%/1.5px 9px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 100% 100%/16px 1.5px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 100% 100%/1.5px 16px no-repeat;
+  opacity:.85;
+}
+/* the label becomes a gold ribbon with notched ends */
+.sub-card.tile .t-label{
+  margin:0 0 7px;padding:3px 17px 3px;border-radius:0;box-shadow:none;
+  font-size:.74rem;font-weight:700;letter-spacing:0;line-height:1.5;color:var(--wine-900);
+  background:var(--gold-grad);
+  clip-path:polygon(0 0,100% 0,calc(100% - 7px) 50%,100% 100%,0 100%,7px 50%);
+}
+/* hairline that fades out under the ribbon, then the names */
+.sub-card.tile .t-label + p{
+  align-self:stretch;padding-top:9px;
+  background:linear-gradient(90deg,transparent,rgba(156,116,38,.6),transparent) top/100% 1px no-repeat;
+}
+.sub-card.tile p{font-size:.86rem;line-height:1.72;text-wrap:balance}
+/* photo band: a thin gold double frame */
+.sub-card.tile.has-photo .rp{outline:1px solid rgba(156,116,38,.55);outline-offset:2px}
+.sub-card.tile.has-photo .t-label{margin-top:2px}
+@media (min-width:620px){.sub-card.tile p{font-size:.92rem}.sub-card.tile .t-label{font-size:.78rem}}
+
+/* placeholder photo (assets/people/placeholder.svg): looks like a photo, but is not clickable */
+.rp.ph{border-style:solid;background:none;box-shadow:0 6px 14px rgba(74,15,34,.3),inset 0 0 0 1px rgba(255,255,255,.35)}
+.rp.ph img{cursor:default;object-fit:cover}
+
+
+/* ==========================================================================
+   Featured roles (photo size: change --feature-photo-ratio, e.g. 16/9 = flatter, 4/3 = taller): a "combined" card that contains photos becomes one LARGE card per role
+   (photo full width on top, gold ribbon label, then the names). Cards without photos stay combined.
+   ========================================================================== */
+.sub-card.stack:has(.stack-row.has-photo){
+  display:grid;grid-template-columns:1fr;gap:18px;padding:0;max-width:none;
+  background:none;border:0;box-shadow:none;border-radius:0;
+}
+.sub-card.stack:has(.stack-row.has-photo)::before{display:none}
+.sub-card.stack:has(.stack-row.has-photo) .stack-row{
+  position:relative;display:block;text-align:center;padding:16px 16px 20px;border-radius:14px;border:1px solid var(--gold-500);
+  background:var(--lattice-light),radial-gradient(ellipse 90% 70% at 50% 0,#fffdf6,var(--ivory-50) 55%,var(--ivory-100));
+  box-shadow:0 18px 32px rgba(0,0,0,.42),inset 0 0 0 4px var(--ivory-50),inset 0 0 0 5px rgba(156,116,38,.6);
+}
+.sub-card.stack:has(.stack-row.has-photo) .stack-row::before{display:none}
+.sub-card.stack:has(.stack-row.has-photo) .stack-row.featured{box-shadow:0 20px 36px rgba(0,0,0,.46),0 0 0 2px var(--gold-300),inset 0 0 0 4px var(--ivory-50),inset 0 0 0 5px rgba(156,116,38,.7)}
+.sub-card.stack:has(.stack-row.has-photo) .stack-row .rp{
+  width:100%;aspect-ratio:var(--feature-photo-ratio,16/11);margin:0 0 14px;border-width:2px;border-radius:10px;
+  outline:1px solid rgba(156,116,38,.55);outline-offset:3px;
+}
+.sub-card.stack:has(.stack-row.has-photo) .stack-row .rp:not(.ph)::after{width:28px;height:28px;right:8px;bottom:8px;background-size:17px}
+.sub-card.stack:has(.stack-row.has-photo) .sr-body{text-align:center}
+.sub-card.stack:has(.stack-row.has-photo) .sr-body p{text-align:center;font-size:1rem;line-height:1.85;text-wrap:balance}
+.sub-card.stack:has(.stack-row.has-photo) .t-label{
+  margin:0 0 9px;padding:4px 26px;border-radius:0;box-shadow:none;font-size:.92rem;font-weight:700;line-height:1.5;color:var(--wine-900);
+  background:var(--gold-grad);clip-path:polygon(0 0,100% 0,calc(100% - 9px) 50%,100% 100%,0 100%,9px 50%);
+}
+@media (min-width:760px){
+  .sub-card.stack:has(.stack-row.has-photo){grid-template-columns:repeat(auto-fit,minmax(250px,320px));justify-content:center;gap:24px}
+}
