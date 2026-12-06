@@ -359,13 +359,15 @@
     let shown = 0;
     sections.forEach(sec => {
       let any = 0;
-      $$('.tile, .stack-row, .donor-card, .pending-list li', sec).forEach(u => {
+      $$('.tile, .stack-row, .donor-card, .meal li, .pending-list li', sec).forEach(u => {
         if (u._t === undefined) u._t = norm(u.textContent);
         const hit = !q || u._t.includes(q);
         u.hidden = !hit;
         if (hit) { any++; if (u.classList.contains('sub-card')) u.classList.add('in'); }
       });
       $$('.stack', sec).forEach(st => { const n = $$('.stack-row:not([hidden])', st).length; st.hidden = n === 0; if (n) st.classList.add('in'); });
+      $$('.meal', sec).forEach(m => { m.hidden = !$('li:not([hidden])', m); });
+      $$('.meal-day', sec).forEach(d => { d.hidden = !$('.meal:not([hidden])', d); });
       $$('.pending-block', sec).forEach(b => { b.hidden = $$('li:not([hidden])', b).length === 0; });
       sec.hidden = any === 0;
       shown += any;

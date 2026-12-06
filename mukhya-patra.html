@@ -34,6 +34,23 @@
             }
          </style></noscript
       >
+  <style>
+    /* ===== भोजन पुण्यार्जक (day card with सुबह / शाम, up to 2 names each) ===== */
+    .meal-days{display:grid;gap:14px;margin-top:14px}
+    .sub-card.meal-day{padding:18px 12px 14px;text-align:center}
+    .meal-day[hidden],.meal[hidden]{display:none}
+    .sub-card.meal-day .meal-date{display:block;width:max-content;max-width:100%;margin:0 auto 11px;padding:3px 22px;font-family:var(--f-display);font-weight:400;font-size:1.02rem;line-height:1.5;color:var(--wine-900);
+      background:var(--gold-grad);clip-path:polygon(0 0,100% 0,calc(100% - 8px) 50%,100% 100%,0 100%,8px 50%)}
+    .sub-card.meal-day .meal-date small{margin-left:8px;font-family:var(--f-ui);font-size:.74rem;opacity:.85}
+    .meal-slots{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .meal{min-width:0;padding:10px 8px 8px;border-radius:10px;border:1px solid rgba(156,116,38,.55);background:linear-gradient(180deg,#fffaf0,var(--ivory-100))}
+    .meal-tag{display:inline-flex;align-items:center;gap:6px;padding:2px 13px;border-radius:999px;background:linear-gradient(135deg,var(--wine-600),var(--wine-800));color:var(--gold-200);font-family:var(--f-ui);font-size:.8rem;font-weight:600}
+    .meal-tag svg{width:1.15em;height:1.15em;flex:none}
+    .meal ul{list-style:none;margin:9px 0 0;padding:0;display:grid;gap:8px}
+    .meal li{font-size:.86rem;line-height:1.65;color:var(--ink);text-wrap:balance}
+    .meal li + li{padding-top:8px;background:linear-gradient(90deg,transparent,rgba(156,116,38,.6),transparent) top/100% 1px no-repeat}
+    @media (min-width:760px){.meal-days{grid-template-columns:repeat(2,minmax(0,1fr))}.meal-days .pending-block{grid-column:1/-1}.meal li{font-size:.92rem}}
+  </style>
    </head>
    <body class="sub-page">
       <svg
@@ -585,7 +602,7 @@
                   </div>
                </div>
             </section>
-            <section class="sub-section" data-chip="महायज्ञ">
+             <section class="sub-section" data-chip="महायज्ञ">
                <h2 class="sub-heading">
                   <span class="sh-line"></span
                   ><span class="sh-title">महायज्ञ नायक एवं यज्ञ नायक</span
@@ -596,7 +613,7 @@
                   <div class="stack-row has-photo">
                      <span class="rp"
                         ><img
-                           src="assets/people/yagyanayak_small.webp"
+                           src="assets/people/mahayagyanayak_small.webp"
                            alt=""
                            width="400"
                            height="335"
@@ -604,7 +621,7 @@
                            decoding="async"
                      /></span>
                       <div class="sr-body">
-                        <span class="t-label">यज्ञनायक</span>
+                        <span class="t-label">महायज्ञनायक</span>
                         <p>
                         श्रीमान अशोक जी, सुनंदा जी, अभिषेक जी, ज्योति जी, सजल
                         जी, दियांश जी, प्रणय जी, दुगेरिया परिवार, मोड़क वाले,
@@ -612,13 +629,29 @@
                      </p>
                   </div>
                </div>
-               </div>
-          <div class="pending-block">
-                  <ul class="pending-list">
-                     <li>महायज्ञ नायक</li>
-                  </ul>
+         
+                  <div class="stack-row has-photo">
+                     <span class="rp"
+                        ><img
+                           src="assets/people/yagyanayak_small.webp"
+                           alt=""
+                           width="400"
+                           height="335"
+                           loading="lazy"
+                           decoding="async"
+                     /></span>
+                     <div class="sr-body">
+                        <span class="t-label">यज्ञनायक</span>
+                        <p>
+                       श्रीमान प्रदीप जी - टीटू जी, चिरंजीव जी -
+                        संगीता जी, रोहित जी, राहुल जी, कृतिका जी, मोनिका जी
+                        चौधरी परिवार
+
+                     </p>
+                  </div>
                </div>
             </section>
+
             <section class="sub-section">
                <h2 class="sub-heading">
                   <span class="sh-line"></span
@@ -734,7 +767,7 @@
                   <article class="sub-card tile has-photo">
                      <span class="rp"
                         ><img
-                           src="assets/people/brahma_indra_small.webp"
+                           src="assets/people/_small.webp"
                            alt=""
                            width="400"
                            height="335"
@@ -742,9 +775,7 @@
                            decoding="async" /></span
                      ><span class="t-label">ब्रह्म इन्द्र</span>
                      <p>
-                        श्रीमान प्रदीप जी - टीटू जी, चिरंजीव जी -
-                        संगीता जी, रोहित जी, राहुल जी, कृतिका जी, मोनिका जी
-                        चौधरी परिवार
+                       श्रीमान राजेंद्र जी अभिषेक जी हर्षित जी झांझरी बेरी वाले परिवार
                      </p>
                   </article>
 
@@ -1174,26 +1205,43 @@
 
                      <p>अविचल, सुपुत्र श्री अनुज जी चंदोरिया</p>
                   </article>
-                  <article class="sub-card tile">
-                     <p>अनिष, सुपुत्र श्री संजय जी वेद, चंद्र शेखर आज़ाद नगर</p>
-                  </article>
-                  <article class="sub-card tile">
-                     <p>अखिल, सुपुत्र श्री राकेश जी गोधा, शाहपुरा</p>
-                  </article>
-              
+                              
                </div>
                <div class="pending-block">
                   <ul class="pending-list">
-                     <li>लोकांतिक देव<b>×2</b></li>
+                     <li>लोकांतिक देव<b>4×</b></li>
                   </ul>
                </div>
             </section>
-            <section class="sub-section">
+      
+  <section class="sub-section" data-chip="मुनि आहार">
+        <h2 class="sub-heading"><span class="sh-line"></span><span class="sh-title">मुनि आहार पुण्यार्जक</span><span class="sh-line"></span></h2>
+        <p class="sh-badge">6 पुण्यार्जक</p>
+        <!-- DUMMY DATA: replace the names. Add a person = copy one <article> line; remove its number from the pending list below. -->
+        <div class="card-grid tiles">
+          <article class="sub-card tile"><span class="t-label">पुण्यार्जक 1</span><p>श्रीमान नाम जी – नाम जी परिवार, स्थान, भीलवाड़ा</p></article>
+          <article class="sub-card tile"><span class="t-label">पुण्यार्जक 2</span><p>श्रीमान नाम जी – नाम जी परिवार, स्थान, भीलवाड़ा</p></article>
+        </div>
+        <div class="pending-block"><ul class="pending-list"><li>पुण्यार्जक 3</li><li>पुण्यार्जक 4</li><li>पुण्यार्जक 5</li><li>पुण्यार्जक 6</li></ul></div>
+      </section>
+
+      <section class="sub-section" data-chip="भोजन">
+        <h2 class="sub-heading"><span class="sh-line"></span><span class="sh-title">भोजन पुण्यार्जक</span><span class="sh-line"></span></h2>
+        <p class="sh-badge">प्रत्येक दिवस सुबह व शाम</p>
+        <!-- DUMMY DATA for 30 December: replace the names. Each meal (सुबह / शाम) can have 1 or 2 <li> names.
+             To add the next day: copy the whole <article class="sub-card meal-day"> block, change the date, and delete that date from the pending list. -->
+        <div class="meal-days">
+          <article class="sub-card meal-day"><h3 class="meal-date">30 दिसंबर 2026<small>बुधवार</small></h3><div class="meal-slots"><div class="meal"><span class="meal-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg>सुबह</span><ul><li>श्रीमान नाम जी – नाम जी परिवार, स्थान, भीलवाड़ा</li><li>श्रीमान नाम जी – नाम जी परिवार, स्थान, भीलवाड़ा</li></ul></div><div class="meal"><span class="meal-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5z"/></svg>शाम</span><ul><li>श्रीमान नाम जी – नाम जी परिवार, स्थान, भीलवाड़ा</li></ul></div></div></article>
+          <div class="pending-block"><ul class="pending-list"><li>31 दिसंबर</li><li>1 जनवरी</li><li>2 जनवरी</li><li>3 जनवरी</li><li>4 जनवरी</li></ul></div>
+        </div>
+      </section>
+      <section class="sub-section">
                <h2 class="sub-heading">
                   <span class="sh-line"></span
                   ><span class="sh-title">मंडलेश्वर एवं महामंडलेश्वर</span
                   ><span class="sh-line"></span>
                </h2>
+
 
                <div class="pending-block">
                   <ul class="pending-list">
