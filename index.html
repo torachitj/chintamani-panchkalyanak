@@ -40,6 +40,54 @@
       .cm-post.cols ul{grid-template-columns:repeat(4,minmax(0,1fr))}
       .cm-post li{font-size:1.05rem}.cm-post.featured li{font-size:1.45rem}
     }
+/* Two Maharaj Ji profiles per row */
+#mahotsav .blessing-people {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 24px 18px;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+#mahotsav .blessing-people .person {
+  min-width: 0;
+  width: 100%;
+  text-align: center;
+}
+
+/* Keep photos proportional */
+#mahotsav .blessing-people .photo-frame {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Better text sizing on smaller screens */
+@media (max-width: 480px) {
+  #mahotsav .blessing-people {
+    gap: 20px 10px;
+  }
+
+  #mahotsav .blessing-people .acharya-name {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  #mahotsav .blessing-people .acharya-caption {
+    font-size: 0.8rem;
+  }
+}
+/* First Maharaj Ji: Full width */
+#mahotsav .blessing-people .person:first-child {
+  grid-column: 1 / -1;
+}
+
+/* First photo slightly prominent */
+#mahotsav .blessing-people .person:first-child .photo-frame {
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+}
   </style>
   <script>
     document.documentElement.classList.add('js');
@@ -165,14 +213,29 @@
       <p class="intro-copy">परम पूज्य युगप्रधान पट्टाचार्य 108 श्री विशुद्ध सागर जी महाराज के पावन सान्निध्य एवं श्रुत संवेगी मुनि श्री 108 आदित्य सागर जी महाराज ससंघ के कुशल निर्देशन में आयोजित इस पावन महोत्सव में सम्मिलित होकर धर्मलाभ प्राप्त करें।</p>
       <div class="blessing-people">
         <div class="person">
-          <div class="acharya-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/acharya-vishuddha-sagar-portrait.png" alt="परम पूज्य पट्टाचार्य श्री विशुद्ध सागर जी महाराज" width="1536" height="1198" loading="lazy" decoding="async"></div></div></div>
+          <div class="acharya-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/acharya-vishuddha-sagar-portrait.png" alt="परम पूज्य पट्टाचार्य श्री विशुद्ध सागर जी महाराज ससंघ" width="1536" height="1198" loading="lazy" decoding="async"></div></div></div>
           <p class="acharya-caption">पावन सान्निध्य</p>
           <h3 class="acharya-name">पट्टाचार्य भगवन्त श्री विशुद्ध सागर जी यतिराज ससंघ</h3>
+        </div>
+<div class="person">
+          <div class="munishree-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/vishadsagarjim.png" alt="आचार्य श्री 108 विशद सागर जी मुनिराज ससंघ" width="1436" height="1536" loading="lazy" decoding="async"></div></div></div>
+          <p class="acharya-caption">मंगल सानिध्य</p>
+          <h3 class="acharya-name">आचार्य श्री 108 विशद सागर जी मुनिराज ससंघ</h3>
         </div>
         <div class="person">
           <div class="munishree-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/muni-aditya-sagar.jpg" alt="श्रुतसंवेगी श्रमण श्री 108 आदित्य सागर जी मुनिराज" width="1436" height="1536" loading="lazy" decoding="async"></div></div></div>
           <p class="acharya-caption">मंगल निर्देशन</p>
           <h3 class="acharya-name">श्रुतसंवेगी श्रमण श्री 108 आदित्य सागर जी मुनिराज ससंघ</h3>
+        </div>
+ <div class="person">
+          <div class="munishree-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/vishisthashree.jpg" alt="गणिनी आर्यिका श्री 105 विशिष्टश्री माताजी ससंघ" width="1436" height="1536" loading="lazy" decoding="async"></div></div></div>
+          <p class="acharya-caption">मंगल सानिध्य</p>
+          <h3 class="acharya-name">गणिनी आर्यिका श्री 105 विशिष्टश्री माताजी ससंघ</h3>
+        </div>
+ <div class="person">
+          <div class="munishree-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/vibodhmati.jpg" alt="आर्यिका श्री 105 विबोध मति माताजी ससंघ" width="1436" height="1536" loading="lazy" decoding="async"></div></div></div>
+          <p class="acharya-caption">मंगल सानिध्य</p>
+          <h3 class="acharya-name">आर्यिका श्री 105 विबोधश्री मति माताजी ससंघ</h3>
         </div>
       </div>
 
