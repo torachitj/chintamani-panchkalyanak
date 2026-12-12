@@ -16,6 +16,21 @@
   <link href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&family=Tiro+Devanagari+Hindi&family=Yatra+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <style>
+    /* Priority pages: keep both links visible in the mobile quick-action dock. */
+    .dock { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .dock a[href="mukhya-patra.html"],
+    .dock a[href="punyajaks.html"] { color: var(--gold-500, #c49a43); }
+    .dock a[href="mukhya-patra.html"] span,
+    .dock a[href="punyajaks.html"] span { font-weight: 700; }
+    .honour-section { scroll-margin-top: 88px; }
+    @media (max-width: 380px) {
+      .dock { gap: 2px; }
+      .dock span { font-size: .65rem; }
+      .dock .i { width: 19px; height: 19px; }
+    }
+  </style>
+
+  <style>
     /* ===== पदाधिकारी एवं कार्यकारिणी समिति (only this section) ===== */
     .committee-section{--scallop:var(--ivory-200)}
     .committee{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:820px;margin:26px auto 0}
@@ -205,6 +220,28 @@
       <div class="hero-bottom"><span>॥ नमोस्तु शासन ॥</span><span>॥ जयवंत हो ॥</span></div>
     </section>
 
+    <!-- ===================== PATRA + PUNYARJAK (inner pages) ===================== -->
+    <section class="honour-section section-pad scallop" id="punya">
+      <div class="section-label">सादर वंदन · अनुमोदना</div>
+      <h2>पावन पात्र <em>एवं पुण्यार्जक</em></h2>
+      <div class="gold-rule"><i></i><svg class="i" aria-hidden="true"><use href="#lotus"/></svg><i></i></div>
+      <div class="honour-grid">
+        <a class="honour-card" href="mukhya-patra.html">
+          <span class="hc-medal" aria-hidden="true"><svg class="i"><use href="#i-users"/></svg></span>
+          <span class="hc-title">पंचकल्याणक के मुख्य पात्र</span>
+          <span class="hc-text">पंचकल्याणक महोत्सव की पावन धार्मिक विधियों एवं मंगल प्रसंगों के पात्रों का सादर परिचय।</span>
+          <span class="hc-go">पात्र देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="honour-card" href="punyajaks.html">
+          <span class="hc-medal" aria-hidden="true"><svg class="i"><use href="#i-temple"/></svg></span>
+          <span class="hc-title">मंदिर निर्माण पुण्यार्जक</span>
+          <span class="hc-text">जिनमंदिर की पावन सेवा में समर्पित सभी पुण्यात्माओं के श्रीचरणों में सादर वंदन एवं अनुमोदना।</span>
+          <span class="hc-go">पुण्यार्जक देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+
     <!-- ===================== BLESSING + SPIRITUAL LEADERS ===================== -->
     <section class="blessing section-pad scallop" id="mahotsav">
       <div class="section-label">एक अनुपम मंगल अवसर</div>
@@ -321,27 +358,6 @@
         <details class="cal-help"><summary>iPhone / WhatsApp में कैसे जोड़ें?</summary>
           <p>Android पर Google Calendar विकल्प चुनें। iPhone पर Apple Calendar के लिए .ics फ़ाइल डाउनलोड करें। फ़ाइल खुलने पर “Add to Calendar / सभी जोड़ें” चुनें। WhatsApp या Instagram के अंदर न खुले तो लिंक को Safari में खोलें।</p>
         </details>
-      </div>
-    </section>
-
-    <!-- ===================== PATRA + PUNYARJAK (inner pages) ===================== -->
-    <section class="honour-section section-pad scallop" id="punya">
-      <div class="section-label">सादर वंदन · अनुमोदना</div>
-      <h2>पावन पात्र <em>एवं पुण्यार्जक</em></h2>
-      <div class="gold-rule"><i></i><svg class="i" aria-hidden="true"><use href="#lotus"/></svg><i></i></div>
-      <div class="honour-grid">
-        <a class="honour-card" href="mukhya-patra.html">
-          <span class="hc-medal" aria-hidden="true"><svg class="i"><use href="#i-users"/></svg></span>
-          <span class="hc-title">पंचकल्याणक के मुख्य पात्र</span>
-          <span class="hc-text">पंचकल्याणक महोत्सव की पावन धार्मिक विधियों एवं मंगल प्रसंगों के पात्रों का सादर परिचय।</span>
-          <span class="hc-go">पात्र देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a class="honour-card" href="punyajaks.html">
-          <span class="hc-medal" aria-hidden="true"><svg class="i"><use href="#i-temple"/></svg></span>
-          <span class="hc-title">मंदिर निर्माण पुण्यार्जक</span>
-          <span class="hc-text">जिनमंदिर की पावन सेवा में समर्पित सभी पुण्यात्माओं के श्रीचरणों में सादर वंदन एवं अनुमोदना।</span>
-          <span class="hc-go">पुण्यार्जक देखें <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
       </div>
     </section>
 
@@ -485,8 +501,9 @@
   </footer>
   <nav class="dock" aria-label="त्वरित क्रियाएँ">
     <a href="#schedule"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg><span>कार्यक्रम</span></a>
+    <a href="mukhya-patra.html"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>मुख्य पात्र</span></a>
+    <a href="punyajaks.html"><svg class="i" aria-hidden="true"><use href="#i-temple"/></svg><span>पुण्यार्जक</span></a>
     <a href="#venue"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>स्थान</span></a>
-    <a href="#organizers"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>संपर्क</span></a>
     <button type="button" class="js-share"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg><span>साझा</span></button>
   </nav>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="चित्र देखें" hidden>
