@@ -360,7 +360,7 @@
     sections.forEach(sec => {
       let any = 0;
       $$('.tile, .stack-row, .donor-card, .meal li, .pending-list li', sec).forEach(u => {
-        if (u._t === undefined) u._t = norm(u.textContent);
+        if (u._t === undefined) u._t = norm(u.textContent + ' ' + (u.dataset.en || ''));
         const hit = !q || u._t.includes(q);
         u.hidden = !hit;
         if (hit) { any++; if (u.classList.contains('sub-card')) u.classList.add('in'); }

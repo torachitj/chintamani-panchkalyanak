@@ -102,7 +102,7 @@
         for (const [p, label] of PAGES) {
           const doc = await load(p);
           doc.querySelectorAll('.tile, .stack-row, .donor-card, .meal li, .pending-list li').forEach(u => {
-            if (!norm(u.textContent).includes(q)) return;
+            if (!(norm(u.textContent) + ' ' + norm(u.dataset.en || '')).includes(q)) return;
             const s = u.closest('.sub-section'), l = u.querySelector('.t-label'), pp = u.querySelector('p');
             const secTitle = s && s.querySelector('.sh-title') ? s.querySelector('.sh-title').textContent.trim() : '';
             hits.push({ p, label, sec: secTitle, lab: l ? l.textContent.trim() : '', text: (pp || u).textContent.replace(/\s+/g, ' ').trim() });
