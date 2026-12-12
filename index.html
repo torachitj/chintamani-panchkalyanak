@@ -12,9 +12,12 @@
   <link rel="icon" type="image/png" href="assets/images/favicon-192.png" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
+
+
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&family=Tiro+Devanagari+Hindi&family=Yatra+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="promo.css">
   <style>
     /* Priority pages: keep both links visible in the mobile quick-action dock. */
     .dock { grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -561,10 +564,11 @@
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
-
+<script src="promo.js" defer></script>
 
 
   <script>
+
     document.querySelectorAll(".donation-mini [data-copy]").forEach(function(button) {
       button.addEventListener("click", async function() {
         const status = document.getElementById("donationCopyStatus");

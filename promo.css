@@ -1,0 +1,77 @@
+/* ==========================================================================
+   promo.css - makes मुख्य पात्र / पुण्यार्जक impossible to miss on the main page.
+   Install: <link rel="stylesheet" href="promo.css"> after styles.css, and <script src="promo.js" defer></script> before </body>.
+   ========================================================================== */
+.hero-links{display:flex;gap:10px;width:100%;max-width:340px;margin:14px auto 0}
+.hero-link{position:relative;flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 12px;border-radius:999px;text-decoration:none;
+  font-family:var(--f-ui);font-weight:600;font-size:.95rem;color:var(--gold-200);border:1px solid var(--gold-300);
+  background:linear-gradient(180deg,rgba(220,183,101,.26),rgba(220,183,101,.1));box-shadow:0 8px 20px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18);
+  animation:linkRing 3.4s ease-in-out infinite;transition:transform .35s var(--spring),background .25s;-webkit-tap-highlight-color:transparent}
+.hero-link:nth-child(2){animation-delay:.5s}
+.hero-link .i{width:1.25em;height:1.25em;color:var(--gold-300);flex:none}
+.hero-link:active{transform:scale(.96)}
+@keyframes linkRing{0%,100%{box-shadow:0 8px 20px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18),0 0 0 0 rgba(240,213,138,.5)}55%{box-shadow:0 8px 20px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18),0 0 0 9px rgba(240,213,138,0)}}
+.closing-links{margin:20px auto 0;max-width:340px}
+
+/* the two big cards: photos on top, gold "देखें" button */
+.honour-card{grid-template-columns:1fr;justify-items:center;text-align:center;padding:18px 16px 16px;gap:6px;animation:honourGlow 4s ease-in-out infinite}
+.honour-card:nth-child(2){animation-delay:.8s}
+@keyframes honourGlow{0%,100%{border-color:var(--gold-500)}50%{border-color:var(--gold-200)}}
+.hc-media{display:flex;justify-content:center;margin-bottom:6px}
+.hc-av{width:66px;height:66px;border-radius:50%;object-fit:cover;border:2.5px solid var(--gold-300);background:radial-gradient(circle at 50% 30%,#fff1c4,#e9c675);box-shadow:0 6px 14px rgba(0,0,0,.45)}
+.hc-av + .hc-av{margin-left:-16px}
+.hc-av:nth-child(2){width:78px;height:78px;margin-top:-6px;position:relative;z-index:1}
+.hc-go{margin-top:4px;padding:6px 18px;border-radius:999px;background:var(--gold-grad);color:var(--wine-900);font-size:.9rem;box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.hc-go .i{color:var(--wine-900)}
+@media (min-width:760px){.honour-card{padding:24px 22px}.hc-av{width:78px;height:78px}.hc-av:nth-child(2){width:92px;height:92px}}
+
+/* "अपना नाम खोजिए" */
+.name-search{max-width:520px;margin:20px auto 4px}
+.ns-hint{margin:0 0 10px;font-family:var(--f-script);font-weight:700;font-size:1.05rem;color:var(--gold-200)}
+.ns-row{display:flex;gap:8px}
+.ns-box{flex:1;min-width:0;display:flex;align-items:center;gap:9px;min-height:50px;padding:0 15px;border-radius:999px;border:1px solid var(--gold-400);background:rgba(23,4,10,.72);color:var(--gold-300);box-shadow:inset 0 0 0 3px rgba(23,4,10,.7)}
+.ns-box:focus-within{border-color:var(--gold-200);box-shadow:inset 0 0 0 3px rgba(23,4,10,.7),0 0 0 3px rgba(240,213,138,.28)}
+.ns-box .i{width:1.2em;height:1.2em;flex:none}
+.ns-box input{flex:1;min-width:0;height:46px;border:0;outline:0;background:none;color:var(--ivory-50);font-family:var(--f-ui);font-size:1rem}
+.ns-box input::placeholder{color:rgba(246,231,180,.55)}
+.ns-btn{flex:none;min-height:50px;padding:0 22px;border:0;border-radius:999px;cursor:pointer;background:var(--gold-grad);color:var(--wine-900);font-family:var(--f-ui);font-weight:700;font-size:.95rem;box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.ns-results{margin-top:12px;display:grid;gap:8px;text-align:left}
+.ns-note{margin:0;text-align:center;font-family:var(--f-ui);font-size:.86rem;color:var(--ivory-200)}
+.ns-ok{color:var(--gold-300);font-weight:600}
+.ns-hit,.ns-more{display:block;padding:10px 14px;border-radius:12px;text-decoration:none;border:1px solid rgba(220,183,101,.6);background:rgba(255,248,226,.08);color:var(--ivory-100)}
+.ns-hit b{display:block;font-family:var(--f-ui);font-size:.82rem;font-weight:600;color:var(--gold-300)}
+.ns-hit span{display:block;margin-top:2px;font-size:.9rem;line-height:1.55}
+.ns-more{text-align:center;font-family:var(--f-ui);font-size:.86rem;font-weight:600;color:var(--gold-200)}
+
+/* one gentle nudge + 5-button dock */
+.patra-nudge {
+  position: fixed !important;
+  z-index: 99999 !important;
+  left: 50% !important;
+  bottom: calc(92px + env(safe-area-inset-bottom)) !important;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  padding: 12px 10px 12px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: var(--f-ui);
+  font-weight: 700;
+  font-size: .9rem;
+  color: var(--wine-900);
+  background: linear-gradient(135deg, #f8e6a8, #dcb765) !important;
+  box-shadow: 0 14px 35px rgba(0,0,0,.65);
+  animation: nudgeIn .7s var(--spring) both;
+}
+
+.patra-nudge[hidden] {
+  display: none !important;
+}
+.patra-nudge .i{width:1.1em;height:1.1em;flex:none}
+.nudge-x{width:30px;height:30px;border:0;border-radius:50%;background:rgba(35,7,17,.18);color:var(--wine-900);font-size:1.2rem;line-height:1;cursor:pointer}
+@keyframes nudgeIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.dock a,.dock button{min-width:56px;padding-inline:5px}
