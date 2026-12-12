@@ -109,6 +109,22 @@
     if (location.hash.length > 1) document.documentElement.classList.add('skip-gate'); /* shared deep links skip the envelope */
   </script>
   <noscript><style>.gate{display:none!important}.js .section-pad{opacity:1!important;transform:none!important}</style></noscript>
+
+
+
+  <style>
+    .donation-mini{padding:24px 18px;background:linear-gradient(135deg,#fffaf0,#f4e8ce);border-top:1px solid #c49a43;border-bottom:1px solid #c49a43}
+    .donation-mini h2{margin:0 0 16px;text-align:center;color:#702638!important;font-family:var(--f-display,inherit);font-size:clamp(1.35rem,3vw,1.8rem);font-weight:700}
+    .donation-mini-card{max-width:760px;margin:auto;display:flex;align-items:center;justify-content:center;gap:20px;padding:14px 18px;background:#fffdf8;border:1px solid #d2b36e;border-radius:14px;box-shadow:0 5px 16px rgba(65,25,25,.08)}
+    .donation-mini-qr{width:112px;height:112px;flex:0 0 112px;object-fit:contain;border:1px solid #eee;border-radius:7px;background:#fff}
+    .donation-mini-details{min-width:0;color:#32151d;font-size:.9rem;line-height:1.6}
+    .donation-mini-details p{margin:3px 0}.donation-mini-details strong{color:#702638}
+    .donation-mini-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .donation-mini-actions button{border:1px solid #b48a35;border-radius:999px;background:#fff8e8;color:#702638;padding:5px 10px;font:inherit;font-size:.76rem;font-weight:600;cursor:pointer}
+    .donation-mini-status{min-height:1.2em;margin-top:4px;color:#35633d;font-size:.76rem}
+    @media(max-width:520px){.donation-mini{padding:20px 12px}.donation-mini-card{gap:12px;padding:12px}.donation-mini-qr{width:92px;height:92px;flex-basis:92px}.donation-mini-details{font-size:.78rem}.donation-mini-details .account-name{overflow-wrap:anywhere}}
+  </style>
+
 </head>
 <body>
 <svg class="svg-defs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -441,7 +457,27 @@
        </div>
     </section>
 
-        <!-- ===================== CLOSING ===================== -->
+
+    <!-- Compact donation details -->
+    <section class="donation-mini" id="donation" aria-labelledby="donationTitle">
+      <h2 id="donationTitle">सहयोग राशि एवं दान</h2>
+      <div class="donation-mini-card">
+        <img class="donation-mini-qr" src="assets/qr-code.png" alt="Scan and Pay UPI QR code" width="112" height="112" loading="lazy">
+        <div class="donation-mini-details">
+          <p><strong>HDFC Bank Ltd.</strong></p>
+          <p class="account-name">खाताधारक: Shree Digambar Jain Parshvanath Mandir and Seva Trust</p>
+          <p>खाता संख्या: <strong>99963000001008</strong></p>
+          <p>IFSC: <strong>HDFC0005188</strong></p>
+          <div class="donation-mini-actions">
+            <button type="button" data-copy="99963000001008">खाता संख्या कॉपी करें</button>
+            <button type="button" data-copy="HDFC0005188">IFSC कॉपी करें</button>
+          </div>
+          <div class="donation-mini-status" id="donationCopyStatus" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CLOSING ===================== -->
     <section class="closing section-pad scallop">
       <div class="toran toran-top" aria-hidden="true"></div>
       <div class="bokeh" aria-hidden="true"><i style="--x:12%;--s:9px;--t:13s;--d:0s;--sway:14"></i><i style="--x:30%;--s:6px;--t:10s;--d:2s;--sway:-18"></i><i style="--x:55%;--s:11px;--t:16s;--d:5s;--sway:12"></i><i style="--x:74%;--s:7px;--t"#c49a43"/><stop offset="1" stop-color="#8f6a22"/></linearGradient></defs><circle class="glow" cx="30" cy="26" r="22" fill="#ffc83d" opacity=".28"/><path class="flame" d="M30 6C39 19 39 31 30 38 21 31 21 19 30 6Z" fill="url(#fl2)"/><path d="M5 42Q30 70 55 42Q30 51 5 42Z" fill="url(#bw2)" stroke="#74561b" stroke-width=".8"/><ellipse cx="30" cy="42.5" rx="25" ry="3.4" fill="#e2bf66" stroke="#74561b" stroke-width=".6"/><path d="M22 66h16l-2 5H24Z" fill="url(#bw2)"/></svg></div>
@@ -525,5 +561,18 @@
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
+
+
+
+  <script>
+    document.querySelectorAll(".donation-mini [data-copy]").forEach(function(button) {
+      button.addEventListener("click", async function() {
+        const status = document.getElementById("donationCopyStatus");
+        try { await navigator.clipboard.writeText(button.dataset.copy); status.textContent = "कॉपी हो गया"; }
+        catch (e) { status.textContent = "कृपया विवरण को चुनकर कॉपी करें"; }
+      });
+    });
+  </script>
+
 </body>
 </html>
