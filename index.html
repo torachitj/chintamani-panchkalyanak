@@ -97,14 +97,31 @@
 }
 /* Acharya portraits: size by named class, never by :first-child. */
 #mahotsav .blessing-people .virag-sagar-person {
-  grid-column: 1 / -1;
-  width: 100%;
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  min-width: 0 !important;
 }
 #mahotsav .blessing-people .virag-sagar-person .photo-frame {
-  width: 145px !important;
-  max-width: 145px !important;
-  margin: 0 auto;
-  box-sizing: border-box;
+  display: block !important;
+  width: 125px !important;
+  min-width: 0 !important;
+  max-width: 125px !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
+}
+#mahotsav .blessing-people .virag-sagar-person .photo-clip,
+#mahotsav .blessing-people .virag-sagar-person .photo-mat {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+}
+#mahotsav .blessing-people .virag-sagar-person .photo-clip img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  object-fit: cover;
 }
 #mahotsav .blessing-people .vishuddha-sagar-person {
   grid-column: 1 / -1;
@@ -118,8 +135,9 @@
 }
 @media (max-width: 480px) {
   #mahotsav .blessing-people .virag-sagar-person .photo-frame {
-    width: 125px !important;
-    max-width: 125px !important;
+    width: 115px !important;
+    min-width: 0 !important;
+    max-width: 115px !important;
   }
   #mahotsav .blessing-people .vishuddha-sagar-person .photo-frame {
     width: 290px !important;
@@ -290,8 +308,7 @@
       <div class="blessing-people">
         <div class="person virag-sagar-person">
           <div class="munishree-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/acharya-virag-sagar.png" alt="आचार्य श्री 108 विराग सागर जी महाराज" width="1026" height="1536" loading="lazy" decoding="async"></div></div></div>
-          <p class="acharya-caption">मंगल सान्निध्य</p>
-          <h3 class="acharya-name">आचार्य श्री 108 विराग सागर जी महाराज</h3>
+          <h3 class="acharya-name">गणाचार्य भगवान विराग सागर जी महाराज</h3>
         </div>
         <div class="person vishuddha-sagar-person">
           <div class="acharya-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/acharya-vishuddha-sagar-portrait.png" alt="परम पूज्य पट्टाचार्य श्री विशुद्ध सागर जी महाराज ससंघ" width="1536" height="1198" loading="lazy" decoding="async"></div></div></div>
