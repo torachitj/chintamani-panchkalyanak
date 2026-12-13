@@ -107,10 +107,26 @@
   margin-right: auto;
 }
 /* Newly added Acharya Virag Sagar Ji portrait: intentionally compact */
+#mahotsav .blessing-people .virag-sagar-person {
+  grid-column: 1 / -1;
+}
 #mahotsav .blessing-people .virag-sagar-person .photo-frame {
   max-width: 145px;
   margin-left: auto;
   margin-right: auto;
+}
+/* Vishuddha Sagar Ji is the most prominent portrait, immediately below Virag Sagar Ji. */
+#mahotsav .blessing-people .vishuddha-sagar-person {
+  grid-column: 1 / -1;
+}
+#mahotsav .blessing-people .vishuddha-sagar-person .photo-frame {
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 480px) {
+  #mahotsav .blessing-people .virag-sagar-person .photo-frame { max-width: 125px; }
+  #mahotsav .blessing-people .vishuddha-sagar-person .photo-frame { max-width: 290px; }
 }
   </style>
   <script>
@@ -279,7 +295,7 @@
           <p class="acharya-caption">मंगल सान्निध्य</p>
           <h3 class="acharya-name">आचार्य श्री 108 विराग सागर जी महाराज</h3>
         </div>
-        <div class="person">
+        <div class="person vishuddha-sagar-person">
           <div class="acharya-frame photo-frame"><svg class="finial" aria-hidden="true"><use href="#lotus"/></svg><div class="photo-mat"><div class="photo-clip"><img src="assets/images/acharya-vishuddha-sagar-portrait.png" alt="परम पूज्य पट्टाचार्य श्री विशुद्ध सागर जी महाराज ससंघ" width="1536" height="1198" loading="lazy" decoding="async"></div></div></div>
           <p class="acharya-caption">पावन सान्निध्य</p>
           <h3 class="acharya-name">पट्टाचार्य भगवन्त श्री विशुद्ध सागर जी यतिराज ससंघ</h3>
