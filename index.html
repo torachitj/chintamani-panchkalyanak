@@ -95,38 +95,36 @@
     font-size: 0.8rem;
   }
 }
-/* First Maharaj Ji: Full width */
-#mahotsav .blessing-people .person:first-child {
-  grid-column: 1 / -1;
-}
-
-/* First photo slightly prominent */
-#mahotsav .blessing-people .person:first-child .photo-frame {
-  max-width: 320px;
-  margin-left: auto;
-  margin-right: auto;
-}
-/* Newly added Acharya Virag Sagar Ji portrait: intentionally compact */
+/* Acharya portraits: size by named class, never by :first-child. */
 #mahotsav .blessing-people .virag-sagar-person {
   grid-column: 1 / -1;
+  width: 100%;
 }
 #mahotsav .blessing-people .virag-sagar-person .photo-frame {
-  max-width: 145px;
-  margin-left: auto;
-  margin-right: auto;
+  width: 145px !important;
+  max-width: 145px !important;
+  margin: 0 auto;
+  box-sizing: border-box;
 }
-/* Vishuddha Sagar Ji is the most prominent portrait, immediately below Virag Sagar Ji. */
 #mahotsav .blessing-people .vishuddha-sagar-person {
   grid-column: 1 / -1;
+  width: 100%;
 }
 #mahotsav .blessing-people .vishuddha-sagar-person .photo-frame {
-  max-width: 380px;
-  margin-left: auto;
-  margin-right: auto;
+  width: 380px !important;
+  max-width: min(380px, 100%) !important;
+  margin: 0 auto;
+  box-sizing: border-box;
 }
 @media (max-width: 480px) {
-  #mahotsav .blessing-people .virag-sagar-person .photo-frame { max-width: 125px; }
-  #mahotsav .blessing-people .vishuddha-sagar-person .photo-frame { max-width: 290px; }
+  #mahotsav .blessing-people .virag-sagar-person .photo-frame {
+    width: 125px !important;
+    max-width: 125px !important;
+  }
+  #mahotsav .blessing-people .vishuddha-sagar-person .photo-frame {
+    width: 290px !important;
+    max-width: min(290px, 100%) !important;
+  }
 }
   </style>
   <script>
